@@ -1,0 +1,444 @@
+// A1.2 topics 3–8
+
+@topic a2-03
+lv: A1.2
+n: 3
+t: Akkusativpräpositionen
+de: durch, für, gegen, ohne, um
+en: Prepositions that always take the accusative
+ic: 🎯
+rule: durch, für, gegen, ohne and um are always followed by the Akkusativ. Only masculine changes: der → den, ein → einen. die, das and plural stay the same.
+row: durch – Wir gehen durch den Park. | through – We walk through the park.
+row: für – Das Geschenk ist für meinen Vater. | for – The present is for my father.
+row: gegen – Er fährt gegen einen Baum. | against / into – He drives into a tree.
+row: ohne – Ich trinke Kaffee ohne Zucker. | without – I drink coffee without sugar.
+row: um – Wir sitzen um den Tisch. | around – We sit around the table.
+row: um 8 Uhr / gegen 8 Uhr | at 8 o'clock / at about 8 o'clock
+row: der → den, ein → einen, mein → meinen | only masculine changes
+row: die, das, Plural → no change | feminine, neuter and plural stay the same
+row: mich, dich, ihn, sie, es, uns, euch, sie | pronouns after these prepositions
+@set Die fünf Präpositionen
+G|🚶|Wir gehen durch _ Park.|den|der|dem|We walk through the park.|durch + Akkusativ: der Park → den Park.
+G|🎁|Das ist für _ Mutter.|meine|meiner|meinem|This is for my mother.|für + Akkusativ; feminine meine stays meine.
+G|☕|Kaffee _ Milch, bitte.|ohne|für|um|Coffee without milk, please.|ohne = without.
+G|⏰|Wir essen _ 12 Uhr.|um|ohne|durch|We eat at 12 o'clock.|um + clock time = at.
+T|🐶|Er läuft durch _ Garten.|den|He runs through the garden.|der Garten → den Garten after durch.
+B|💐|The flowers are for you.|Die Blumen sind für dich.|dir du|für + Akkusativ: du → dich.
+B|🚗|He drives through the city.|Er fährt durch die Stadt.|der dem|die Stadt stays die in the Akkusativ.
+R|🍕|Ist das für mich?|Ja, für dich.|Ja, für dir.|Ja, für du.|Is that for me? → Yes, for you.|für + Akkusativ pronoun: dich.
+C|⚽|Wir spielen gegen Köln.|Tippe die Präposition|Tap the preposition|gegen|Wir spielen|Köln|We play against Cologne.|gegen = against, always followed by the Akkusativ.
+M|🌳=durch den Park;💝=für meine Mutter;🍬=ohne Zucker;🕗=um acht Uhr|Learn each preposition with a typical phrase.
+@set Der wird den
+G|👨|Ich kaufe ein Buch für _ Vater.|meinen|mein|meinem|I buy a book for my father.|der Vater → meinen Vater after für.
+G|🧒|Das Eis ist für _ kleine Kind.|das|den|dem|The ice cream is for the little child.|das stays das in the Akkusativ.
+G|🚲|Tom fährt gegen _ großen Baum.|einen|ein|einem|Tom rides into a big tree.|der Baum → einen großen Baum after gegen.
+G|🧳|Sie reist ohne _ Koffer nach Paris.|ihren|ihr|ihrem|She travels to Paris without her suitcase.|der Koffer → ihren Koffer: masculine gets -en.
+T|🏠|Die Kinder laufen um _ Haus.|das|The children run around the house.|das Haus stays das after um.
+B|👫|I'm going to the cinema without my friend.|Ich gehe ohne meinen Freund ins Kino.|meinem mein|der Freund → meinen Freund after ohne.
+B|🌲|We walk through a big forest.|Wir gehen durch einen großen Wald.|einem ein|der Wald → einen großen Wald after durch.
+R|🎂|Für wen ist der Kuchen?|Für meinen Bruder.|Für meinem Bruder.|Für mein Bruder.|Who is the cake for? → For my brother.|für + Akkusativ: der Bruder → meinen Bruder.
+C|🏃|Sie läuft gern durch den Park.|Tippe den Akkusativ|Tap the accusative|den Park|Sie läuft gern|durch|She likes running through the park.|durch always takes the Akkusativ: den Park.
+S|ändert sich (den)|bleibt gleich|der Tisch/0;der Hund/0;die Stadt/1;das Auto/1;die Kinder/1;der Mann/0|Only masculine der changes to den after these prepositions.
+@set Pronomen
+G|💌|Der Brief auf dem Tisch ist für _ .|dich|dir|du|The letter on the table is for you.|für + Akkusativ: du → dich.
+G|🏆|Spielt ihr am Samstag im Stadion gegen _ ?|uns|wir|unser|Are you playing against us in the stadium on Saturday?|gegen + Akkusativ: wir → uns.
+G|👦|Ich fahre heute nicht ohne _ in die Stadt.|ihn|ihm|er|I'm not going into town without him today.|ohne + Akkusativ: er → ihn.
+G|🍰|Oma backt am Sonntag einen Kuchen für _ .|mich|mir|ich|Grandma bakes a cake for me on Sunday.|für + Akkusativ: ich → mich.
+T|👧|Anna hat morgen Geburtstag. Das Geschenk ist für _ .|sie|Anna has her birthday tomorrow. The present is for her.|Anna = sie; in the Akkusativ sie stays sie.
+B|🎁|This present from Paris is for him.|Das Geschenk aus Paris ist für ihn.|ihm er|für + er → für ihn.
+B|⚽|On Monday we play against you all in the park.|Am Montag spielen wir im Park gegen euch.|ihr euer|gegen + ihr → gegen euch.
+R|🥛|Möchtest du Kaffee mit Milch?|Nein, ohne Milch, bitte.|Nein, ohne der Milch, bitte.|Nein, ohne dem Milch, bitte.|Do you want coffee with milk? → No, without milk, please.|ohne + Akkusativ; with food you often use no article: ohne Milch.
+C|🌍|Wir fahren im Sommer ohne euch nach Rom.|Tippe das Akkusativ-Pronomen|Tap the accusative pronoun|euch|Wir fahren|nach Rom|We're travelling to Rome without you in the summer.|ohne + ihr → ohne euch.
+M|🙋=für mich;👉=für dich;👨=für ihn;👩=für sie;👥=für uns|Pronouns after für are always in the Akkusativ.
+@set Zeit und Ort
+G|🕗|Ich stehe jeden Tag _ 7 Uhr auf und trinke Kaffee.|um|für|ohne|I get up at 7 o'clock every day and drink coffee.|um + clock time = at.
+G|🪑|Am Abend sitzt die ganze Familie um _ großen Tisch.|den|dem|der|In the evening the whole family sits around the big table.|um + Akkusativ: der Tisch → den Tisch.
+G|🌆|Der Bus fährt jeden Morgen durch _ Zentrum zum Bahnhof.|das|dem|den|Every morning the bus drives through the centre to the station.|das Zentrum stays das after durch.
+G|🧱|Im Garten spielen die Kinder Ball gegen _ Wand.|die|der|den|In the garden the children play ball against the wall.|die Wand stays die in the Akkusativ.
+T|🚪|Am Morgen kommt die Katze durch _ Tür in die Küche.|die|In the morning the cat comes through the door into the kitchen.|die Tür stays die after durch.
+B|🛏️|I need a room for one night in Berlin.|Ich brauche ein Zimmer für eine Nacht in Berlin.|einer einen|für + feminine: eine Nacht stays eine.
+B|💐|Thanks for the flowers and for the nice card.|Danke für die Blumen und für die schöne Karte.|den der|die stays die after für, in singular and plural.
+R|💻|Was machst du ohne deinen Laptop?|Ohne meinen Laptop lese ich ein Buch.|Ohne mein Laptop lese ich ein Buch.|Ohne meinem Laptop lese ich ein Buch.|What do you do without your laptop? → Without my laptop I read a book.|der Laptop → meinen Laptop after ohne.
+C|🎬|Der Film im Kino beginnt heute Abend um acht Uhr.|Tippe die Uhrzeit|Tap the clock time|um acht Uhr|Der Film im Kino|heute Abend|The film at the cinema starts at eight o'clock this evening.|um + clock time = at.
+S|Zeit ⏰|Ort 📍|um 8 Uhr/0;gegen Mittag/0;durch den Park/1;um den Tisch/1;um Mitternacht/0;durch die Tür/1|um and gegen can talk about time; durch and um can talk about places.
+@set Alles zusammen
+G|🐕|Jeden Abend gehe ich mit meinem Hund durch _ Wald hinter unserem Haus.|den|dem|der|Every evening I walk my dog through the forest behind our house.|mit takes Dativ, but durch takes Akkusativ: den Wald.
+G|👴|Wir kaufen morgen in der Stadt ein Geschenk für _ Opa, denn er hat Geburtstag.|unseren|unserem|unser|Tomorrow we buy a present for our grandpa in town, because it's his birthday.|der Opa → unseren Opa after für.
+G|🌧️|Er geht heute ohne _ Regenschirm aus dem Haus, aber es regnet.|seinen|seinem|sein|He leaves the house without his umbrella today, but it's raining.|der Regenschirm → seinen Regenschirm after ohne.
+G|🏅|Am Samstag spielen wir gegen _ Team aus Köln und wir wollen gewinnen.|ein|einen|einem|On Saturday we play against a team from Cologne and we want to win.|das Team → ein Team: neuter does not change.
+T|👨‍🏫|Die Kinder haben am letzten Schultag ein Geschenk für _ Lehrer.|den|On the last day of school the children have a present for the teacher.|der Lehrer → den Lehrer after für.
+B|🌉|The tourists walk through the old town and take many photos.|Die Touristen gehen durch die Altstadt und machen viele Fotos.|der den|die Altstadt stays die after durch.
+B|😠|Are you really against the new plan or do you think it is good?|Bist du wirklich gegen den neuen Plan oder findest du ihn gut?|dem der|der Plan → den neuen Plan after gegen.
+R|🛍️|Für wen kaufst du die schönen Schuhe im Laden?|Für meine Schwester, sie hat morgen Geburtstag.|Für meiner Schwester, sie hat morgen Geburtstag.|Für meinen Schwester, sie hat morgen Geburtstag.|Who are you buying the nice shoes in the shop for? → For my sister, it's her birthday tomorrow.|für + feminine: meine Schwester does not change.
+C|🍵|Ich trinke meinen Tee am Morgen ohne Zucker, aber mit viel Milch.|Tippe die Akkusativ-Präposition|Tap the accusative preposition|ohne|aber mit|am Morgen|I drink my tea in the morning without sugar but with lots of milk.|ohne takes Akkusativ; mit takes Dativ.
+S|Akkusativ|Dativ|durch/0;für/0;ohne/0;mit/1;bei/1;von/1|durch, für, gegen, ohne, um = Akkusativ; mit, bei, von = Dativ.
+
+@topic a2-04
+lv: A1.2
+n: 4
+t: Wechselpräpositionen
+de: in, an, auf, unter, über, vor, hinter …
+en: Two-way prepositions: Dativ for location, Akkusativ for movement
+ic: 📦
+rule: Nine prepositions can take Dativ or Akkusativ. Wo? (where something is, no movement) → Dativ. Wohin? (movement to a place) → Akkusativ.
+row: in | in, into
+row: an | at, on (a wall or edge)
+row: auf | on (top of)
+row: unter / über | under / over, above
+row: vor / hinter | in front of / behind
+row: neben / zwischen | next to / between
+row: Wo? → Dativ: Die Katze ist auf dem Sofa. | Where? The cat is on the sofa.
+row: Wohin? → Akkusativ: Die Katze springt auf das Sofa. | Where to? The cat jumps onto the sofa.
+row: Dativ: dem, der, dem, den (Plural) | Akkusativ: den, die, das, die (Plural)
+row: in dem = im, in das = ins, an dem = am, an das = ans | short forms
+@set Neun Präpositionen
+G|🖼️|Das Bild hängt _ der Wand.|an|unter|zwischen|The picture hangs on the wall.|Things on a wall (vertical) use an.
+G|💡|Die Lampe ist _ mir.|über|zwischen|in|The lamp is above me.|über = above, over.
+G|🅿️|Das Auto steht _ dem Haus.|vor|über|auf|The car is in front of the house.|vor = in front of.
+G|🧍|Ich sitze _ Anna und Tom.|zwischen|über|an|I'm sitting between Anna and Tom.|zwischen = between two people or things.
+T|↔️|Das Gegenteil von vor: _|hinter|The opposite of vor: hinter.|vor = in front of, hinter = behind.
+B|📚|The book is on the table.|Das Buch ist auf dem Tisch.|den der|Wo? no movement → Dativ: auf dem Tisch.
+B|🐱|The cat is under the bed.|Die Katze ist unter dem Bett.|das den|Wo? → Dativ: das Bett → dem Bett.
+R|🔑|Wo ist mein Schlüssel?|Im Auto.|Ins Auto.|In das Auto.|Where is my key? → In the car.|Wo? asks for a place → Dativ: im (= in dem) Auto.
+C|🐦|Der Vogel sitzt auf dem Baum.|Tippe die Präposition|Tap the preposition|auf|Der Vogel sitzt|dem Baum|The bird is sitting in the tree.|auf = on top of; Germans say auf dem Baum.
+M|📦=in;🔝=auf;⬇️=unter;↔️=zwischen;🧱=an|Learn each preposition with a picture.
+@set Wo? – Dativ
+G|🛋️|Der Hund liegt gern auf _ Sofa.|dem|das|den|The dog likes lying on the sofa.|Wo? → Dativ: das Sofa → dem Sofa.
+G|🚪|Die Schuhe stehen vor _ Tür.|der|die|den|The shoes are in front of the door.|Wo? → Dativ: die Tür → der Tür.
+G|🌳|Mein Fahrrad steht hinter _ großen Baum.|dem|den|der|My bike is behind the big tree.|Wo? → Dativ: der Baum → dem Baum.
+G|🏘️|Wir wohnen in _ kleinen Stadt.|einer|eine|einen|We live in a small town.|wohnen = no movement → Dativ: eine → einer.
+T|🐟|Der kleine Fisch schwimmt _ Wasser.|im|The little fish is swimming in the water.|Wo? → in + dem = im.
+B|🖼️|The photo hangs next to the window.|Das Foto hängt neben dem Fenster.|das den|Wo? → Dativ: das Fenster → dem Fenster.
+B|🏦|The bank is next to the post office.|Die Bank ist neben der Post.|die den|Wo? → Dativ: die Post → der Post.
+R|📱|Wo ist dein Handy?|In meiner Tasche.|In meine Tasche.|In meinen Tasche.|Where is your phone? → In my bag.|Wo? → Dativ: meine Tasche → meiner Tasche.
+C|☁️|Das Flugzeug fliegt über den Wolken.|Tippe den Dativ|Tap the dative|den Wolken|Das Flugzeug|fliegt über|The plane flies above the clouds.|It stays above the clouds → Dativ; plural Dativ = den …n.
+S|Dativ (Wo?)|Akkusativ (Wohin?)|auf dem Tisch/0;in der Küche/0;unter dem Bett/0;auf den Tisch/1;in die Küche/1;unter das Bett/1|dem and der = Wo? (Dativ); den, die, das = Wohin? (Akkusativ).
+@set Wohin? – Akkusativ
+G|🐈|Am Abend springt die Katze auf _ Sofa.|das|dem|den|In the evening the cat jumps onto the sofa.|Movement onto → Akkusativ: das Sofa stays das.
+G|🏫|Um acht Uhr gehen die Kinder in _ Schule.|die|der|den|At eight o'clock the children go to school.|Wohin? → Akkusativ: die Schule.
+G|🔨|Heute hänge ich das neue Bild an _ Wand.|die|der|den|Today I hang the new picture on the wall.|Hanging it up is movement → Akkusativ.
+G|📖|Er legt das Buch am Abend auf _ Tisch.|den|dem|der|In the evening he puts the book on the table.|legen = movement → Akkusativ: den Tisch.
+T|🎬|Wir gehen heute Abend mit Freunden _ Kino.|ins|We're going to the cinema with friends this evening.|Wohin? → in + das = ins.
+B|👜|I put my bag next to the door.|Ich stelle meine Tasche neben die Tür.|der dem|stellen = movement → Akkusativ: neben die Tür.
+B|🚗|On Saturday we drive into the city.|Am Samstag fahren wir in die Stadt.|der dem|Wohin? → Akkusativ: in die Stadt.
+R|🛒|Wohin gehst du nach der Arbeit?|In den Supermarkt.|In dem Supermarkt.|In der Supermarkt.|Where are you going after work? → To the supermarket.|Wohin? → Akkusativ: der → den.
+C|🌊|Im Sommer springen wir jeden Tag ins Wasser.|Tippe das Ziel|Tap the destination|ins Wasser|Im Sommer|jeden Tag|In summer we jump into the water every day.|ins = in das: movement into → Akkusativ.
+M|🏊=ins Schwimmbad;🍿=ins Kino;🎒=in die Schule;🛍️=in den Supermarkt;🛏️=ins Bett|Wohin? → in + Akkusativ: in den, in die, ins.
+@set Im, ins, am, ans
+G|🌊|Im Sommer schwimmen die Kinder jeden Tag _ Meer.|im|ins|in|In summer the children swim in the sea every day.|Wo? → in + dem = im.
+G|🛏️|Die Kinder gehen jeden Abend um acht Uhr _ Bett.|ins|im|in|The children go to bed at eight o'clock every evening.|Wohin? → in + das = ins.
+G|🏖️|Im Sommer fahren wir mit dem Auto _ Meer.|ans|am|an|In summer we drive to the seaside.|Wohin? → an + das = ans.
+G|🏞️|Am Sonntag machen wir mit Freunden ein Picknick _ See.|am|ans|an|On Sunday we have a picnic by the lake with friends.|Wo? → an + dem = am.
+T|📺|Papa sitzt am Abend nach der Arbeit gern _ Wohnzimmer.|im|In the evening after work Dad likes sitting in the living room.|Wo? → in + dem = im.
+B|🍳|My mother is in the kitchen and cooks soup.|Meine Mutter ist in der Küche und kocht Suppe.|die den|Wo? → Dativ: die Küche → der Küche.
+B|🌲|After school we go to the park with the dog.|Nach der Schule gehen wir mit dem Hund in den Park.|im ins|Wohin? → Akkusativ: in den Park.
+R|📍|Wo seid ihr jetzt?|Wir sitzen noch im Kino.|Wir sitzen noch ins Kino.|Wir sitzen noch in das Kino.|Where are you now? → We're still sitting in the cinema.|Wo? → Dativ: im (= in dem) Kino.
+C|🧥|Ich hänge meine nasse Jacke an die Tür im Flur.|Tippe die Richtung|Tap the direction|an die Tür|im Flur|meine nasse Jacke|I hang my wet jacket on the door in the hall.|Movement → Akkusativ: an die Tür.
+S|im / am (Wo?)|ins / ans (Wohin?)|Ich bin im Büro./0;Ich gehe ins Büro./1;Wir sitzen am Tisch./0;Er geht ans Fenster./1;Sie liegt im Bett./0;Er geht ins Bett./1|im and am = location (Dativ); ins and ans = direction (Akkusativ).
+@set Wo oder wohin?
+G|🧸|Am Abend legt das kleine Kind seinen Teddy auf _ Bett und schläft.|das|dem|den|In the evening the little child puts its teddy on the bed and sleeps.|legen = movement → Akkusativ.
+G|🛏️|Jetzt liegt der Teddy auf _ Bett und das Kind schläft ruhig.|dem|das|den|Now the teddy is lying on the bed and the child is sleeping peacefully.|liegen = no movement → Dativ.
+G|🪴|Ich stelle die große Pflanze zwischen _ Fenster und die Tür im Wohnzimmer.|das|dem|der|I put the big plant between the window and the door in the living room.|stellen = movement → Akkusativ for both nouns.
+G|🪑|Nach dem langen Spaziergang setzt sich der Opa auf _ Stuhl.|den|dem|der|After the long walk grandpa sits down on the chair.|sich setzen = movement → Akkusativ.
+T|🏢|Mein Vater arbeitet seit zehn Jahren _ Büro am Bahnhof.|im|My father has been working in the office at the station for ten years.|arbeiten = no movement → Dativ: in + dem = im.
+B|🚌|Every morning the bus stops in front of the school at eight o'clock.|Jeden Morgen hält der Bus um acht Uhr vor der Schule.|die den|Wo? → Dativ: vor der Schule.
+B|🥛|After shopping she puts the milk and the butter in the fridge.|Nach dem Einkaufen stellt sie die Milch und die Butter in den Kühlschrank.|im der|stellen = movement → Akkusativ: in den Kühlschrank.
+R|🧥|Deine Jacke ist nass. Wohin hängst du sie?|An die Tür im Bad.|An der Tür im Bad.|An dem Tür im Bad.|Your jacket is wet. Where are you hanging it? → On the door in the bathroom.|Wohin? → Akkusativ: an die Tür.
+C|📚|Das Buch ist schon in der Tasche und ich lege das Heft in die Tasche.|Tippe den Dativ|Tap the dative|in der Tasche|in die Tasche|ich lege das Heft|The book is already in the bag and I put the notebook in the bag.|ist = no movement → Dativ: in der Tasche.
+S|Wo? → Dativ|Wohin? → Akkusativ|liegen/0;legen/1;stehen/0;stellen/1;sitzen/0;sich setzen/1|Position verbs take Dativ; putting or moving verbs take Akkusativ.
+
+@topic a2-05
+lv: A1.2
+n: 5
+t: Wo und Wohin
+de: Ort (Dativ) oder Richtung (Akkusativ)
+en: Location vs direction: liegen/legen, stehen/stellen, hängen
+ic: 🧭
+rule: Wo? asks where something IS → Dativ. Wohin? asks where something GOES → Akkusativ. Verb pairs: liegen / legen, stehen / stellen, sitzen / sich setzen; hängen works for both.
+row: Wo? → Dativ | Where? (location)
+row: Wohin? → Akkusativ | Where to? (direction)
+row: Das Buch liegt auf dem Tisch. | The book is lying on the table.
+row: Ich lege das Buch auf den Tisch. | I lay the book on the table.
+row: Die Flasche steht im Kühlschrank. | The bottle is (standing) in the fridge.
+row: Ich stelle die Flasche in den Kühlschrank. | I put the bottle in the fridge.
+row: Das Bild hängt an der Wand. | The picture hangs on the wall.
+row: Ich hänge das Bild an die Wand. | I hang the picture on the wall.
+row: Ich bin in der Stadt. | I am in town.
+row: Ich gehe in die Stadt. | I go into town.
+@set Wo oder Wohin?
+G|🏠|_ wohnst du?|Wo|Wohin|Woher|Where do you live?|wohnen = no movement → Wo?
+G|🚶|_ gehst du? – In die Stadt.|Wohin|Wo|Woher|Where are you going? – Into town.|gehen + destination → Wohin?
+G|🏖️|_ fahrt ihr? – Ans Meer.|Wohin|Wo|Wer|Where are you going? – To the seaside.|Movement to a place → Wohin?
+G|🚉|_ ist der Bahnhof?|Wo|Wohin|Wann|Where is the station?|sein = location → Wo?
+T|🍳|Mama ist in _ Küche.|der|Mum is in the kitchen.|Wo? → Dativ: die Küche → der Küche.
+B|🎒|Where are the children going?|Wohin gehen die Kinder?|Wo Woher|Movement → ask with Wohin?
+B|🏦|The bank is next to the station.|Die Bank ist neben dem Bahnhof.|den der|Wo? → Dativ: neben dem Bahnhof.
+R|🛍️|Wohin gehst du?|In den Supermarkt.|Im Supermarkt.|In dem Supermarkt.|Where are you going? → To the supermarket.|Wohin? needs movement + Akkusativ.
+C|🚪|Der Mann geht ins Haus.|Tippe das Ziel|Tap the destination|ins Haus|Der Mann|geht|The man goes into the house.|ins (= in das) + Akkusativ shows direction.
+S|Wo? 📍|Wohin? ➡️|im Park/0;in den Park/1;in der Schule/0;in die Schule/1;zu Hause/0;nach Hause/1|Wo? = where you are; Wohin? = where you go.
+@set Liegen oder legen
+G|📖|Das Buch _ auf dem Tisch.|liegt|legt|lege|The book is lying on the table.|liegen = to lie (position) + Dativ.
+G|🤲|Ich _ das Buch auf den Tisch.|lege|liege|liegt|I put the book on the table.|legen = to lay something down + Akkusativ.
+G|🐈|Die Katze liegt auf _ Sofa.|dem|das|den|The cat is lying on the sofa.|liegen → Dativ: das Sofa → dem Sofa.
+G|👕|Er legt das T-Shirt in _ Schrank.|den|dem|der|He puts the T-shirt in the wardrobe.|legen → Akkusativ: der Schrank → den Schrank.
+T|🔑|Der Schlüssel liegt unter _ Zeitung.|der|The key is under the newspaper.|liegen → Dativ: die Zeitung → der Zeitung.
+B|🛌|I am lying in bed with a book.|Ich liege mit einem Buch im Bett.|ins lege|liegen = position → im (in dem) Bett.
+B|📱|She puts the phone on the table.|Sie legt das Handy auf den Tisch.|dem liegt|legen → Akkusativ: auf den Tisch.
+R|👓|Wo ist meine Brille?|Sie liegt auf dem Regal.|Sie legt auf dem Regal.|Sie liegt auf das Regal.|Where are my glasses? → They're on the shelf.|Wo? → liegen + Dativ.
+C|🍽️|Mama legt den Löffel neben den Teller.|Tippe das Verb|Tap the verb|legt|Mama|neben den Teller|Mum puts the spoon next to the plate.|legen (to put down) goes with the Akkusativ.
+S|Wo? (liegen)|Wohin? (legen)|liegt/0;legt/1;ich liege/0;ich lege/1;wir liegen/0;wir legen/1|liegen = to be lying (Wo?); legen = to put down (Wohin?).
+@set Stehen oder stellen
+G|🍾|Die kalte Flasche _ schon seit gestern im Kühlschrank.|steht|stellt|stelle|The cold bottle has been in the fridge since yesterday.|stehen = to stand (position) + Dativ.
+G|🧃|Nach dem Einkaufen _ ich den Saft in den Kühlschrank.|stelle|stehe|steht|After shopping I put the juice in the fridge.|stellen = to put upright + Akkusativ.
+G|🪴|Die grüne Pflanze steht im Wohnzimmer vor _ Fenster.|dem|das|den|The green plant stands in front of the window in the living room.|stehen → Dativ: das Fenster → dem Fenster.
+G|☕|Am Morgen stellt er die Tasse auf _ Tisch.|den|dem|der|In the morning he puts the cup on the table.|stellen → Akkusativ: den Tisch.
+T|🚗|In der Nacht steht das Auto in _ Garage.|der|At night the car is in the garage.|stehen → Dativ: die Garage → der Garage.
+B|🪑|In summer we put the chairs in the garden.|Im Sommer stellen wir die Stühle in den Garten.|dem stehen|stellen → Akkusativ: in den Garten.
+B|📺|In our living room the TV is next to the sofa.|In unserem Wohnzimmer steht der Fernseher neben dem Sofa.|das stellt|stehen → Dativ: neben dem Sofa.
+R|🥛|Wohin stellst du die Milch nach dem Frühstück?|In den Kühlschrank.|Im Kühlschrank.|In dem Kühlschrank.|Where do you put the milk after breakfast? → In the fridge.|Wohin? + stellen → Akkusativ.
+C|🍷|Heute Abend stehen die Gläser schon auf dem Tisch.|Tippe den Ort|Tap the location|auf dem Tisch|Heute Abend|stehen die Gläser|This evening the glasses are already on the table.|stehen + Dativ: auf dem Tisch.
+M|🛌=liegen;🧍=stehen;🖼️=hängen;🪑=sitzen|These four verbs say where something is (Wo?) → Dativ.
+@set Hängen, sitzen, setzen
+G|🖼️|In meinem Zimmer hängt ein altes Bild an _ Wand.|der|die|den|In my room an old picture hangs on the wall.|Position → Dativ: an der Wand.
+G|🧥|Nach der Arbeit hänge ich meine Jacke in _ Schrank.|den|dem|der|After work I hang my jacket in the wardrobe.|Movement → Akkusativ: in den Schrank.
+G|🪑|Ich bin sehr müde, also _ ich mich auf den Stuhl.|setze|sitze|sitzt|I'm very tired, so I sit down on the chair.|sich setzen = sit down (movement) + Akkusativ.
+G|👵|Oma _ jeden Nachmittag mit ihrer Katze auf dem Sofa.|sitzt|setzt|setze|Grandma sits on the sofa with her cat every afternoon.|sitzen = position + Dativ.
+T|🗺️|Eine Karte von Europa hängt in meinem Zimmer über _ Bett.|dem|A map of Europe hangs above the bed in my room.|hängt as position → Dativ: das Bett → dem Bett.
+B|🧒|At dinner the child sits between Mum and Dad.|Beim Abendessen sitzt das Kind zwischen Mama und Papa.|setzt sich|sitzen = position (Wo?).
+B|🔨|On Saturday we hang the new picture over the sofa.|Am Samstag hängen wir das neue Bild über das Sofa.|dem hängt|Putting it up is movement → Akkusativ: über das Sofa.
+R|👗|Wo hängt dein neues Kleid für die Party?|Es hängt im Schrank.|Es hängt in den Schrank.|Es hängt ins Schrank.|Where is your new dress for the party hanging? → It's hanging in the wardrobe.|Wo? → Dativ: im Schrank.
+C|🛋️|Komm herein und setz dich bitte auf das Sofa.|Tippe das Ziel|Tap the destination|auf das Sofa|Komm herein|setz dich bitte|Come in and please sit down on the sofa.|sich setzen = movement → Akkusativ: auf das Sofa.
+S|Wo? (Dativ)|Wohin? (Akkusativ)|an der Wand/0;an die Wand/1;über dem Bett/0;über das Bett/1;im Schrank/0;in den Schrank/1|der, dem, im = Wo?; die, das, den = Wohin?
+@set Alles gemischt
+G|🏫|Es ist schon neun Uhr und die Kinder sind jetzt in _ Schule.|der|die|den|It's already nine o'clock and the children are at school now.|sein = location → Dativ: in der Schule.
+G|🚌|Am Samstag fahren wir mit dem Bus in _ Zentrum und gehen einkaufen.|das|dem|den|On Saturday we take the bus into the centre and go shopping.|fahren + destination → Akkusativ: in das Zentrum.
+G|📚|Wohin stellst du die Bücher? – Ich stelle sie _ Regal im Wohnzimmer.|ins|im|in|Where are you putting the books? – On the shelf in the living room.|Wohin? → in + das = ins.
+G|🐕|Unser Hund schläft am Nachmittag immer hinter _ Sofa, denn dort ist es warm.|dem|das|den|Our dog always sleeps behind the sofa in the afternoon, because it's warm there.|schlafen = no movement → Dativ.
+T|🌳|Am Sonntag gehen wir mit den Kindern in _ Wald und machen ein Picknick.|den|On Sunday we go into the forest with the children and have a picnic.|Wohin? → Akkusativ: der Wald → den Wald.
+B|🍎|The apples are in the basket and the bananas are on the table.|Die Äpfel liegen im Korb und die Bananen liegen auf dem Tisch.|den legen|Wo? → liegen + Dativ: im Korb, auf dem Tisch.
+B|🚲|I'm putting my bike behind the house today, because it's raining.|Ich stelle mein Fahrrad heute hinter das Haus, denn es regnet.|dem steht|stellen → Akkusativ: hinter das Haus.
+R|🏖️|Wo seid ihr in diesem Sommer im Urlaub?|Wir sind zwei Wochen am Meer in Italien.|Wir sind zwei Wochen ans Meer in Italien.|Wir sind zwei Wochen an das Meer in Italien.|Where are you on holiday this summer? → We're at the seaside in Italy for two weeks.|Wo? → Dativ: am (an dem) Meer.
+C|🛏️|Es ist schon spät, ich bin müde und lege mich ins Bett.|Tippe die Richtung|Tap the direction|ins Bett|Es ist schon spät|ich bin müde|It's already late, I'm tired and I lie down in bed.|sich legen = movement → ins (in das) Bett.
+S|Wo? (Dativ)|Wohin? (Akkusativ)|Ich bin im Garten./0;Ich gehe in den Garten./1;Er sitzt am Tisch./0;Er setzt sich an den Tisch./1;Wir wohnen in der Stadt./0;Wir fahren in die Stadt./1|Being somewhere → Dativ; going or putting somewhere → Akkusativ.
+
+@topic a2-06
+lv: A1.2
+n: 6
+t: Adjektive
+de: Menschen, Dinge und Orte beschreiben
+en: Describing people, objects and places
+ic: 🎨
+rule: Adjectives describe nouns. After sein, werden or finden the adjective never changes: Das Haus ist groß. Many adjectives come in opposite pairs.
+row: groß ↔ klein | big ↔ small
+row: alt ↔ neu / jung | old ↔ new / young
+row: schnell ↔ langsam | fast ↔ slow
+row: teuer ↔ billig | expensive ↔ cheap
+row: warm ↔ kalt | warm ↔ cold
+row: schön ↔ hässlich | beautiful ↔ ugly
+row: rot, blau, grün, gelb, schwarz, weiß | red, blue, green, yellow, black, white
+row: Das Auto ist schnell. | The car is fast.
+row: Ich finde den Film gut. | I think the film is good.
+row: sehr / zu / nicht so | very / too / not so
+@set Gegenteile
+G|🐘|Der Elefant ist _ .|groß|klein|kurz|The elephant is big.|Elephants are big: groß (opposite: klein).
+T|🐭|Das Gegenteil von groß ist _ .|klein|The opposite of big is small.|groß ↔ klein is an opposite pair.
+G|🔥|Der Tee ist zu _ .|heiß|langsam|müde|The tea is too hot.|heiß = very hot (opposite: kalt).
+G|🐢|Die Schildkröte ist _ .|langsam|schnell|laut|The turtle is slow.|Turtles are slow: langsam ↔ schnell.
+G|💎|5000 Euro? Das ist _ !|teuer|billig|kurz|5000 euros? That's expensive!|teuer = expensive ↔ billig = cheap.
+B|🌞|Today it is warm.|Heute ist es warm.|kalt warme|After sein the adjective has no ending.
+B|👴|My grandpa is old.|Mein Opa ist alt.|jung alte|After sein: alt – no ending.
+R|🌦️|Wie ist das Wetter?|Es ist kalt.|Es ist mein Bruder.|Ich bin 20.|How is the weather? → It's cold.|Wie ist …? asks for a description with adjectives.
+C|👩|Die Lehrerin ist freundlich.|Tippe das Adjektiv|Tap the adjective|freundlich|Die Lehrerin|ist|The teacher is friendly.|freundlich describes the teacher.
+M|☀️=warm;❄️=kalt;🌙=dunkel;💡=hell;🪶=leicht|Learn adjectives with a picture: warm ↔ kalt, hell ↔ dunkel.
+@set Farben
+G|🍅|Die Tomate im Salat ist _ .|rot|blau|schwarz|The tomato in the salad is red.|rot = red.
+G|🌿|Das Gras im Garten ist _ .|grün|rot|blau|The grass in the garden is green.|grün = green.
+G|🍌|Die Banane ist schon _ .|gelb|lila|blau|The banana is already yellow.|gelb = yellow.
+G|☃️|Im Winter ist der Schnee _ .|weiß|schwarz|rot|In winter the snow is white.|weiß = white ↔ schwarz = black.
+T|🔵|Diese Farbe hier ist _ .|blau|This colour here is blue.|blau = blue.
+B|🚗|My new car is black.|Mein neues Auto ist schwarz.|schwarzes weiß|After sein the colour has no ending.
+B|👗|The dress is red and white.|Das Kleid ist rot und weiß.|rotes blau|After sein colours have no ending.
+R|🎨|Welche Farbe hat dein Fahrrad?|Es ist grün.|Es ist groß.|Es ist mein Fahrrad.|What colour is your bike? → It's green.|Welche Farbe? asks for a colour word.
+C|🐶|Mein Hund ist braun und weiß.|Tippe die Farben|Tap the colours|braun und weiß|Mein Hund|ist|My dog is brown and white.|braun = brown, weiß = white.
+S|Farbe 🎨|Größe 📏|rot/0;groß/1;blau/0;klein/1;gelb/0;lang/1|Colours vs. size words – both are adjectives.
+@set Menschen beschreiben
+G|😄|Meine Schwester lacht viel, sie ist sehr _ .|lustig|traurig|langweilig|My sister laughs a lot, she's very funny.|lustig = funny, cheerful.
+G|🥱|Am Abend nach der Arbeit bin ich oft sehr _ .|müde|jung|neu|In the evening after work I'm often very tired.|müde = tired.
+G|🏃|Mein Bruder macht jeden Tag Sport, er ist _ .|sportlich|faul|krank|My brother does sport every day, he's sporty.|sportlich = sporty ↔ faul = lazy.
+G|👶|Das Baby ist erst zwei Monate alt und sehr _ .|jung|alt|groß|The baby is only two months old and very young.|jung = young ↔ alt = old.
+T|🤒|Ich habe Fieber, ich bin heute _ .|krank|I have a fever, I'm ill today.|krank = ill ↔ gesund = healthy.
+B|👩|My mother is small, slim and very nice.|Meine Mutter ist klein, schlank und sehr nett.|groß kleine|After sein: klein, schlank, nett – no endings.
+B|🙂|I think Tom from my course is very nice.|Ich finde Tom aus meinem Kurs sehr nett.|nette nettes|After finden the adjective has no ending.
+R|🧑‍💼|Wie ist dein neuer Chef?|Er ist nett, aber manchmal streng.|Er ist 40 Jahre.|Er heißt Thomas Müller.|What's your new boss like? → He's nice, but sometimes strict.|Wie ist …? = What is he like? → answer with adjectives.
+C|👨|Mein Vater ist groß und hat braune Haare.|Tippe das Adjektiv nach sein|Tap the adjective after sein|groß|braune Haare|Mein Vater ist|My father is tall and has brown hair.|After ist comes groß – without an ending.
+M|😊=glücklich;😢=traurig;😡=wütend;😴=müde;🤢=krank|Feelings are adjectives too.
+@set Dinge und Orte
+G|🔊|Die Musik ist sehr _ , ich kann nicht schlafen.|laut|leise|klein|The music is very loud, I can't sleep.|laut = loud ↔ leise = quiet.
+G|🏡|Das Dorf ist klein und sehr _ , denn es gibt keine Autos.|ruhig|laut|voll|The village is small and very quiet, because there are no cars.|ruhig = quiet, calm.
+G|🏨|Das Hotelzimmer ist sauber, aber mit 10 Quadratmetern sehr _ .|klein|groß|weit|The hotel room is clean, but with 10 square metres very small.|10 m² is small: klein.
+G|🍕|Die Pizza in diesem Restaurant ist _ , ich esse noch ein Stück.|lecker|schlecht|furchtbar|The pizza in this restaurant is delicious, I'll have another piece.|lecker = tasty, delicious.
+T|📱|Mein Handy ist nicht alt, es ist ganz _ .|neu|My phone isn't old, it's brand new.|For things: alt ↔ neu.
+B|🏠|Our flat in the centre is very bright and quiet.|Unsere Wohnung im Zentrum ist sehr hell und ruhig.|dunkel helle|After sein: no endings.
+B|🎬|We think the film is boring and too long.|Wir finden den Film langweilig und zu lang.|langweiligen lustig|finden + thing + adjective without ending.
+R|🍲|Wie schmeckt dir die Suppe von deiner Oma?|Sehr gut, sie ist wirklich lecker!|Sie ist blau und rund.|Sie ist im Topf in der Küche.|How do you like your grandma's soup? → Very good, it's really delicious!|Wie schmeckt …? asks for a taste adjective.
+C|☕|Der Kaffee in diesem Café ist billig, aber sehr gut.|Tippe das erste Adjektiv|Tap the first adjective|billig|aber sehr gut|in diesem Café|The coffee in this café is cheap but very good.|billig = cheap comes first; gut comes second.
+S|positiv 😊|negativ 😞|schön/0;hässlich/1;sauber/0;schmutzig/1;lecker/0;langweilig/1|Learn adjectives together with their feeling.
+@set Sehr, zu und finden
+G|👖|Die Hose ist leider zu _ , ich brauche eine Größe kleiner.|groß|klein|kurz|Unfortunately the trousers are too big, I need a smaller size.|zu = too: zu groß → you need smaller.
+G|💶|Das Auto kostet 80 000 Euro, das ist für mich viel zu _ .|teuer|billig|langsam|The car costs 80,000 euros, that's much too expensive for me.|zu teuer = too expensive.
+G|🎵|Wie findest du die Musik auf der Party? – Ich finde sie wirklich _ .|toll|tolle|toller|How do you like the music at the party? – I think it's really great.|After finden the adjective has no ending.
+G|🏰|Die Stadt ist sehr _ , sie hat viele Kirchen und kleine Straßen.|alt|alte|alter|The town is very old, it has lots of churches and small streets.|After sein the adjective has no ending.
+T|🥶|Es ist minus zehn Grad und windig, es ist sehr _ .|kalt|It's minus ten degrees and windy, it's very cold.|kalt = cold ↔ warm.
+B|📚|I'm not reading the book, because it is too long and boring.|Ich lese das Buch nicht, denn es ist zu lang und langweilig.|lange sehr|zu + adjective = too (negative).
+B|🧑‍🍳|I find the food in this restaurant very good, but too expensive.|Ich finde das Essen in diesem Restaurant sehr gut, aber zu teuer.|gute teures|After finden: gut, teuer – no ending.
+R|👟|Wie findest du meine neuen Schuhe für die Hochzeit?|Ich finde sie super, aber ein bisschen zu teuer!|Ich finde sie supere, aber ein bisschen zu teuer!|Ich finde super sie, aber ein bisschen zu teuer!|How do you like my new shoes for the wedding? → I think they're great, but a bit too expensive!|finden + pronoun + adjective without ending.
+C|🏠|Wir finden die Wohnung im Zentrum schön, aber leider zu teuer.|Tippe, was zu viel ist|Tap what is too much|zu teuer|Wir finden|die Wohnung im Zentrum schön|We think the flat in the centre is nice, but unfortunately too expensive.|zu + adjective = too much of something.
+M|📏=lang;🤏=kurz;🏋️=schwer;🎈=leicht|Opposite pairs: lang ↔ kurz, schwer ↔ leicht.
+
+@topic a2-07
+lv: A1.2
+n: 7
+t: Adjektivdeklination
+de: Adjektivendungen mit Artikel
+en: Adjective endings before a noun (Nominativ and Akkusativ)
+ic: 🧩
+rule: Before a noun the adjective gets an ending. After der, die, das it is -e (plural and den: -en). After ein the adjective shows the gender: ein neuer Tisch, ein neues Bett.
+row: der neue Tisch | the new table (m)
+row: die neue Lampe | the new lamp (f)
+row: das neue Bett | the new bed (n)
+row: die neuen Stühle | the new chairs (plural)
+row: ein neuer Tisch | a new table (m)
+row: eine neue Lampe | a new lamp (f)
+row: ein neues Bett | a new bed (n)
+row: Akkusativ: den neuen Tisch / einen neuen Tisch | only masculine changes in the Akkusativ
+row: Akkusativ: die neue Lampe, das neue Bett, ein neues Bett | feminine and neuter stay the same
+row: mein, dein, kein work like ein | mein alter Freund, keinen großen Hund
+@set Der, die, das + -e
+G|🍎|Der _ Apfel ist süß.|rote|roter|rotes|The red apple is sweet.|After der (Nominativ): -e.
+G|🌹|Die _ Rose ist schön.|rote|roten|roter|The red rose is beautiful.|After die (singular): -e.
+G|🏠|Das _ Haus ist teuer.|neue|neues|neuen|The new house is expensive.|After das: -e.
+G|👟|Die _ Schuhe sind bequem.|neuen|neue|neuer|The new shoes are comfortable.|Plural after die: -en.
+T|🐕|Der _ Hund heißt Bello. (klein)|kleine|The small dog is called Bello.|der + adjective → -e: der kleine Hund.
+B|🚗|The black car is fast.|Das schwarze Auto ist schnell.|schwarzes schnelle|After das: -e. After ist: no ending.
+B|👧|The small child is tired.|Das kleine Kind ist müde.|kleines müdes|After das: kleine. After ist: müde.
+R|🧥|Welche Jacke gehört dir?|Die blaue Jacke.|Die blauen Jacke.|Die blauer Jacke.|Which jacket is yours? → The blue jacket.|die (singular) + adjective → -e.
+C|🏫|Die neue Lehrerin kommt aus Spanien.|Tippe das Adjektiv|Tap the adjective|neue|Die|Lehrerin kommt|The new teacher comes from Spain.|After die: neue (-e).
+S|-e (Singular)|-en (Plural)|der alte Mann/0;die alten Männer/1;das kleine Kind/0;die kleinen Kinder/1;die junge Frau/0;die jungen Frauen/1|Singular after der/die/das: -e; plural: -en.
+@set Ein + Endung
+G|🪑|Das ist ein _ Stuhl aus Holz.|neuer|neue|neues|That is a new wooden chair.|ein + masculine: -er (ein neuer Stuhl).
+G|📚|Das ist ein _ Buch für Kinder.|gutes|guter|gute|That is a good book for children.|ein + neuter: -es (ein gutes Buch).
+G|🏙️|München ist eine _ Stadt in Bayern.|schöne|schöner|schönes|Munich is a beautiful city in Bavaria.|eine + feminine: -e.
+G|👨|Mein Opa ist ein _ Mann.|alter|alte|alten|My grandpa is an old man.|ein + masculine (Nominativ): -er.
+T|🐱|Unsere Katze ist ein _ Tier. (klein)|kleines|Our cat is a small animal.|das Tier → ein kleines Tier (-es).
+B|🌳|Behind the house is a big garden.|Hinter dem Haus ist ein großer Garten.|große großes|der Garten → ein großer Garten.
+B|🏨|Here is a cheap hotel at the station.|Hier ist ein billiges Hotel am Bahnhof.|billiger billige|das Hotel → ein billiges Hotel.
+R|🐶|Was ist das da?|Das ist ein kleiner Hund.|Das ist ein kleine Hund.|Das ist ein kleines Hund.|What is that there? → That's a small dog.|der Hund → ein kleiner Hund.
+C|🍷|Das ist ein guter Wein aus Italien.|Tippe das Adjektiv|Tap the adjective|guter|ein|Wein aus Italien|That is a good wine from Italy.|der Wein → ein guter Wein (-er).
+M|🧔=ein alter Mann;👩=eine junge Frau;🏠=ein neues Haus;🚲=ein schnelles Fahrrad|After ein the ending shows the gender: -er (m), -e (f), -es (n).
+@set Akkusativ: -en
+G|🛋️|Wir kaufen heute im Möbelhaus den _ Tisch.|großen|große|großer|Today we're buying the big table at the furniture store.|Akkusativ masculine: den großen (-en).
+G|🎒|Er hat für die Reise einen _ Rucksack.|blauen|blauer|blaue|He has a blue backpack for the trip.|einen + adjective → -en.
+G|🧣|Im Winter suche ich eine _ Mütze.|warme|warmen|warmer|In winter I'm looking for a warm hat.|Feminine Akkusativ = Nominativ: eine warme.
+G|📖|Am Abend lesen wir ein _ Buch.|spannendes|spannenden|spannender|In the evening we read an exciting book.|Neuter Akkusativ = Nominativ: ein spannendes.
+T|🐕|Seit einem Jahr haben wir einen _ Hund. (braun)|braunen|We've had a brown dog for a year.|einen + adjective → -en.
+B|☕|In the morning I drink a hot coffee.|Am Morgen trinke ich einen heißen Kaffee.|heißer ein|der Kaffee → einen heißen Kaffee.
+B|🧥|She buys the red coat in the city.|Sie kauft den roten Mantel in der Stadt.|roter dem|Akkusativ masculine: den roten Mantel.
+R|🥗|Was möchten Sie heute essen?|Einen grünen Salat, bitte.|Ein grüner Salat, bitte.|Einen grüner Salat, bitte.|What would you like to eat today? → A green salad, please.|möchten + Akkusativ: einen grünen Salat.
+C|💻|Mein Bruder braucht jetzt einen neuen Laptop.|Tippe den Akkusativ|Tap the accusative|einen neuen Laptop|Mein Bruder|braucht jetzt|My brother needs a new laptop now.|der Laptop → einen neuen Laptop (Akkusativ).
+S|Nominativ|Akkusativ|der neue Tisch/0;den neuen Tisch/1;ein alter Mann/0;einen alten Mann/1;der kleine Hund/0;einen kleinen Hund/1|Masculine Akkusativ: den / einen + adjective-en.
+@set Mein, kein + Adjektiv
+G|👫|Morgen kommt mein _ Freund aus der Schule zu Besuch.|alter|alte|alten|Tomorrow my old friend from school comes to visit.|mein works like ein: mein alter Freund (-er).
+G|🚗|Ich habe kein _ Auto, mein Auto ist sehr alt.|neues|neue|neuer|I don't have a new car, my car is very old.|kein + neuter: -es.
+G|👩|Meine _ Schwester wohnt seit zwei Jahren in Wien.|kleine|kleiner|kleinen|My little sister has been living in Vienna for two years.|meine + feminine: -e.
+G|🌻|Wir wohnen in der Stadt und haben keinen _ Garten.|großen|große|großer|We live in the city and don't have a big garden.|keinen + adjective → -en.
+T|👕|Heute trage ich mein _ T-Shirt mit dem Hund. (blau)|blaues|Today I'm wearing my blue T-shirt with the dog.|das T-Shirt → mein blaues T-Shirt.
+B|🏠|Our old house in the village is big and bright.|Unser altes Haus im Dorf ist groß und hell.|alter alte|unser + neuter: -es.
+B|👵|On Sunday I visit my old grandma in Hamburg.|Am Sonntag besuche ich meine alte Oma in Hamburg.|alten alter|meine + feminine: -e.
+R|⚽|Was kaufst du für deinen Sohn?|Einen roten Ball und ein neues Spiel.|Ein roter Ball und ein neues Spiel.|Einen roter Ball und ein neues Spiel.|What are you buying for your son? → A red ball and a new game.|kaufen + Akkusativ: einen roten Ball.
+C|🍕|Er isst heute keine große Pizza, nur einen Salat.|Tippe das Adjektiv|Tap the adjective|große|keine|nur einen Salat|Today he isn't eating a large pizza, only a salad.|keine + feminine: -e.
+M|🎩=ein schwarzer Hut;👜=eine braune Tasche;👕=ein weißes T-Shirt;⌚=eine goldene Uhr|-er = der word, -e = die word, -es = das word.
+@set Alles gemischt
+G|🏨|Für unseren Urlaub in Italien suchen wir ein _ Hotel am Meer.|günstiges|günstigen|günstiger|For our holiday in Italy we're looking for an inexpensive hotel by the sea.|Neuter Akkusativ: ein günstiges Hotel.
+G|🎂|Der _ Kuchen auf dem Tisch ist für dich, denn du hast Geburtstag.|frische|frischen|frischer|The fresh cake on the table is for you, because it's your birthday.|Der Kuchen is the subject (Nominativ): der frische.
+G|🍷|Zum Abendessen trinke ich mit meiner Frau den _ Wein aus Frankreich.|roten|rote|roter|With dinner I drink the red wine from France with my wife.|den + adjective → -en.
+G|👨‍🍳|In unserem Restaurant arbeitet seit Montag ein _ Koch aus Italien.|neuer|neuen|neue|A new cook from Italy has been working in our restaurant since Monday.|Subject (Nominativ) masculine after ein: -er.
+T|🌆|Berlin ist eine _ Stadt mit vielen Museen und Parks. (interessant)|interessante|Berlin is an interesting city with many museums and parks.|eine + feminine: -e.
+B|🧑‍🎓|In my German course I have a nice teacher from Vienna.|In meinem Deutschkurs habe ich einen netten Lehrer aus Wien.|netter nette|Akkusativ masculine: einen netten.
+B|🐕|In the garden the big dog sees the small cat in the tree.|Im Garten sieht der große Hund die kleine Katze auf dem Baum.|großen kleinen|Subject: der große; object (f): die kleine.
+R|🛍️|Welchen Pullover nimmst du für den Winter?|Ich nehme den grauen Pullover.|Ich nehme der graue Pullover.|Ich nehme den graue Pullover.|Which jumper are you taking for the winter? → I'm taking the grey jumper.|nehmen + Akkusativ: den grauen.
+C|🚲|Mein Bruder kauft ein neues Fahrrad und einen sicheren Helm.|Tippe den maskulinen Akkusativ|Tap the masculine accusative|einen sicheren Helm|ein neues Fahrrad|Mein Bruder kauft|My brother buys a new bike and a safe helmet.|der Helm → einen sicheren Helm.
+S|ein …er (der-Wort)|ein …es (das-Wort)|Tisch/0;Bett/1;Stuhl/0;Sofa/1;Schrank/0;Regal/1|ein neuer Tisch, Stuhl, Schrank; ein neues Bett, Sofa, Regal.
+
+@topic a2-08
+lv: A1.2
+n: 8
+t: Komparativ und Superlativ
+de: größer, schöner, am schönsten
+en: Comparing things: bigger, the biggest; als and wie
+ic: 🏆
+rule: Comparative = adjective + -er, then als: Tom ist größer als Max. Superlative = am + adjective + -sten: Lisa ist am größten. Same = so … wie. Short words often get an umlaut: alt → älter.
+row: klein – kleiner – am kleinsten | small – smaller – smallest
+row: schön – schöner – am schönsten | beautiful – more beautiful – most beautiful
+row: alt – älter – am ältesten | old – older – oldest
+row: groß – größer – am größten | big – bigger – biggest
+row: jung – jünger – am jüngsten | young – younger – youngest
+row: gut – besser – am besten | good – better – best
+row: viel – mehr – am meisten | much – more – most
+row: gern – lieber – am liebsten | like – prefer – like most
+row: Tom ist größer als Max. | Tom is taller than Max.
+row: Tom ist so groß wie Max. | Tom is as tall as Max.
+@set Komparativ: -er
+G|🐘|Elefanten sind _ als Hunde.|größer|groß|am größten|Elephants are bigger than dogs.|groß → größer (+ umlaut) + als.
+G|🐭|Mäuse sind _ als Katzen.|kleiner|klein|kleinste|Mice are smaller than cats.|klein → kleiner + als.
+G|🚀|Raketen sind _ als Autos.|schneller|schnell|schnellste|Rockets are faster than cars.|schnell → schneller + als.
+G|📏|Er ist größer _ ich.|als|wie|dann|He is taller than me.|After a comparative use als.
+T|🌡️|Heute ist es _ als gestern. (warm)|wärmer|Today it's warmer than yesterday.|warm → wärmer (with umlaut).
+B|🚲|The bike is cheaper.|Das Fahrrad ist billiger.|billig als|billig → billiger.
+B|👧|Anna is younger than Tom.|Anna ist jünger als Tom.|junger wie|jung → jünger (with umlaut).
+R|🏙️|Ist Berlin größer als Köln?|Ja, viel größer.|Ja, viel großer.|Ja, viel mehr groß.|Is Berlin bigger than Cologne? → Yes, much bigger.|groß → größer with umlaut; never mehr groß.
+C|🍵|Tee ist gesünder als Cola.|Tippe den Komparativ|Tap the comparative|gesünder|Tee ist|als Cola|Tea is healthier than cola.|gesund → gesünder (+ umlaut, -er).
+S|Grundform|Komparativ|klein/0;kleiner/1;alt/0;älter/1;schnell/0;schneller/1|Comparative = adjective + -er.
+@set Superlativ: am -sten
+G|🐆|Der Gepard läuft im Zoo _ schnellsten.|am|im|an|The cheetah runs the fastest in the zoo.|Superlative: am + adjective + -sten.
+G|👴|In unserer Familie ist Opa am _ .|ältesten|älter|alt|In our family grandpa is the oldest.|alt → am ältesten (-esten after t).
+G|🧒|In der Klasse ist Mia am _ .|kleinsten|kleiner|kleinste|In the class Mia is the smallest.|am + klein + -sten.
+G|💰|Das Haus ist am _ .|teuersten|teurer|teuer|The house is the most expensive.|teuer → am teuersten.
+T|🌞|Im Juli ist es meistens am _ . (warm)|wärmsten|In July it's usually warmest.|warm → am wärmsten (with umlaut).
+B|🏃|Lisa runs the fastest in our class.|Lisa läuft in unserer Klasse am schnellsten.|schneller als|Superlative: am schnellsten.
+B|🐋|The blue whale is the biggest.|Der Blauwal ist am größten.|größer groß|groß → am größten.
+R|🥭|Welches Obst ist am süßesten?|Die Mango ist am süßesten.|Die Mango ist süßer am.|Die Mango ist am süß.|Which fruit is the sweetest? → The mango is the sweetest.|süß → am süßesten (extra -e- after ß).
+C|🏆|Unser Team spielt dieses Jahr am besten.|Tippe den Superlativ|Tap the superlative|am besten|Unser Team|dieses Jahr|Our team plays the best this year.|gut → besser → am besten.
+S|Komparativ|Superlativ|größer/0;am größten/1;schöner/0;am schönsten/1;älter/0;am ältesten/1|Comparative: -er; superlative: am … -sten.
+@set Gut, viel, gern
+G|⚽|Ich spiele gut Fußball, aber mein Bruder spielt _ .|besser|guter|mehr gut|I play football well, but my brother plays better.|gut → besser (irregular).
+G|🍫|Ich esse gern Äpfel, aber _ esse ich Schokolade.|lieber|gerner|mehr gern|I like eating apples, but I prefer chocolate.|gern → lieber (irregular).
+G|🍕|Was isst du am _ ? – Pizza mit Käse!|liebsten|gernsten|lieber|What do you like eating most? – Pizza with cheese!|gern → lieber → am liebsten.
+G|💶|Lisa hat noch _ Geld als Tom.|mehr|vieler|meisten|Lisa has even more money than Tom.|viel → mehr (irregular).
+T|🎓|In Mathe ist Paul von allen Schülern am _ .|besten|In maths Paul is the best of all the students.|gut → besser → am besten.
+B|🫖|In the evening I prefer drinking tea with honey.|Am Abend trinke ich lieber Tee mit Honig.|gerner besser|gern → lieber = prefer.
+B|🎤|Anna sings the best in our choir.|Anna singt in unserem Chor am besten.|guter besser|gut → am besten.
+R|☕|Trinkst du lieber Kaffee oder Tee?|Ich trinke lieber Tee.|Ich trinke gerner Tee.|Ich trinke am lieber Tee.|Do you prefer coffee or tea? → I prefer tea.|gern → lieber; gerner does not exist.
+C|🍰|Am Sonntag isst mein Vater am meisten Kuchen.|Tippe den Superlativ|Tap the superlative|am meisten|Am Sonntag|mein Vater|On Sunday my father eats the most cake.|viel → mehr → am meisten.
+S|unregelmäßig|regelmäßig (-er)|besser/0;lieber/0;mehr/0;kleiner/1;schneller/1;billiger/1|gut, gern and viel have special forms: besser, lieber, mehr.
+@set Als oder wie
+G|👯|Lisa ist jetzt schon genauso groß _ ihre ältere Schwester.|wie|als|dann|Lisa is already just as tall as her older sister now.|genauso … wie = just as … as.
+G|🍏|Im Sommer sind Äpfel auf dem Markt billiger _ Erdbeeren.|als|wie|so|In summer apples at the market are cheaper than strawberries.|Comparative + als.
+G|🐕|Mein Hund ist drei Jahre alt, also genauso alt _ deine Katze.|wie|als|von|My dog is three years old, so just as old as your cat.|genauso … wie = just as … as.
+G|🏠|Unser Haus ist nicht so groß _ euer Haus am See.|wie|als|dann|Our house is not as big as your house by the lake.|nicht so … wie = not as … as.
+T|🚆|Von Berlin nach Hamburg ist der Zug viel schneller _ der Bus.|als|From Berlin to Hamburg the train is much faster than the bus.|Comparative + als.
+B|👦|Tom is only twelve and already as tall as his father.|Tom ist erst zwölf und schon so groß wie sein Vater.|als größer|so + adjective + wie = as … as.
+B|🌧️|Today it is colder and windier than yesterday.|Heute ist es kälter und windiger als gestern.|wie kalter|kalt → kälter + als.
+R|🍝|Kochst du so gut wie deine Mutter?|Nein, meine Mutter kocht besser als ich.|Nein, meine Mutter kocht besser wie ich.|Nein, meine Mutter kocht gut als ich.|Do you cook as well as your mother? → No, my mother cooks better than me.|besser + als, never besser wie.
+C|🐱|Meine dicke Katze ist schwerer als dein kleiner Hund.|Tippe das Vergleichswort|Tap the comparison word|als|Meine dicke Katze|dein kleiner Hund|My fat cat is heavier than your little dog.|After schwerer (comparative) comes als.
+S|… als|… wie|größer/0;so groß/1;besser/0;genauso gut/1;mehr/0;nicht so alt/1|Comparative + als; so / genauso / nicht so + adjective + wie.
+@set Alles zusammen
+G|🏔️|Die Zugspitze ist sehr hoch, aber der Mount Everest ist am _ .|höchsten|hochsten|höher|The Zugspitze is very high, but Mount Everest is the highest.|hoch → höher → am höchsten.
+G|🌍|Russland ist viel _ als Deutschland und hat sehr kalte Winter.|größer|am größten|so groß|Russia is much bigger than Germany and has very cold winters.|als needs the comparative: größer.
+G|👶|Mein Bruder ist fünf und ich bin zehn, also ist er _ als ich.|jünger|junger|am jüngsten|My brother is five and I'm ten, so he is younger than me.|jung → jünger + als.
+G|📱|Das neue Handy ist besser, aber leider auch viel _ als das alte.|teurer|teuer|am teuersten|The new phone is better, but unfortunately also much more expensive than the old one.|teuer → teurer (the e in -er drops).
+T|🎵|Welche Musik hörst du am Wochenende im Auto am _ ? (gern)|liebsten|Which music do you like listening to most in the car at the weekend?|gern → lieber → am liebsten.
+B|🧒|In our family my little sister is the youngest and the funniest.|In unserer Familie ist meine kleine Schwester am jüngsten und am lustigsten.|jünger als|jung → am jüngsten; lustig → am lustigsten.
+B|🍰|I think this cake is much better than the pizza from yesterday.|Ich finde diesen Kuchen viel besser als die Pizza von gestern.|guter wie|gut → besser + als.
+R|🏙️|Welche Stadt in Europa findest du am schönsten?|Ich finde Wien am schönsten, denn es ist sehr elegant.|Ich finde Wien am schöner, denn es ist sehr elegant.|Ich finde Wien schönsten, denn es ist sehr elegant.|Which city in Europe do you think is the most beautiful? → I think Vienna is the most beautiful, because it's very elegant.|Superlative: am schönsten.
+C|🐶|Bello ist größer als Rex, aber Rex läuft viel schneller als Bello.|Tippe den zweiten Komparativ|Tap the second comparative|schneller|größer als Rex|Bello ist|Bello is bigger than Rex, but Rex runs much faster than Bello.|schnell → schneller is the second comparative.
+M|🥉=gut;🥈=besser;🥇=am besten;📈=mehr|gut → besser → am besten; viel → mehr.

@@ -1,0 +1,364 @@
+// mix_3: a1-13 Imperativ, a1-14 Trennbare Verben, a1-15 Präpositionen, a2-01 Dativ, a2-02 Dativpräpositionen
+
+@topic a1-13
+lv: A1.1
+n: 13
+t: Imperativ
+de: Befehle und Bitten
+en: Giving commands and instructions
+ic: 📢
+rule: Sie-form: infinitive + Sie (Kommen Sie!). du-form: the du verb without -st and without du (Komm!). ihr-form: the ihr verb without ihr (Kommt!).
+row: Kommen Sie! | Come! (polite)
+row: Komm! | Come! (to one friend)
+row: Kommt! | Come! (to several friends)
+row: Nimm! · Iss! · Lies! · Gib! | Take! · Eat! · Read! · Give! (e → i stays)
+row: Fahr langsam! (not Fähr) | Drive slowly! (a → ä does not happen)
+row: Sei leise! · Seid leise! · Seien Sie leise! | Be quiet! (du · ihr · Sie)
+row: Ruf mich an! | Call me! (prefix at the end)
+row: Bitte setzen Sie sich! | Please sit down!
+@set Die Sie-Form
+G|🚪|_ Sie bitte herein!|Kommen|Kommt|Komm|Please come in!|Sie-form: infinitive + Sie: Kommen Sie!
+G|📖|Lesen _ bitte den Text!|Sie|du|ihr|Please read the text!|In the Sie-form, Sie always stays right after the verb.
+G|✍️|_ Sie Ihren Namen hier!|Schreiben|Schreibt|Schreib|Write your name here!|Sie-form = infinitive + Sie: Schreiben Sie!
+G|🪑|Bitte _ Sie Platz!|nehmen|nimm|nehmt|Please take a seat!|The Sie-form always uses the infinitive: nehmen Sie.
+T|🔊|_ Sie bitte langsam!|Sprechen|Please speak slowly!|Sie-form: infinitive sprechen + Sie.
+B|👂|Please listen!|Hören Sie bitte zu!|Hört du|Verb first, then Sie; the prefix zu goes to the end.
+B|⏳|Please wait here!|Warten Sie bitte hier!|Wartet du|Polite command: infinitive + Sie at the start.
+R|🧑‍⚕️|Der Arzt sagt:|Öffnen Sie bitte den Mund!|Öffnet Sie bitte den Mund!|Öffne Sie bitte den Mund!|The doctor says: → Please open your mouth!|A doctor uses the polite form: Öffnen Sie …!
+C|🛂|Zeigen Sie bitte Ihren Pass!|Tippe das Verb|Tap the verb|Zeigen|Sie|Ihren Pass|Please show your passport!|In a command the verb comes first.
+M|🚪=Kommen Sie!;📖=Lesen Sie!;✍️=Schreiben Sie!;🍽️=Essen Sie!;🛑=Warten Sie!|Sie-form: infinitive + Sie.
+@set Die du-Form
+G|🏃|_ schnell, der Bus kommt gleich!|Lauf|Läuf|Läufst|Run fast, the bus is coming soon!|du-form: no -st, no du, and no umlaut: Lauf!
+G|🎒|_ bitte deine Tasche mit, Max!|Nimm|Nehm|Nimmst|Please take your bag with you, Max!|nehmen → du nimmst → Nimm! (the i stays).
+G|📚|_ das Buch, es ist wirklich toll!|Lies|Les|Liest|Read the book, it's really great!|lesen → du liest → Lies!
+G|🍎|_ doch einen Apfel zum Frühstück!|Iss|Ess|Isst|Eat an apple for breakfast!|essen → du isst → Iss!
+T|📞|_ mich morgen Nachmittag an!|Ruf|Call me tomorrow afternoon!|anrufen → du rufst an → Ruf … an!
+T|☕|_ mir bitte den Kaffee und den Zucker!|Gib|Please give me the coffee and the sugar!|geben → du gibst → Gib!
+B|🚗|Please drive slowly in the city!|Fahr bitte langsam in der Stadt!|Fähr fährst|No umlaut in the du-command: fahren → Fahr!
+B|🧹|Please tidy up your room today!|Räum bitte heute dein Zimmer auf!|Räumst du|du-form: no -st and no du; auf goes to the end.
+R|😢|Dein Freund ist traurig. Du sagst:|Sei nicht traurig!|Bist nicht traurig!|Seid nicht traurig!|Your friend is sad. You say: → Don't be sad!|sein is irregular: du-form Sei!
+S|du-Form|Sie-Form|Komm!/0;Kommen Sie!/1;Nimm!/0;Nehmen Sie!/1;Lies!/0;Lesen Sie!/1|The du-form has no pronoun; the Sie-form keeps Sie.
+@set Die ihr-Form
+G|👧|Kinder, _ bitte leise, denn das Baby schläft jetzt!|seid|sei|seien|Children, please be quiet, because the baby is sleeping now!|sein → ihr-form: Seid!
+G|🥦|Kinder, _ heute Abend auch euer Gemüse!|esst|iss|essen|Children, eat your vegetables too this evening!|ihr-form = ihr verb without ihr: ihr esst → Esst!
+G|🎉|Tim und Lisa, _ doch am Samstag mit zur Party!|kommt|komm|kommen|Tim and Lisa, come along to the party on Saturday!|Two friends → ihr-form: Kommt … mit!
+G|📝|Schüler, _ jetzt bitte den Text auf Seite zehn!|lest|lies|lesen|Pupils, please read the text on page ten now!|ihr lest → Lest! No e → ie change in the ihr-form.
+T|🧥|Jungs, _ eure Jacken an, es ist kalt draußen!|zieht|Boys, put your jackets on, it's cold outside!|anziehen: ihr zieht an → Zieht … an!
+T|🗣️|Kinder, _ bitte lauter, ich höre euch nicht!|sprecht|Children, please speak louder, I can't hear you!|ihr sprecht → Sprecht!
+B|🙌|Children, please help me in the kitchen!|Kinder, helft mir bitte in der Küche!|hilf helfen|helfen → ihr helft → Helft!
+B|🚌|Kids, wait for the bus at the stop!|Kinder, wartet an der Haltestelle auf den Bus!|wartest warten|ihr wartet → Wartet!
+C|👨‍🏫|Öffnet eure Bücher auf Seite zwanzig, Kinder!|Tippe den Imperativ|Tap the imperative|Öffnet|eure Bücher|Kinder|Open your books at page twenty, children!|Öffnet is the ihr-form command.
+M|👂=Hört!;👀=Seht!;✏️=Schreibt!;🏃=Lauft!;🎤=Singt!|ihr-form: the ihr verb without ihr.
+@set Alle Formen
+G|🍕|Herr Meier, _ Sie heute Abend unbedingt die Pizza mit Pilzen!|probieren|probier|probiert|Mr Meier, be sure to try the pizza with mushrooms this evening!|Herr Meier → polite form: probieren Sie.
+G|🧸|Max, _ bitte vor dem Abendessen dein Spielzeug auf!|räum|räumen|räumt|Max, please tidy up your toys before dinner!|One child → du-form: Räum … auf!
+G|🎂|Anna und Ben, _ euch an den Tisch, der Kuchen ist fertig!|setzt|setz|setzen|Anna and Ben, sit down at the table, the cake is ready!|Two people → ihr-form: setzt euch.
+G|👶|Mama, _ mir bitte bei den Hausaufgaben, sie sind so schwer!|hilf|helf|hilfst|Mum, please help me with my homework, it's so hard!|helfen → du hilfst → Hilf!
+T|🤫|Frau Klein, _ Sie bitte leise, die Kinder schlafen schon!|seien|Mrs Klein, please be quiet, the children are already asleep!|sein → Sie-form: Seien Sie!
+T|🛒|Papa, _ bitte nach der Arbeit Milch und Brot ein!|kauf|Dad, please buy milk and bread after work!|einkaufen → du-form: Kauf … ein!
+B|🌧️|Take an umbrella with you, Lena, it's raining today!|Nimm einen Regenschirm mit, Lena, es regnet heute!|Nehm nimmst|nehmen → Nimm! (e → i, no -st).
+B|🛋️|Please sit down, Mr Braun, the doctor is coming soon!|Setzen Sie sich bitte, Herr Braun, der Arzt kommt gleich!|Setzt dich|Polite command: Setzen Sie sich!
+R|📱|Dein Freund fragt: „Wann soll ich dich anrufen?“|Ruf mich heute Abend an!|Rufst mich heute Abend an!|Ruft mich heute Abend an!|Your friend asks: When should I call you? → Call me tonight!|One friend → du-form: Ruf … an!
+S|du-Form|ihr-Form|Geh!/0;Geht!/1;Hilf!/0;Helft!/1;Sei!/0;Seid!/1|du-form: no ending; ihr-form: ending -t (sein: Seid!).
+@set Bitten und Tipps
+G|🚦|Tom, _ nicht bei Rot über die Straße, das ist sehr gefährlich!|geh|geht|gehst|Tom, don't cross the street on red, that's very dangerous!|One person → du-form: Geh!
+G|🥤|Lukas, _ nicht so viel Cola, denn das ist nicht gut für dich!|trink|trinkt|trinkst|Lukas, don't drink so much cola, because it's not good for you!|One person → du-form: Trink!
+G|😬|_ doch nicht so nervös, Sarah, du schaffst die Prüfung bestimmt!|Sei|Bist|Seid|Don't be so nervous, Sarah, you'll definitely pass the exam!|One friend → Sei! (from sein).
+G|🌙|Kinder, _ jetzt ins Bett, denn morgen müsst ihr früh aufstehen!|geht|geh|gehen|Children, go to bed now, because tomorrow you have to get up early!|Several children → ihr-form: Geht!
+T|🔑|Lisa, _ den Schlüssel nicht und schließ bitte die Tür ab!|vergiss|Lisa, don't forget the key and please lock the door!|vergessen → du vergisst → Vergiss!
+T|📺|Herr Weber, _ Sie bitte den Fernseher aus, die Kinder wollen jetzt schlafen!|machen|Mr Weber, please turn off the TV, the children want to sleep now!|Sie-form: machen Sie … aus.
+B|🧘|Please don't be angry, Mrs Schmidt, the bus was late today!|Seien Sie bitte nicht böse, Frau Schmidt, der Bus hatte heute Verspätung!|Sind Seid|sein → Sie-form: Seien Sie!
+B|📚|Children, take your books with you and don't forget your pens!|Kinder, nehmt eure Bücher mit und vergesst eure Stifte nicht!|nimm nehmen|ihr-form: nehmt, vergesst (no e → i in the ihr-form).
+C|🍲|Iss bitte deine Suppe, Paul, sie wird sonst kalt!|Tippe den Imperativ|Tap the imperative|Iss|deine Suppe|Paul|Please eat your soup, Paul, otherwise it gets cold!|essen → Iss! (e → i, no du).
+R|🤕|Ich habe seit gestern starke Kopfschmerzen.|Trink viel Wasser und schlaf heute früh!|Trinkst viel Wasser und schläfst heute früh!|Trinken viel Wasser und schlafen heute früh!|I've had a bad headache since yesterday. → Drink lots of water and go to bed early today!|Advice to a friend uses the du-command.
+
+@topic a1-14
+lv: A1.1
+n: 14
+t: Trennbare Verben
+de: Verben mit Präfix am Satzende
+en: Separable verbs: the prefix goes to the end
+ic: ✂️
+rule: Some verbs have a prefix that splits off (auf|stehen). The verb is in position 2 and the prefix goes to the very end: Ich stehe um 7 Uhr auf. With a modal verb the verb stays in one piece at the end: Ich muss aufstehen.
+row: aufstehen → Ich stehe um 7 Uhr auf. | to get up → I get up at 7.
+row: einkaufen → Wir kaufen heute ein. | to shop → We go shopping today.
+row: anrufen → Er ruft mich an. | to call → He calls me.
+row: fernsehen → Sie sieht abends fern. | to watch TV → She watches TV in the evening.
+row: aufräumen → Ich räume mein Zimmer auf. | to tidy up → I tidy my room.
+row: mitkommen → Kommst du mit? | to come along → Are you coming along?
+row: anfangen → Der Film fängt um 8 Uhr an. | to start → The film starts at 8.
+row: Ich muss früh aufstehen. | I have to get up early. (modal → one piece)
+@set Das Präfix am Ende
+G|⏰|Ich stehe früh _ .|auf|fern|ein|I get up early.|aufstehen: the prefix auf goes to the end.
+G|🛒|Wir kaufen heute _ .|ein|fern|an|We go shopping today.|einkaufen: ein goes to the end.
+G|📞|Er ruft mich _ .|an|ein|fern|He calls me.|anrufen: an goes to the end.
+G|📺|Ich sehe abends _ .|fern|aus|mit|I watch TV in the evening.|fernsehen: fern goes to the end.
+T|🧹|Ich räume jetzt _ .|auf|I'm tidying up now.|aufräumen: auf goes to the end.
+T|🎬|Der Film fängt _ .|an|The film is starting.|anfangen: an goes to the end.
+B|🛍️|I go shopping today.|Ich kaufe heute ein.|einkaufe kaufen|kaufe is in position 2, ein at the end.
+B|🌅|He gets up early.|Er steht früh auf.|aufsteht stehen|steht is in position 2, auf at the end.
+C|📺|Lisa sieht abends fern.|Tippe das Präfix|Tap the prefix|fern|sieht|Lisa|Lisa watches TV in the evening.|The prefix of fernsehen sits at the very end.
+M|⏰=aufstehen;🛒=einkaufen;📞=anrufen;📺=fernsehen;🧹=aufräumen|Learn each separable verb with a picture.
+@set Konjugieren
+G|👩|Anna _ heute ihre Mutter an.|ruft|rufe|rufen|Anna calls her mother today.|Anna (sie) → ruft; an goes to the end.
+G|🧑|Du _ am Wochenende immer spät auf.|stehst|steht|stehe|You always get up late at the weekend.|du → stehst … auf.
+G|👨‍👩‍👧|Wir _ am Samstag die Küche auf.|räumen|räumt|räume|We tidy up the kitchen on Saturday.|wir → räumen … auf.
+G|🎉|_ du heute Abend mit ins Kino?|Kommst|Kommt|Komme|Are you coming along to the cinema tonight?|du → kommst … mit.
+T|🧒|Ihr _ jeden Tag zu viel fern.|seht|You (all) watch too much TV every day.|ihr → seht … fern.
+T|🏫|Der Unterricht _ um 8 Uhr an.|fängt|Class starts at 8.|anfangen: er/sie/es fängt (a → ä) … an.
+B|👦|My brother tidies his room.|Mein Bruder räumt sein Zimmer auf.|aufräumt räumen|räumt is in position 2, auf at the end.
+B|📲|We call grandma every Sunday.|Wir rufen jeden Sonntag Oma an.|anrufen ruft|Wir rufen … an: the prefix goes to the end.
+R|🛒|Was machst du am Samstag?|Ich kaufe mit meiner Mutter ein.|Ich einkaufe mit meiner Mutter.|Ich kaufen mit meiner Mutter ein.|What are you doing on Saturday? → I go shopping with my mother.|The prefix ein goes to the very end of the sentence.
+S|trennbar|nicht trennbar|aufstehen/0;einkaufen/0;fernsehen/0;besuchen/1;verstehen/1;bezahlen/1|The prefixes be- and ver- never split off.
+@set Fragen und Uhrzeit
+G|❓|Wann _ du morgen für die Arbeit auf?|stehst|aufstehst|steht|When do you get up for work tomorrow?|In questions too: stehst … auf.
+G|🎬|Wann fängt der Film heute im Kino _ ?|an|auf|ein|When does the film start at the cinema today?|anfangen: an goes to the end, even in questions.
+G|🛍️|_ ihr heute nach der Schule im Supermarkt ein?|Kauft|Einkauft|Kaufen|Are you (all) shopping at the supermarket after school today?|Yes/no question: verb first, prefix last.
+G|☎️|Rufst du mich heute Abend nach dem Essen _ ?|an|mit|ein|Will you call me tonight after dinner?|anrufen → Rufst du … an?
+T|🚆|Wann kommt der Zug aus Berlin am Bahnhof _ ?|an|When does the train from Berlin arrive at the station?|ankommen: an goes to the end.
+B|🙋|Are you coming along to Anna's party on Saturday?|Kommst du am Samstag mit zur Party bei Anna?|Mitkommst kommt|Question: verb first, mit after the time.
+B|⏰|On Monday I get up at 6 o'clock.|Am Montag stehe ich um 6 Uhr auf.|aufstehe steht|stehe is in position 2, auf at the very end.
+C|🛒|Wann kaufst du heute für das Wochenende ein?|Tippe das Präfix|Tap the prefix|ein|kaufst|Wann|When are you going shopping for the weekend today?|ein is the separated prefix of einkaufen.
+R|📺|Was machst du heute Abend nach der Arbeit?|Ich sehe ein bisschen fern.|Ich fernsehe ein bisschen.|Ich ein bisschen fernsehe.|What are you doing tonight after work? → I'm watching a bit of TV.|fernsehen splits: Ich sehe … fern.
+M|🚆=ankommen;🚪=aufmachen;🎉=mitkommen;🏁=anfangen;🛍️=einkaufen|Each prefix changes the meaning of the verb.
+@set Mit Modalverben
+G|⏰|Mein Zug fährt um sechs Uhr, also muss ich sehr früh _ .|aufstehen|stehen auf|aufstehe|My train leaves at six, so I have to get up very early.|After a modal verb the whole infinitive goes to the end: aufstehen.
+G|🛒|Kannst du heute nach der Arbeit im Supermarkt _ ?|einkaufen|kaufen ein|einkaufst|Can you go shopping at the supermarket after work today?|Modal verb + infinitive in one piece at the end.
+G|🧹|Du sollst dein Zimmer vor dem Besuch von Oma _ .|aufräumen|räumen auf|aufräumst|You should tidy your room before grandma's visit.|After sollen: aufräumen stays in one piece.
+G|📞|Ich möchte am Sonntag meine Oma in Hamburg _ .|anrufen|rufen an|anrufe|I'd like to call my grandma in Hamburg on Sunday.|möchte + infinitive: anrufen in one word at the end.
+T|🎉|Willst du am Freitagabend mit uns ins Kino _ ?|mitkommen|Do you want to come along to the cinema with us on Friday evening?|wollen + infinitive: mitkommen in one piece at the end.
+T|📺|Wir dürfen heute nach den Hausaufgaben eine Stunde _ .|fernsehen|Today we are allowed to watch TV for an hour after our homework.|dürfen + infinitive at the end: fernsehen.
+B|🌅|I have to get up early tomorrow and go to work.|Ich muss morgen früh aufstehen und zur Arbeit gehen.|stehe stehst|With a modal verb, the separable verb stays together at the end.
+B|🛍️|We want to go shopping in town with mum on Saturday.|Wir wollen am Samstag mit Mama in der Stadt einkaufen.|kaufe wollt|wollen + einkaufen in one piece at the end.
+R|🙋|Kommst du heute Abend mit ins Kino?|Nein, ich muss leider mein Zimmer aufräumen.|Nein, ich muss leider mein Zimmer räumen auf.|Nein, ich leider mein Zimmer aufräumen muss.|Are you coming to the cinema tonight? → No, sadly I have to tidy my room.|Modal verb in position 2, aufräumen in one piece at the end.
+S|getrennt|zusammen|Ich stehe auf./0;Ich muss aufstehen./1;Wir kaufen ein./0;Wir wollen einkaufen./1;Er ruft an./0;Er kann anrufen./1|With a modal verb the separable verb stays in one piece.
+@set Der Tagesablauf
+G|🌅|Am Morgen _ Paul um 6 Uhr auf und macht dann Kaffee.|steht|aufsteht|stehen|In the morning Paul gets up at 6 and then makes coffee.|Verb in position 2 after Am Morgen; auf at the end of its clause.
+G|🍳|Dann _ er in der Küche das Frühstück für die ganze Familie vor.|bereitet|vorbereitet|bereiten|Then he prepares breakfast for the whole family in the kitchen.|vorbereiten: bereitet … vor.
+G|🏪|Nach der Arbeit kauft Paul noch schnell im Supermarkt an der Ecke _ .|ein|an|auf|After work Paul quickly does some shopping at the supermarket on the corner.|einkaufen: ein at the very end.
+G|🪟|Ich _ das Fenster zu, denn es ist heute sehr kalt im Zimmer.|mache|zumache|machen|I close the window, because it's very cold in the room today.|zumachen: mache … zu.
+T|🛏️|Um 23 Uhr _ Paul den Fernseher aus und geht müde ins Bett.|macht|At 11 pm Paul turns off the TV and goes to bed tired.|ausmachen: macht … aus.
+T|🚉|Der Zug nach München _ um 9 Uhr ab, aber er hat heute Verspätung.|fährt|The train to Munich leaves at 9, but it's late today.|abfahren: fährt (a → ä) … ab.
+B|💬|In the evening Paul calls his girlfriend and they talk for a long time.|Am Abend ruft Paul seine Freundin an und sie sprechen lange.|anruft rufen|Time first → verb second → prefix at the end of the clause.
+B|🧽|On Sunday we tidy up the flat, but in the afternoon we watch TV.|Am Sonntag räumen wir die Wohnung auf, aber am Nachmittag sehen wir fern.|aufräumen räumt|Each clause: verb in position 2, prefix at the end.
+C|🏁|Der Deutschkurs fängt am Montag um 9 Uhr an und dauert drei Stunden.|Tippe das Präfix|Tap the prefix|an|fängt|am Montag|The German course starts on Monday at 9 and lasts three hours.|an belongs to fängt and closes the first clause.
+R|☎️|Wann rufst du mich an?|Ich rufe dich morgen nach der Arbeit an.|Ich anrufe dich morgen nach der Arbeit.|Ich rufe an dich morgen nach der Arbeit.|When will you call me? → I'll call you tomorrow after work.|rufe in position 2, an at the very end.
+
+@topic a1-15
+lv: A1.1
+n: 15
+t: Präpositionen – Basic
+de: Woher, wohin, wo und womit?
+en: Basic prepositions: in, aus, nach, bei, mit, von
+ic: 🧭
+rule: aus = where you come from, nach = to a city or country, in = where you are or live. bei = at a person's place or a company, mit = with or by (bus, car), von = from a person or place. After these words der/das become dem and die becomes der.
+row: Ich komme aus Spanien. | I come from Spain.
+row: Ich fahre nach Berlin. | I'm going to Berlin.
+row: Ich wohne in Hamburg. | I live in Hamburg.
+row: Ich arbeite bei Siemens. | I work at Siemens.
+row: Ich wohne bei meinen Eltern. | I live with my parents.
+row: Ich fahre mit dem Bus. | I go by bus.
+row: Das Geschenk ist von Anna. | The present is from Anna.
+row: Ich gehe nach Hause. · Ich bin zu Hause. | I'm going home. · I'm at home.
+@set Woher und wohin?
+G|🇪🇸|Ich komme _ Spanien.|aus|mit|bei|I come from Spain.|Origin: kommen aus.
+G|🇩🇪|Wir fahren _ Deutschland.|nach|bei|mit|We are going to Germany.|Direction to a country: nach.
+G|🏙️|Sie wohnt _ Berlin.|in|nach|aus|She lives in Berlin.|wohnen in + city.
+G|🇮🇹|Marco kommt _ Italien.|aus|in|bei|Marco comes from Italy.|kommen aus = come from.
+T|✈️|Ich fliege morgen _ London.|nach|I'm flying to London tomorrow.|Cities and countries without an article: nach.
+T|🇹🇷|Ich komme _ der Türkei.|aus|I come from Turkey.|aus = from; die Türkei → aus der Türkei.
+B|🇫🇷|I live in Paris.|Ich wohne in Paris.|nach aus|wohnen in + city.
+B|🚆|We are going to Vienna.|Wir fahren nach Wien.|in aus|To a city: nach.
+R|🌍|Woher kommst du?|Ich komme aus Polen.|Ich komme nach Polen.|Ich wohne bei Polen.|Where are you from? → I come from Poland.|Woher? → aus.
+M|🇪🇸=aus Spanien;✈️=nach Paris;🚌=mit dem Bus;👨‍⚕️=beim Arzt;🎁=von Anna|Each preposition answers a question: woher, wohin, wie, wo, from whom.
+@set mit, bei, von
+G|🚌|Ich fahre morgens _ dem Bus zur Schule.|mit|bei|von|In the mornings I go to school by bus.|Transport: mit + vehicle.
+G|🏢|Mein Vater arbeitet schon lange _ Siemens.|bei|mit|von|My father has worked at Siemens for a long time.|Working at a company: arbeiten bei.
+G|🎁|Das schöne Geschenk ist _ Anna.|von|nach|aus|The lovely present is from Anna.|From a person: von.
+G|👨‍👩‍👧|Ich wohne noch _ meinen Eltern in Köln.|bei|nach|von|I still live with my parents in Cologne.|Living at someone's home: bei.
+T|🚲|Ich fahre heute _ dem Fahrrad.|mit|Today I'm going by bike.|Means of transport: mit.
+T|📩|Der lange Brief ist _ meiner Oma.|von|The long letter is from my grandma.|From a person: von.
+B|🚗|I'm driving to work with my friend.|Ich fahre mit meinem Freund zur Arbeit.|bei von|mit = with (together with someone).
+B|🩺|Today I am at the doctor's.|Heute bin ich beim Arzt.|mit von|bei dem = beim: at someone's practice or home.
+C|🚆|Wir fahren mit dem Zug nach Hamburg.|Tippe: wie?|Tap: how?|mit dem Zug|nach Hamburg|Wir fahren|We are going to Hamburg by train.|mit dem Zug tells you how you travel.
+R|🌹|Von wem ist die Blume?|Von meinem Freund.|Mit meinem Freund.|Nach meinem Freund.|Who is the flower from? → From my boyfriend.|Von wem? is answered with von.
+@set Wo? Woher? Wohin?
+G|🏫|Die Kinder sind am Vormittag _ der Schule.|in|nach|mit|The children are at school in the morning.|Where? in der Schule.
+G|🏠|Es ist spät, ich gehe jetzt _ Hause.|nach|in|bei|It's late, I'm going home now.|Going home = nach Hause.
+G|🛋️|Am Sonntag bin ich den ganzen Tag _ Hause.|zu|nach|in|On Sunday I'm at home all day.|Being at home = zu Hause.
+G|🇦🇹|Mein neuer Kollege im Büro kommt _ Österreich.|aus|in|mit|My new colleague at the office comes from Austria.|Origin = aus.
+T|🏙️|Familie Schulz wohnt seit zehn Jahren _ München.|in|The Schulz family has lived in Munich for ten years.|wohnen in + city.
+T|🇨🇭|Meine Tante wohnt mit ihrem Mann _ der Schweiz.|in|My aunt lives in Switzerland with her husband.|Countries with an article: in der Schweiz.
+B|🏡|Where do you live now with your family?|Wo wohnst du jetzt mit deiner Familie?|Woher Wohin|Wo? asks for a place.
+B|🇬🇷|My neighbour comes from Greece, not from Italy.|Mein Nachbar kommt aus Griechenland, nicht aus Italien.|nach in|Woher? → aus + country.
+R|🧳|Wohin fährst du im Sommer mit deinen Freunden?|Nach Spanien.|Aus Spanien.|In Spanien.|Where are you going with your friends in summer? → To Spain.|Wohin? + country → nach.
+S|Wo?|Wohin?|in Köln/0;nach Köln/1;bei Oma/0;nach Hause/1;zu Hause/0;nach Italien/1|Wo = place (in, bei, zu Hause); wohin = direction (nach).
+@set Mit Artikel
+G|🚇|Ich fahre jeden Morgen mit _ U-Bahn zur Arbeit.|der|dem|die|Every morning I take the underground to work.|die U-Bahn → mit der U-Bahn.
+G|🚕|Wir fahren nach der Party mit _ Taxi nach Hause.|dem|der|das|After the party we take a taxi home.|das Taxi → mit dem Taxi.
+G|👩‍⚕️|Ich bin heute Nachmittag bei _ Ärztin, denn ich bin krank.|der|dem|die|This afternoon I'm at the (female) doctor's, because I'm ill.|die Ärztin → bei der Ärztin.
+G|🏪|Ich komme gerade aus _ Supermarkt und habe jetzt kein Geld mehr.|dem|der|den|I'm just coming out of the supermarket and now I have no money left.|der Supermarkt → aus dem Supermarkt.
+T|💼|Sie kommt jeden Tag um 18 Uhr von _ Arbeit nach Hause.|der|She comes home from work at 6 pm every day.|die Arbeit → von der Arbeit.
+T|🚌|Fährst du heute auch mit _ Bus in die Stadt?|dem|Are you also going into town by bus today?|der Bus → mit dem Bus.
+B|🚲|In summer I go to school by bike.|Im Sommer fahre ich mit dem Rad zur Schule.|der den|das Rad → mit dem Rad.
+B|👵|On Sunday we are at grandma and grandpa's in Bremen.|Am Sonntag sind wir bei Oma und Opa in Bremen.|mit nach|At someone's home: bei.
+C|👩‍🏫|Nach dem Unterricht spreche ich noch kurz mit der Lehrerin.|Tippe: mit wem?|Tap: with whom?|mit der Lehrerin|Nach dem Unterricht|spreche ich|After the lesson I talk briefly with the teacher.|mit der Lehrerin = with the teacher.
+M|🚇=mit der U-Bahn;🚕=mit dem Taxi;✈️=mit dem Flugzeug;🚲=mit dem Rad;🚆=mit dem Zug|mit + dem (der/das nouns) or der (die nouns).
+@set Alles zusammen
+G|🇯🇵|Yuki kommt _ Japan, aber sie wohnt jetzt mit ihrem Mann in Köln.|aus|nach|bei|Yuki comes from Japan, but now she lives in Cologne with her husband.|Country of origin = aus.
+G|🏦|Sie arbeitet _ einer Bank in der Stadt und fährt jeden Tag mit dem Bus.|bei|mit|nach|She works at a bank in town and goes by bus every day.|arbeiten bei + company.
+G|🚆|Morgen fährt sie mit dem Zug _ Bonn und besucht dort ihre Schwester.|nach|bei|mit|Tomorrow she takes the train to Bonn and visits her sister there.|To a city = nach.
+G|📦|Das große Paket ist _ meinem Onkel, denn ich habe heute Geburtstag.|von|nach|in|The big parcel is from my uncle, because it's my birthday today.|From a person: von.
+T|🏖️|Im Urlaub fliegen wir mit den Kindern _ Mallorca und wohnen in einem Hotel.|nach|On holiday we fly to Mallorca with the children and stay in a hotel.|Islands and cities without an article: nach.
+T|🚗|Lisa arbeitet _ Mercedes in Stuttgart, aber sie wohnt in Esslingen.|bei|Lisa works at Mercedes in Stuttgart, but she lives in Esslingen.|Working at a company: bei.
+B|🏠|After work I go home and cook dinner.|Nach der Arbeit gehe ich nach Hause und koche das Abendessen.|zu bei|nach der Arbeit = after work; nach Hause = home.
+B|🚌|My sister goes to work by bus, but I go by car.|Meine Schwester fährt mit dem Bus zur Arbeit, aber ich fahre mit dem Auto.|bei von|mit dem Bus, mit dem Auto = by bus, by car.
+R|👋|Wo arbeitest du jetzt?|Bei einer Firma in Köln, aber ich wohne in Bonn.|Mit einer Firma in Köln, aber ich wohne in Bonn.|Nach einer Firma in Köln, aber ich wohne in Bonn.|Where do you work now? → At a company in Cologne, but I live in Bonn.|Working at a company: bei.
+C|🧳|Ich komme aus Polen, aber ich wohne seit drei Jahren in Berlin.|Tippe: woher?|Tap: where from?|aus Polen|in Berlin|ich wohne|I come from Poland, but I've lived in Berlin for three years.|aus Polen tells you the origin.
+
+@topic a2-01
+lv: A1.2
+n: 1
+t: Dativ
+de: Wem? Der dritte Fall
+en: The dative case: dem, der, dem; einem, einer
+ic: 🎁
+rule: The Dativ answers "to whom?" – usually the person who receives something. der → dem, das → dem, die → der, plural die → den (+n). Some verbs always take the Dativ: helfen, danken, gefallen, gehören, schmecken.
+row: der Mann → dem Mann · einem Mann | the man (masculine)
+row: das Kind → dem Kind · einem Kind | the child (neuter)
+row: die Frau → der Frau · einer Frau | the woman (feminine)
+row: die Kinder → den Kindern | the children (plural +n)
+row: Ich gebe dem Kind einen Ball. | I give the child a ball.
+row: Ich helfe der Frau. | I help the woman.
+row: Das Buch gehört dem Lehrer. | The book belongs to the teacher.
+row: Die Pizza schmeckt dem Kind. | The child likes the pizza.
+row: Wem? → Dativ | To whom? → dative
+@set dem oder der?
+G|👨|Ich helfe _ Mann.|dem|der|den|I help the man.|helfen + Dativ: der Mann → dem Mann.
+G|👩|Ich danke _ Frau.|der|dem|die|I thank the woman.|danken + Dativ: die Frau → der Frau.
+G|👶|Die Mutter gibt _ Kind Milch.|dem|der|das|The mother gives the child milk.|das Kind → dem Kind (Dativ).
+G|👨‍🏫|Das Buch gehört _ Lehrer.|dem|den|der|The book belongs to the teacher.|gehören + Dativ: dem Lehrer.
+T|👵|Ich helfe _ Oma.|der|I help grandma.|die Oma → der Oma (Dativ).
+T|🐕|Der Ball gehört _ Hund.|dem|The ball belongs to the dog.|der Hund → dem Hund.
+B|💐|I give the woman a flower.|Ich gebe der Frau eine Blume.|die dem|The receiver is in the Dativ: der Frau.
+B|🙏|We thank the teacher.|Wir danken dem Lehrer.|den der|danken + Dativ: dem Lehrer.
+C|🍏|Ich gebe dem Kind einen Apfel.|Tippe den Dativ|Tap the Dativ part|dem Kind|einen Apfel|Ich gebe|I give the child an apple.|Who gets it? dem Kind = Dativ.
+S|der → dem|die → der|Mann/0;Frau/1;Vater/0;Mutter/1;Lehrer/0;Oma/1|Masculine der becomes dem; feminine die becomes der.
+@set einem oder einer?
+G|🧑|Ich helfe am Samstag _ Freund.|einem|einer|einen|On Saturday I help a friend.|der Freund → einem Freund.
+G|👩‍🦰|Er gibt _ Frau im Büro seine Karte.|einer|einem|eine|He gives a woman in the office his card.|die Frau → einer Frau.
+G|👧|Sie schenkt _ Kind ein schönes Buch.|einem|einer|ein|She gives a child a lovely book as a present.|das Kind → einem Kind.
+G|🐱|Der Fisch schmeckt _ Katze sehr gut.|der|dem|die|The cat really likes the fish.|schmecken + Dativ: die Katze → der Katze.
+T|🏘️|Wir helfen heute _ Nachbarin im Garten.|einer|Today we help a (female) neighbour in the garden.|die Nachbarin → einer Nachbarin.
+T|👨‍🦳|Das Auto gehört _ Mann aus Berlin.|einem|The car belongs to a man from Berlin.|der Mann → einem Mann.
+B|📱|I give a friend my new number.|Ich gebe einem Freund meine neue Nummer.|einen einer|der Freund → einem Freund (Dativ).
+B|🎈|He helps a child with the homework.|Er hilft einem Kind bei den Hausaufgaben.|einen einer|helfen + Dativ: einem Kind.
+R|🌷|Wem gibst du die Blumen?|Meiner Mutter.|Meine Mutter.|Meinen Mutter.|Who are you giving the flowers to? → To my mother.|Wem? asks for the Dativ: meiner Mutter.
+M|👨=dem Mann;👩=der Frau;👶=dem Kind;👨‍👩‍👧‍👦=den Kindern;🐕=dem Hund|Dativ: dem, der, dem; plural den …n.
+@set Verben mit Dativ
+G|🏠|Die neue Wohnung im Zentrum gefällt _ Mann sehr.|dem|den|der|The man likes the new flat in the centre a lot.|gefallen + Dativ: der Mann → dem Mann.
+G|🍕|Die Pizza mit Käse schmeckt _ Kindern sehr gut.|den|die|dem|The children really like the cheese pizza.|Plural Dativ: den Kindern (+n).
+G|🙌|Kannst du heute Abend _ Vater in der Küche helfen?|deinem|deinen|dein|Can you help your father in the kitchen this evening?|helfen + Dativ: der Vater → deinem Vater.
+G|🎒|Die blaue Tasche unter dem Tisch gehört _ Schülerin.|der|die|dem|The blue bag under the table belongs to the pupil.|gehören + Dativ: die Schülerin → der Schülerin.
+T|🤝|Ich danke _ Chef für die Hilfe mit dem Computer.|dem|I thank the boss for the help with the computer.|danken + Dativ: der Chef → dem Chef.
+T|🍰|Schmeckt _ Opa der Kuchen von heute Morgen?|dem|Does grandpa like the cake from this morning?|schmecken + Dativ: der Opa → dem Opa.
+B|👗|The woman really likes the red dress.|Das rote Kleid gefällt der Frau sehr gut.|die dem|gefallen + Dativ: der Frau.
+B|🐶|The black dog in the garden belongs to the neighbour.|Der schwarze Hund im Garten gehört dem Nachbarn.|den das|gehören + Dativ: dem Nachbarn.
+C|🍝|Die Nudeln mit Tomatensoße schmecken dem Kind sehr gut.|Tippe den Dativ|Tap the Dativ part|dem Kind|Die Nudeln|sehr gut|The child really likes the noodles with tomato sauce.|With schmecken, the person who likes it is in the Dativ.
+S|Dativ-Verb|Akkusativ-Verb|helfen/0;danken/0;gefallen/0;sehen/1;kaufen/1;haben/1|helfen, danken, gefallen take the Dativ; most other verbs take the Akkusativ.
+@set Plural und Possessiv
+G|👨‍👩‍👧‍👦|Nach dem Essen gebe ich _ Kindern ein Stück Schokolade.|den|die|dem|After the meal I give the children a piece of chocolate.|Plural Dativ: den + noun + n.
+G|🧑‍🤝‍🧑|Am Wochenende helfen wir unseren _ beim Umzug nach Hamburg.|Freunden|Freunde|Freund|At the weekend we help our friends move to Hamburg.|Plural Dativ adds -n: Freunden.
+G|👴|Zum Geburtstag schenkt sie _ Opa einen warmen Schal aus Wolle.|ihrem|ihre|ihren|For his birthday she gives her grandpa a warm wool scarf.|der Opa → ihrem Opa (Dativ).
+G|👩‍👧|Er dankt _ Mutter für das leckere Essen am Sonntag.|seiner|seine|seinem|He thanks his mother for the delicious food on Sunday.|die Mutter → seiner Mutter.
+T|🐾|Das bunte Spielzeug im Garten gehört _ Hunden von Familie Weber.|den|The colourful toy in the garden belongs to the Weber family's dogs.|Plural Dativ: den Hunden.
+T|👨‍👩‍👧|Ich helfe _ Eltern jeden Samstag im Garten und im Haus.|meinen|I help my parents in the garden and in the house every Saturday.|Plural Dativ: meinen Eltern.
+B|📚|The teacher gives the pupils new books for the course.|Der Lehrer gibt den Schülern neue Bücher für den Kurs.|die dem|Plural Dativ: den Schülern (+n).
+B|💐|For her birthday I give my sister red flowers and a card.|Zum Geburtstag gebe ich meiner Schwester rote Blumen und eine Karte.|meinen meinem|die Schwester → meiner Schwester.
+R|🎂|Wem hilfst du heute Nachmittag?|Meinen Großeltern im Garten.|Meine Großeltern im Garten.|Meinem Großeltern im Garten.|Who are you helping this afternoon? → My grandparents in the garden.|Plural Dativ: meinen Großeltern.
+M|👦=dem Jungen;👧=dem Mädchen;👫=den Eltern;👩‍🦱=der Mutter;🧔=dem Vater|Dativ: masculine/neuter dem, feminine der, plural den.
+@set Dativ und Akkusativ
+G|🎁|Zum Geburtstag schenke ich _ Bruder einen Ball, denn er spielt gern Fußball.|meinem|meinen|mein|For his birthday I give my brother a ball, because he likes playing football.|Receiver = Dativ: meinem Bruder; the thing = Akkusativ: einen Ball.
+G|📖|Die Lehrerin erklärt _ Schülern die Grammatik noch einmal, denn sie ist schwer.|den|die|der|The teacher explains the grammar to the pupils again, because it is difficult.|Plural Dativ: den Schülern.
+G|🔑|Gib bitte _ Mann an der Tür den Schlüssel, er wartet schon lange!|dem|den|der|Please give the man at the door the key, he has been waiting a long time!|Receiver dem Mann (Dativ); thing den Schlüssel (Akkusativ).
+G|🧥|Gehört die schwarze Jacke _ Frau dort, oder ist das deine Jacke?|der|die|dem|Does the black jacket belong to the woman there, or is it your jacket?|gehören + Dativ: der Frau.
+T|💌|Ich schreibe _ Freundin in Spanien einen langen Brief und schicke ihr ein Foto.|meiner|I write my friend in Spain a long letter and send her a photo.|die Freundin → meiner Freundin.
+T|☕|Der Kellner bringt _ Gast einen Kaffee und ein Stück Kuchen.|dem|The waiter brings the guest a coffee and a piece of cake.|der Gast → dem Gast (receiver).
+B|🍎|The mother gives the child an apple and a glass of milk.|Die Mutter gibt dem Kind einen Apfel und ein Glas Milch.|den der|Who gets it? dem Kind (Dativ); what? einen Apfel (Akkusativ).
+B|📸|I show my friend the photo from our holiday in Italy.|Ich zeige meinem Freund das Foto von unserem Urlaub in Italien.|meinen dem|zeigen: person in the Dativ, thing in the Akkusativ.
+C|🚲|Der Vater kauft der Tochter ein Fahrrad, denn sie hat bald Geburtstag.|Tippe den Dativ|Tap the Dativ part|der Tochter|Der Vater|ein Fahrrad|The father buys the daughter a bike, because it's her birthday soon.|der Tochter is Dativ (receiver); Der Vater is the subject.
+R|🍲|Wie schmeckt dem Gast die Suppe mit Gemüse?|Sie schmeckt ihm wirklich sehr gut.|Sie schmeckt ihn wirklich sehr gut.|Sie schmeckt er wirklich sehr gut.|How does the guest like the vegetable soup? → He really likes it a lot.|schmecken + Dativ: ihm (to him).
+
+@topic a2-02
+lv: A1.2
+n: 2
+t: Dativpräpositionen
+de: Präpositionen, die immer Dativ wollen
+en: aus, bei, mit, nach, seit, von, zu + dative
+ic: 🚌
+rule: aus, bei, mit, nach, seit, von and zu ALWAYS take the Dativ: mit dem Bus, von der Schule. Short forms: zu dem = zum, zu der = zur, bei dem = beim, von dem = vom.
+row: aus dem Haus | out of the house (aus = from, out of)
+row: bei der Arbeit | at work (bei = at)
+row: mit dem Auto | by car (mit = with, by)
+row: nach dem Essen | after the meal (nach = after)
+row: seit einem Jahr | for a year (seit = since, for)
+row: von der Schule | from school (von = from)
+row: zu dem Arzt = zum Arzt | to the doctor
+row: zu der Bank = zur Bank | to the bank
+row: bei dem Bäcker = beim Bäcker | at the baker's
+row: von dem Sport = vom Sport | from sports
+@set mit, aus, von
+G|🚗|Ich fahre mit _ Auto.|dem|das|den|I go by car.|mit + Dativ: das Auto → dem Auto.
+G|🏠|Er kommt aus _ Haus.|dem|das|der|He comes out of the house.|aus + Dativ: das Haus → dem Haus.
+G|🏫|Sie kommen von _ Schule.|der|die|dem|They come from school.|von + Dativ: die Schule → der Schule.
+G|👫|Ich gehe mit _ Freundin.|meiner|meine|meinem|I'm going with my girlfriend.|mit + Dativ: die Freundin → meiner Freundin.
+T|🚇|Sie fährt mit _ U-Bahn.|der|She takes the underground.|mit + Dativ: die U-Bahn → der U-Bahn.
+T|🥛|Er trinkt aus _ Glas.|dem|He drinks out of the glass.|aus + Dativ: das Glas → dem Glas.
+B|🚌|I go by bus.|Ich fahre mit dem Bus.|den der|mit always takes the Dativ: dem Bus.
+B|🎁|That is from my father.|Das ist von meinem Vater.|meinen vom|von + Dativ: meinem Vater.
+C|🍫|Er kommt aus der Küche.|Tippe die Dativpräposition|Tap the dative preposition|aus|kommt|Er|He comes out of the kitchen.|aus is always followed by the Dativ.
+M|🚗=mit dem Auto;🏠=aus dem Haus;🏫=von der Schule;🍽️=nach dem Essen;👨‍⚕️=beim Arzt|Every one of these prepositions takes the Dativ.
+@set zum, zur, beim, vom
+G|👨‍⚕️|Ich gehe morgen früh _ Arzt.|zum|zur|zu|I'm going to the doctor tomorrow morning.|der Arzt → zu dem = zum.
+G|🏦|Wir gehen heute noch _ Bank.|zur|zum|zu|We're still going to the bank today.|die Bank → zu der = zur.
+G|🥖|Sie ist gerade _ Bäcker an der Ecke.|beim|bei|bei der|She is at the baker's on the corner right now.|der Bäcker → bei dem = beim.
+G|🏃|Ich komme gerade _ Sport und bin müde.|vom|von|von der|I'm just coming from sports and I'm tired.|der Sport → von dem = vom.
+T|🚉|Wie komme ich hier _ Bahnhof?|zum|How do I get to the station from here?|der Bahnhof → zum (zu dem).
+T|📮|Ich bringe den Brief heute _ Post.|zur|I'm taking the letter to the post office today.|die Post → zur (zu der).
+B|🍞|I am at the baker's right now.|Ich bin gerade beim Bäcker.|zum zur|bei + dem = beim.
+B|💊|I'm going to the pharmacy after work.|Ich gehe nach der Arbeit zur Apotheke.|zum beim|die Apotheke → zur (zu der).
+R|❓|Wohin gehst du jetzt?|Zum Supermarkt.|Zur Supermarkt.|Zu Supermarkt.|Where are you going now? → To the supermarket.|der Supermarkt → zum.
+S|zum|zur|Arzt/0;Bank/1;Bahnhof/0;Post/1;Supermarkt/0;Apotheke/1|der/das nouns → zum, die nouns → zur.
+@set seit und nach
+G|📅|Ich lerne seit _ Jahr Deutsch an der Volkshochschule.|einem|ein|einen|I've been learning German at the adult education centre for a year.|seit + Dativ: das Jahr → einem Jahr.
+G|🍽️|Nach _ Essen trinke ich immer einen Kaffee mit Milch.|dem|das|den|After the meal I always drink a coffee with milk.|nach + Dativ: das Essen → dem Essen.
+G|🗓️|Sie wohnt seit drei _ mit ihrer Familie in Köln.|Jahren|Jahre|Jahr|She has lived in Cologne with her family for three years.|seit + plural Dativ: Jahren (+n).
+G|🏢|_ der Arbeit gehe ich oft noch schnell einkaufen.|Nach|Seit|Mit|After work I often quickly go shopping.|nach = after (time).
+T|⏳|Ich warte hier schon seit _ Stunde auf den Bus.|einer|I've been waiting here for the bus for an hour.|seit + Dativ: die Stunde → einer Stunde.
+T|🎬|Nach _ Film gehen wir zusammen essen.|dem|After the film we go out to eat together.|nach + Dativ: der Film → dem Film.
+B|🇩🇪|I've lived in Germany for two years.|Ich wohne seit zwei Jahren in Deutschland.|nach vor|seit + present tense in German; plural Dativ: Jahren.
+B|🍵|After the lesson we drink tea together.|Nach dem Unterricht trinken wir zusammen Tee.|den der|nach + Dativ: dem Unterricht; verb in position 2.
+R|⏰|Seit wann lernst du Deutsch?|Seit einem Monat.|Seit einen Monat.|Seit ein Monat.|Since when have you been learning German? → For a month.|seit + Dativ: der Monat → einem Monat.
+C|🌙|Seit dem Urlaub schlafe ich viel besser.|Tippe den Dativ|Tap the Dativ part|Seit dem Urlaub|schlafe ich|viel besser|Since the holiday I sleep much better.|seit always takes the Dativ: dem Urlaub.
+@set bei, von, zu
+G|👵|Am Sonntag essen wir immer bei _ Oma, sie kocht sehr gut.|unserer|unsere|unserem|On Sunday we always eat at our grandma's, she cooks very well.|bei + Dativ: die Oma → unserer Oma.
+G|📧|Ich habe eine wichtige Mail von _ Chef auf dem Handy.|meinem|meinen|mein|I have an important email from my boss on my phone.|von + Dativ: der Chef → meinem Chef.
+G|🎈|Wir gehen heute Abend zu _ Freunden, denn sie feiern eine Party.|unseren|unsere|unserem|Tonight we're going to our friends' place, because they're having a party.|zu + plural Dativ: unseren Freunden.
+G|💇|Lisa geht morgen nach der Schule _ Friseur in der Stadt.|zum|zur|beim|Tomorrow after school Lisa is going to the hairdresser in town.|gehen + der Friseur → zum.
+T|👨‍👩‍👧|Ich bin 25 und wohne noch bei _ Eltern in Bonn.|meinen|I'm 25 and still live with my parents in Bonn.|bei + plural Dativ: meinen Eltern.
+T|🧑‍🏫|Das ist ein netter Brief von _ Lehrerin aus der Grundschule.|der|That's a nice letter from the teacher from primary school.|von + Dativ: die Lehrerin → der Lehrerin.
+B|🐕|Every evening I go for a walk in the park with my dog.|Jeden Abend gehe ich mit meinem Hund im Park spazieren.|meinen zum|mit + Dativ: meinem Hund.
+B|🏡|Come to my place tomorrow, we can cook together!|Komm morgen zu mir, wir können zusammen kochen!|mich ich|zu + Dativ pronoun: zu mir.
+R|📍|Wo ist Tom heute Nachmittag?|Er ist beim Arzt, er ist krank.|Er ist zum Arzt, er ist krank.|Er ist bei den Arzt, er ist krank.|Where is Tom this afternoon? → He's at the doctor's, he's ill.|Wo? → bei (beim = bei dem).
+M|💇=zum Friseur;🏦=zur Bank;🥖=beim Bäcker;🏊=vom Schwimmbad;🏫=von der Schule|Short forms: zum, zur, beim, vom.
+@set Alles gemischt
+G|✈️|Nach _ Urlaub fahre ich wieder jeden Morgen mit dem Zug zur Arbeit.|dem|den|der|After the holiday I take the train to work every morning again.|nach + Dativ: der Urlaub → dem Urlaub.
+G|🧑‍💻|Seit _ Woche arbeite ich bei Siemens, und die Kollegen sind sehr nett.|einer|eine|einem|I've been working at Siemens for a week, and the colleagues are very nice.|seit + Dativ: die Woche → einer Woche.
+G|🍐|Die süßen Birnen habe ich von _ Nachbarn, er hat einen großen Garten.|unserem|unser|unsere|I got the sweet pears from our neighbour, he has a big garden.|von + Dativ: der Nachbar → unserem Nachbarn.
+G|🚶|Ich gehe jeden Morgen mit meiner Schwester zu Fuß _ Schule.|zur|zum|zu|Every morning I walk to school with my sister.|die Schule → zur (zu der).
+T|🥳|Am Samstag gehen wir _ Party von Max und bringen einen Kuchen mit.|zur|On Saturday we're going to Max's party and bringing a cake.|die Party → zur (zu der).
+T|🧳|Sie kommt gerade _ Urlaub aus Italien zurück und ist sehr müde.|vom|She is just coming back from holiday in Italy and is very tired.|der Urlaub → vom (von dem).
+B|📚|After the course I go to my friend's and we cook together.|Nach dem Kurs gehe ich zu meinem Freund und wir kochen zusammen.|meinen zum|nach + Dativ, zu + Dativ: dem Kurs, meinem Freund.
+B|🚲|Since Monday I've been riding my bike to work, because the bus is expensive.|Seit Montag fahre ich mit dem Rad zur Arbeit, denn der Bus ist teuer.|den zum|seit + present tense; mit dem Rad; zur Arbeit.
+C|📦|Das große Paket ist vom Onkel aus Amerika und kommt heute mit der Post.|Tippe die Kurzform|Tap the short form|vom|Das große Paket|aus Amerika|The big parcel is from the uncle in America and arrives by post today.|vom = von dem.
+R|🛍️|Woher kommst du gerade mit den vielen Taschen?|Vom Einkaufen in der Stadt.|Von das Einkaufen in der Stadt.|Vom den Einkaufen in der Stadt.|Where are you coming from with all those bags? → From shopping in town.|von + das Einkaufen → vom Einkaufen.

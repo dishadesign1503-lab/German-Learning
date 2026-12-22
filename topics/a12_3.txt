@@ -1,0 +1,367 @@
+// A1.2 topics 14-18
+
+@topic a2-14
+lv: A1.2
+n: 14
+t: Reflexive Verben
+de: Verben mit sich
+en: Reflexive verbs like sich freuen, sich waschen, sich interessieren
+ic: 🪞
+rule: Some verbs need an extra pronoun that points back to the subject: Ich wasche mich. The pronoun matches the person: ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich.
+row: ich wasche mich | I wash (myself)
+row: du wäschst dich | you wash
+row: er / sie / es wäscht sich | he / she / it washes
+row: wir waschen uns | we wash
+row: ihr wascht euch | you (all) wash
+row: sie / Sie waschen sich | they / you (formal) wash
+row: sich interessieren für | to be interested in
+row: sich freuen auf | to look forward to
+row: sich freuen über | to be happy about
+row: sich anziehen / sich ausruhen / sich treffen | to get dressed / to rest / to meet
+@set Mich und dich
+G|🚿|Ich wasche _ .|mich|mir|ich|I wash (myself).|ich → mich.
+G|😀|Du freust _ .|dich|dir|du|You are happy.|du → dich.
+G|🏃|Er beeilt _ .|sich|ihn|er|He hurries.|er/sie/es → sich, never ihn.
+G|🛋️|Wir ruhen _ aus.|uns|euch|sich|We are resting.|wir → uns.
+T|⏱️|Ihr beeilt _ .|euch|You (all) are hurrying.|ihr → euch.
+B|🧥|I get dressed.|Ich ziehe mich an.|mir dich|anziehen splits: ziehe … an, with mich in the middle.
+B|👧|She is happy.|Sie freut sich.|ihr mich|sie (she) → sich.
+C|👕|Du ziehst dich an.|Tippe das Reflexivpronomen|Tap the reflexive pronoun|dich|Du|ziehst|You get dressed.|dich points back to du.
+R|🙋|Wie fühlst du dich?|Ich fühle mich gut.|Ich fühle dich gut.|Ich fühle sich gut.|How do you feel? → I feel good.|Talking about yourself: ich … mich.
+M|🧼=sich waschen;👔=sich anziehen;🛌=sich ausruhen;🤝=sich treffen;🎉=sich freuen|Learn each of these verbs together with sich.
+@set Sich freuen
+G|🎁|Ich freue _ über das Geschenk.|mich|mir|sich|I'm happy about the present.|sich freuen: ich → mich.
+G|🏖️|Wir freuen uns schon _ den Urlaub.|auf|mit|in|We're already looking forward to the holiday.|Something in the future → sich freuen auf.
+G|🎂|Freust du _ auf deinen Geburtstag?|dich|dir|sich|Are you looking forward to your birthday?|du → dich, also in questions.
+G|👵|Oma freut _ über die schönen Blumen.|sich|ihr|sie|Grandma is happy about the beautiful flowers.|Oma = sie → sich.
+T|🥳|Ihr freut _ auf die Party.|euch|You (all) are looking forward to the party.|ihr → euch.
+B|📚|I am interested in old books.|Ich interessiere mich für alte Bücher.|auf mir|sich interessieren always goes with für.
+B|⚽|He is very interested in football.|Er interessiert sich sehr für Fußball.|ihn über|er → sich; interessieren + für.
+R|🎄|Freust du dich auf Weihnachten?|Ja, ich freue mich sehr.|Ja, ich freue dich sehr.|Ja, du freust mich sehr.|Are you looking forward to Christmas? → Yes, very much.|Answer about yourself with ich … mich.
+S|mich|dich|ich wasche …/0;ich freue …/0;ich ziehe … an/0;du wäschst …/1;du freust …/1;du ruhst … aus/1|ich always takes mich, du always takes dich.
+C|🎨|Sie interessiert sich für moderne Kunst.|Tippe das Reflexivpronomen|Tap the reflexive pronoun|sich|Sie|für moderne Kunst|She is interested in modern art.|sich points back to sie.
+@set Sich treffen
+G|☕|Wir treffen _ heute Nachmittag im Café.|uns|wir|sich|We are meeting in the café this afternoon.|wir → uns.
+G|🧑‍🤝‍🧑|Anna und Tom treffen _ am Samstag am Bahnhof.|sich|ihnen|ihr|Anna and Tom are meeting at the station on Saturday.|Anna und Tom = sie (plural) → sich.
+G|🧥|Am Morgen ziehst du _ schnell an.|dich|dir|du|In the morning you get dressed quickly.|du → dich; an goes to the end.
+G|🛋️|Nach der Arbeit ruht er _ auf dem Sofa aus.|sich|ihn|ihm|After work he rests on the sofa.|er → sich, and aus goes to the end.
+T|👫|Ruht ihr _ am Wochenende aus?|euch|Do you (all) rest at the weekend?|ihr → euch.
+B|👔|He gets dressed quickly in the morning.|Er zieht sich am Morgen schnell an.|ihn mich|anziehen splits: zieht … an.
+B|🌳|We are meeting in the park on Sunday.|Wir treffen uns am Sonntag im Park.|euch sich|wir → uns.
+R|🌄|Was machst du am Morgen?|Ich wasche mich und ziehe mich an.|Ich wasche mir und ziehe mir an.|Ich wasche sich und ziehe sich an.|What do you do in the morning? → I wash and get dressed.|ich → mich, for both verbs.
+M|🙋=ich wasche mich;👉=du wäschst dich;👦=er wäscht sich;👨‍👩‍👦=wir waschen uns;👯=ihr wascht euch|Every person has its own reflexive pronoun.
+C|⏰|Morgen treffen wir uns um sechs Uhr im Café.|Tippe das Reflexivpronomen|Tap the reflexive pronoun|uns|wir|um sechs Uhr|Tomorrow we are meeting at six in the café.|uns points back to wir.
+@set Für und über
+G|🎸|Interessierst du dich auch _ Musik und gehst gern ins Konzert?|für|auf|über|Are you also interested in music and like going to concerts?|sich interessieren always takes für.
+G|📬|Ich freue mich sehr _ dein Geschenk, vielen Dank dafür!|über|für|an|I'm very happy about your present, thanks a lot!|You already have it → sich freuen über.
+G|🌙|Heute Abend bleiben wir zu Hause und ruhen _ aus.|uns|wir|euch|This evening we stay at home and rest.|wir → uns.
+G|👩‍🎓|Lisa und ich interessieren _ für Sprachen und reisen gern.|uns|sich|euch|Lisa and I are interested in languages and like travelling.|Lisa und ich = wir → uns.
+T|💆|Am Sonntag schlafe ich lange und ruhe _ aus.|mich|On Sunday I sleep in and rest.|ich → mich, also in the second part of the sentence.
+B|🏊|Are you interested in sport, or do you prefer reading?|Interessierst du dich für Sport oder liest du lieber?|dir auf|Question: verb first, then du, then dich.
+B|🌛|In the evening she rests on the sofa and reads.|Am Abend ruht sie sich auf dem Sofa aus und liest.|ihr ihn|After Am Abend: verb, then sie, then sich.
+R|🎬|Wofür interessierst du dich in deiner Freizeit?|Für Filme und Musik.|Auf Filme und Musik.|Über Filme und Musik.|What are you interested in in your free time? → In films and music.|sich interessieren für → answer with für.
+S|sich|nicht sich|er/0;Sie (formal)/0;die Kinder/0;wir/1;du/1;ihr/1|Only er/sie/es, sie (plural) and Sie use sich.
+C|👨‍👧|Der Vater zieht sich schnell an und bringt die Kinder zur Schule.|Tippe das Reflexivpronomen|Tap the reflexive pronoun|sich|zieht|die Kinder|The father gets dressed quickly and takes the children to school.|sich points back to der Vater.
+@set Alles zusammen
+G|🧘|Nach dem langen Arbeitstag möchte ich _ einfach nur ausruhen.|mich|mir|ich|After the long working day I just want to rest.|ich → mich; with möchte the verb goes to the end.
+G|🤵|Freuen Sie _ schon auf die Reise nach Italien im Sommer?|sich|Ihnen|Sie|Are you already looking forward to the trip to Italy in summer?|Formal Sie → sich (with a small s).
+G|🧒|Die Kinder müssen _ jetzt schnell anziehen, denn der Bus kommt gleich.|sich|ihnen|ihr|The children have to get dressed quickly now, because the bus is coming soon.|die Kinder = sie (plural) → sich.
+G|🏛️|Interessiert ihr _ für Geschichte, oder sollen wir lieber in den Zoo gehen?|euch|sich|ihr|Are you (all) interested in history, or should we go to the zoo instead?|ihr → euch.
+T|🗓️|Wir haben viel gearbeitet und freuen uns schon _ das freie Wochenende.|auf|We have worked a lot and are already looking forward to the free weekend.|Something coming soon → sich freuen auf.
+B|🛌|I am very tired and want to rest at home today.|Ich bin sehr müde und will mich heute zu Hause ausruhen.|mir ruhe|will comes second, mich follows, ausruhen goes to the end.
+B|🚉|We are meeting at the station tomorrow and then going to the museum together.|Wir treffen uns morgen am Bahnhof und gehen dann zusammen ins Museum.|euch sich|wir → uns.
+R|🖼️|Interessieren Sie sich für Kunst?|Ja, ich interessiere mich sehr für Kunst und gehe oft ins Museum.|Ja, ich interessiere sich sehr für Kunst und gehe oft ins Museum.|Ja, ich interessiere mir sehr für Kunst und gehe oft ins Museum.|Are you interested in art? → Yes, I'm very interested in art and often go to the museum.|Answer about yourself: ich … mich.
+M|🎁=sich freuen über;🏝️=sich freuen auf;📚=sich interessieren für;🧼=sich waschen|Learn each verb with its preposition.
+C|🏡|Sie arbeitet die ganze Woche und möchte sich am Wochenende endlich ausruhen.|Tippe das Verb am Ende|Tap the verb at the end|ausruhen|möchte|sich|She works all week and finally wants to rest at the weekend.|After möchte the infinitive goes to the end.
+
+@topic a2-15
+lv: A1.2
+n: 15
+t: Temporalpräpositionen
+de: Wann? am, um, im, von … bis
+en: Time prepositions: am, um, im, von … bis, ab, vor, nach
+ic: 🕰️
+rule: Use am for days, dates and parts of the day, um for clock times and im for months and seasons. von … bis gives a start and an end, ab means from … on. vor means before (or ago), nach means after; both take Dativ.
+row: am Montag / am Wochenende | on Monday / at the weekend
+row: am Morgen / am Abend | in the morning / in the evening
+row: in der Nacht | at night (exception!)
+row: am 3. Mai | on 3rd May
+row: um 8 Uhr | at 8 o'clock
+row: im Juli / im Winter | in July / in winter
+row: von 9 bis 17 Uhr | from 9 to 5
+row: ab Montag | from Monday on
+row: vor dem Essen / vor zwei Tagen | before the meal / two days ago
+row: nach der Arbeit | after work
+@set Am, um, im
+G|📅|_ Montag habe ich Kurs.|Am|Um|Im|On Monday I have class.|Days take am.
+G|⏰|Der Film beginnt _ acht.|um|am|im|The film starts at eight.|Clock times take um.
+G|☀️|_ Juli ist es heiß.|Im|Am|Um|In July it's hot.|Months take im.
+G|❄️|_ Winter schneit es.|Im|Am|Um|In winter it snows.|Seasons take im.
+T|🌅|Ich frühstücke _ Morgen.|am|I have breakfast in the morning.|Parts of the day take am: am Morgen, am Abend.
+B|🕖|I get up at seven.|Ich stehe um sieben auf.|am im|Clock time → um.
+B|🎉|On Saturday we celebrate.|Am Samstag feiern wir.|Um Im|Day → am; the verb still comes second.
+S|am|im|Montag/0;Freitag/0;Abend/0;Mai/1;Sommer/1;Dezember/1|Days and parts of the day → am; months and seasons → im.
+M|🕐=um ein Uhr;🌙=in der Nacht;🌸=im Frühling;📆=am Dienstag;🌇=am Abend|Each kind of time word has its own preposition.
+R|🎈|Wann hast du Geburtstag?|Im April.|Um April.|Am April.|When is your birthday? → In April.|Months take im.
+@set Von … bis
+G|💼|Ich arbeite von 9 _ 17 Uhr.|bis|um|ab|I work from 9 to 5.|von … bis = from … until.
+G|🛌|_ der Nacht schlafe ich gut.|In|Am|Um|At night I sleep well.|Exception: in der Nacht, never am Nacht.
+G|🏖️|_ Wochenende habe ich endlich frei.|Am|Im|Um|At the weekend I'm finally free.|das Wochenende → am Wochenende.
+G|🆕|_ Montag arbeite ich in Berlin.|Ab|Um|Im|From Monday on I work in Berlin.|ab = starting from a point in time.
+T|🏝️|Die Ferien dauern _ Juli bis August.|von|The holidays last from July to August.|bis needs a partner: von.
+B|📚|The course is from Monday to Friday.|Der Kurs ist von Montag bis Freitag.|am um|von … bis for a time span.
+B|🍽️|We eat lunch at half past twelve.|Wir essen um halb eins zu Mittag.|am im|Clock time → um; halb eins = 12:30.
+C|🌞|Im Sommer fahre ich nach Spanien.|Tippe die Zeitangabe|Tap the time expression|Im Sommer|fahre ich|nach Spanien|In summer I go to Spain.|Im Sommer tells you when.
+S|um|am|8 Uhr/0;halb drei/0;Viertel nach zehn/0;Sonntag/1;Vormittag/1;Wochenende/1|Clock times → um; days and parts of the day → am.
+R|🏥|Wann ist die Praxis geöffnet?|Von 8 bis 12 Uhr.|Am 8 bis 12 Uhr.|Im 8 bis 12 Uhr.|When is the practice open? → From 8 to 12.|Opening hours: von … bis.
+@set Vor und nach
+G|🍝|_ dem Essen wasche ich mir immer die Hände.|Vor|Um|Am|Before the meal I always wash my hands.|vor = before.
+G|💼|_ der Arbeit gehe ich oft ins Fitnessstudio.|Nach|Um|Im|After work I often go to the gym.|nach = after (time).
+G|🗺️|Ich war _ zwei Wochen mit meiner Familie in Wien.|vor|um|am|Two weeks ago I was in Vienna with my family.|vor + time span in the past = ago.
+G|🎓|Nach _ Kurs trinken wir zusammen einen Kaffee.|dem|der|den|After the course we drink a coffee together.|nach + Dativ: der Kurs → dem Kurs.
+T|🚆|Der Zug aus München kommt _ 10:15 Uhr an.|um|The train from Munich arrives at 10:15.|An exact clock time takes um.
+B|🍰|After the meal we drink coffee in the garden.|Nach dem Essen trinken wir Kaffee im Garten.|Vor den|nach = after; then the verb comes second.
+B|🧳|I was in Berlin with my sister a year ago.|Ich war vor einem Jahr mit meiner Schwester in Berlin.|nach ein|vor + Dativ = ago: vor einem Jahr.
+R|🇩🇪|Wann bist du nach Deutschland gekommen?|Vor zwei Jahren.|Um zwei Jahren.|Im zwei Jahren.|When did you come to Germany? → Two years ago.|vor + time = ago.
+M|⏮️=vor dem Essen;⏭️=nach dem Essen;🕗=um acht Uhr;🍂=im Herbst;🎯=ab heute|before, after, clock time, season, from now on.
+C|🏃|Nach dem Sport dusche ich immer sofort.|Tippe die Präposition|Tap the preposition|Nach|dem Sport|dusche ich|After sport I always shower straight away.|nach = after.
+@set Datum und Monat
+G|🎂|Mein Geburtstag ist _ 12. Mai, und ich mache eine Party.|am|im|um|My birthday is on 12th May, and I'm having a party.|A date with a day number takes am.
+G|🎆|Silvester ist _ 31. Dezember, und wir feiern mit Freunden.|am|im|um|New Year's Eve is on 31st December, and we celebrate with friends.|Date → am.
+G|🍁|Die Schule beginnt _ September, und die Kinder freuen sich schon.|im|am|um|School starts in September, and the children are already looking forward to it.|A month without a day number takes im.
+G|🏋️|Ich mache _ Dienstag bis Donnerstag Sport, aber am Freitag nicht.|von|am|im|I do sport from Tuesday to Thursday, but not on Friday.|bis goes together with von.
+T|🎄|Weihnachten ist _ Dezember, und dann besuchen wir Oma.|im|Christmas is in December, and then we visit Grandma.|Months take im.
+B|🌷|In spring the flowers bloom and the days get longer.|Im Frühling blühen die Blumen und die Tage werden länger.|Am Um|Seasons take im.
+B|🗓️|The holidays start on 1st July and end in August.|Die Ferien beginnen am 1. Juli und enden im August.|um ab|Date → am; month → im.
+R|📞|Wann kommst du uns besuchen?|Am Freitag um 18 Uhr, nach der Arbeit.|Im Freitag am 18 Uhr, nach der Arbeit.|Um Freitag im 18 Uhr, nach der Arbeit.|When are you coming to visit us? → On Friday at 6 pm, after work.|am + day, um + clock time.
+S|am|im|Wochenende/0;3. Oktober/0;Mittag/0;Herbst/1;Januar/1;Jahr 2020/1|Days, dates, parts of the day → am; months, seasons, years → im.
+C|✈️|Am 5. August fliegen wir mit den Kindern nach Italien.|Tippe die Zeitangabe|Tap the time expression|Am 5. August|fliegen wir|nach Italien|On 5th August we fly to Italy with the children.|am + date tells you when.
+@set Alles gemischt
+G|🌃|Ich lese oft _ der Nacht, denn ich kann nicht schlafen.|in|am|um|I often read at night, because I can't sleep.|Remember the exception: in der Nacht.
+G|⏳|Der neue Laden ist _ 10 Uhr geöffnet, aber nur bis 18 Uhr.|ab|im|am|The new shop is open from 10 o'clock, but only until 6 pm.|ab = from a point in time on.
+G|🍳|Wir frühstücken jeden Tag _ Viertel nach sieben und gehen dann zur Arbeit.|um|am|im|Every day we have breakfast at quarter past seven and then go to work.|um for all clock times, also halb and Viertel.
+G|🤒|Vor _ Woche war ich krank, aber jetzt geht es mir wieder gut.|einer|einem|eine|A week ago I was ill, but now I'm well again.|vor + Dativ: die Woche → einer Woche.
+T|🖼️|Das Museum ist _ Dienstag bis Sonntag geöffnet, am Montag ist es geschlossen.|von|The museum is open from Tuesday to Sunday; on Monday it's closed.|von … bis for a span of days.
+B|☕|Before work I drink a coffee and read the newspaper.|Vor der Arbeit trinke ich einen Kaffee und lese die Zeitung.|Nach dem|vor + Dativ: die Arbeit → der Arbeit.
+B|💤|At night I sleep eight hours, but longer at the weekend.|In der Nacht schlafe ich acht Stunden, aber am Wochenende länger.|Um im|in der Nacht, but am Wochenende.
+R|🎟️|Ab wann gilt das neue Ticket für den Bus?|Ab Montag, für einen Monat.|Um Montag, für einen Monat.|Im Montag, für einen Monat.|From when is the new bus ticket valid? → From Monday, for one month.|Ab wann? → answer with ab.
+M|🌞=im Sommer;🌆=am Nachmittag;🕛=um Mitternacht;🏝️=am Wochenende;🌨️=im Januar|um for clock times, am for days and day parts, im for months and seasons.
+C|🏢|Von Montag bis Freitag arbeite ich im Büro, am Samstag zu Hause.|Tippe die Zeitangabe|Tap the time expression|Von Montag bis Freitag|arbeite ich|im Büro|From Monday to Friday I work in the office, on Saturday at home.|von … bis gives a time span.
+
+@topic a2-16
+lv: A1.2
+n: 16
+t: Personalpronomen im Akkusativ und Dativ
+de: mich oder mir? ihn oder ihm?
+en: Personal pronouns in Akkusativ and Dativ (mich/mir, dich/dir, ihn/ihm …)
+ic: 👥
+rule: After verbs like sehen, besuchen, lieben, fragen the pronoun is Akkusativ: mich, dich, ihn. After helfen, danken, gefallen, gehören, antworten it is Dativ: mir, dir, ihm. uns and euch are the same in both cases.
+row: ich → mich → mir | I → me (Akk) → me (Dat)
+row: du → dich → dir | you → you → you
+row: er → ihn → ihm | he → him → him
+row: sie → sie → ihr | she → her → her
+row: es → es → ihm | it → it → it
+row: wir → uns → uns | we → us → us
+row: ihr → euch → euch | you (all) → you → you
+row: sie / Sie → sie / Sie → ihnen / Ihnen | they / you (formal)
+row: Akk: sehen, besuchen, lieben, fragen, anrufen | Akk verbs
+row: Dat: helfen, danken, gefallen, gehören, antworten | Dat verbs
+@set Akkusativ
+G|👀|Siehst du _ ?|mich|mir|ich|Do you see me?|sehen + Akkusativ: ich → mich.
+G|❤️|Ich liebe _ .|dich|dir|du|I love you.|lieben + Akkusativ: du → dich.
+G|👴|Wir besuchen _ .|ihn|ihm|er|We visit him.|besuchen + Akkusativ: er → ihn.
+G|👩|Ich kenne _ gut.|sie|ihr|ihm|I know her well.|kennen + Akkusativ: sie stays sie.
+T|🧍|Tom ist da. Siehst du _ ?|ihn|Tom is here. Do you see him?|Tom = er → Akkusativ ihn.
+B|👨‍👩‍👧|My parents visit us.|Meine Eltern besuchen uns.|wir euch|wir → uns (same in Akk and Dat).
+B|🔍|I can't find you.|Ich finde dich nicht.|dir du|finden + Akkusativ: du → dich.
+S|Akkusativ|Dativ|mich/0;dich/0;ihn/0;mir/1;dir/1;ihm/1|Akk: mich, dich, ihn (n) – Dat: mir, dir, ihm (m).
+R|📸|Siehst du das Foto?|Ja, ich sehe es.|Ja, ich sehe ihm.|Ja, ich sehe ihr.|Do you see the photo? → Yes, I see it.|das Foto = es; Akkusativ stays es.
+C|💌|Ich liebe dich sehr.|Tippe das Pronomen im Akkusativ|Tap the Akkusativ pronoun|dich|Ich|sehr|I love you very much.|lieben takes Akkusativ: dich.
+@set Dativ
+G|🙏|Danke, du hilfst _ sehr.|mir|mich|ich|Thanks, you're helping me a lot.|helfen + Dativ: ich → mir.
+G|🎁|Ich danke _ für das Geschenk.|dir|dich|du|I thank you for the present.|danken + Dativ: du → dir.
+G|👕|Das T-Shirt gefällt _ sehr gut.|ihm|ihn|er|He likes the T-shirt a lot.|gefallen + Dativ: er → ihm.
+G|📕|Das Buch gehört _ , nicht mir.|ihr|sie|ihn|The book belongs to her, not to me.|gehören + Dativ: sie → ihr.
+T|🧓|Oma ist alt. Wir helfen _ .|ihr|Grandma is old. We help her.|helfen + Dativ: die Oma = sie → ihr.
+B|🏙️|I really like the city.|Die Stadt gefällt mir sehr.|mich ich|gefallen + Dativ: the person who likes it is mir.
+B|🔑|The key belongs to him, not to me.|Der Schlüssel gehört ihm, nicht mir.|ihn er mich|gehören + Dativ: er → ihm, ich → mir.
+R|🙋‍♂️|Kann ich Ihnen helfen?|Ja, bitte helfen Sie mir.|Ja, bitte helfen Sie mich.|Ja, bitte helfen Sie ich.|Can I help you? → Yes, please help me.|helfen + Dativ → mir.
+M|🤝=helfen;🙏=danken;😍=gefallen;🏷️=gehören;💬=antworten|These five verbs always take Dativ: mir, dir, ihm.
+C|👗|Das rote Kleid gefällt mir gut.|Tippe das Pronomen im Dativ|Tap the Dativ pronoun|mir|Das rote Kleid|gut|I like the red dress a lot.|gefallen takes Dativ: mir.
+@set Ihn oder ihm?
+G|❓|Der Lehrer ist da, und ich frage _ .|ihn|ihm|er|The teacher is here, and I ask him.|fragen + Akkusativ: ihn.
+G|🗣️|Der Lehrer fragt etwas, und ich antworte _ .|ihm|ihn|er|The teacher asks something, and I answer him.|antworten + Dativ: ihm.
+G|👩‍⚕️|Wir sind krank, und die Ärztin hilft _ .|uns|unser|wir|We are ill, and the doctor helps us.|wir → uns, also in Dativ.
+G|👫|Kinder, ich besuche _ morgen in eurer Schule!|euch|uns|ihr|Children, I'll visit you at your school tomorrow!|ihr → euch (Akk and Dat).
+T|🐱|Die Katze ist so süß, ich liebe _ .|sie|The cat is so cute, I love her.|die Katze = sie → Akkusativ sie.
+B|🧒|We help them with the homework.|Wir helfen ihnen bei den Hausaufgaben.|sie euch|helfen + Dativ: sie (plural) → ihnen.
+B|🚏|I see them every morning at the station.|Ich sehe sie jeden Morgen am Bahnhof.|ihnen ihr|sehen + Akkusativ: sie (plural) stays sie.
+S|Verb + Akkusativ|Verb + Dativ|sehen/0;besuchen/0;lieben/0;helfen/1;danken/1;gefallen/1|Learn every verb together with its case.
+R|🎒|Gehört die blaue Tasche dir?|Ja, sie gehört mir.|Ja, sie gehört mich.|Ja, sie gehört ich.|Does the blue bag belong to you? → Yes, it belongs to me.|gehören + Dativ → mir.
+C|📱|Ich rufe dich heute Abend nach der Arbeit an.|Tippe das Pronomen im Akkusativ|Tap the Akkusativ pronoun|dich|rufe|nach der Arbeit|I'll call you this evening after work.|anrufen takes Akkusativ: dich.
+@set Sie oder Ihnen?
+G|🤵|Herr Müller, vielen Dank, ich danke _ für Ihre Hilfe.|Ihnen|Sie|Ihr|Mr Müller, many thanks, I thank you for your help.|Formal Dativ: Ihnen.
+G|👩‍💼|Frau Schmidt, ich rufe _ morgen früh im Büro an.|Sie|Ihnen|Ihr|Ms Schmidt, I'll call you at the office tomorrow morning.|anrufen + Akkusativ: formal Sie.
+G|🍰|Mama, der Kuchen ist für _ , denn du hast Geburtstag.|dich|dir|du|Mum, the cake is for you, because it's your birthday.|für always takes Akkusativ → dich.
+G|🚲|Hast du Zeit? Ich fahre heute mit _ ins Kino.|dir|dich|du|Do you have time? I'm going to the cinema with you today.|mit always takes Dativ → dir.
+T|👦|Das ist mein Bruder, und ich spiele oft mit _ Fußball.|ihm|That's my brother, and I often play football with him.|mit + Dativ: er → ihm.
+B|🧑‍⚕️|Good morning, Mrs Klein, can I help you with the suitcase?|Guten Morgen, Frau Klein, kann ich Ihnen mit dem Koffer helfen?|Sie Ihr|helfen + Dativ; formal Dativ = Ihnen.
+B|🎀|The present is for her, because it's her birthday tomorrow.|Das Geschenk ist für sie, denn sie hat morgen Geburtstag.|ihr ihm|für + Akkusativ: sie stays sie.
+R|🤔|Wie gefällt dir Berlin?|Es gefällt mir sehr gut, danke.|Es gefällt mich sehr gut, danke.|Es gefällt ich sehr gut, danke.|How do you like Berlin? → I like it a lot, thanks.|gefallen + Dativ → mir.
+S|+ mir|+ mich|Ich helfe …/0;Ich danke …/0;Das gehört …/0;Ich sehe …/1;Ich frage …/1;Ich besuche …/1|helfen, danken, gehören → Dativ; sehen, fragen, besuchen → Akkusativ.
+C|😊|Ich helfe Ihnen gern, aber ich habe nur zehn Minuten Zeit.|Tippe das Pronomen im Dativ|Tap the Dativ pronoun|Ihnen|Ich|gern|I'm happy to help you, but I only have ten minutes.|helfen takes Dativ: formal Ihnen.
+@set Alles gemischt
+G|👶|Das Baby weint schon seit einer Stunde, und ich helfe _ .|ihm|es|ihr|The baby has been crying for an hour, and I help it.|helfen + Dativ: das Baby = es → ihm.
+G|🍼|Das Baby schläft jetzt im Bett, und ich sehe _ durch die Tür.|es|ihm|ihr|The baby is asleep in bed now, and I see it through the door.|sehen + Akkusativ: es stays es.
+G|👭|Meine Freundinnen helfen mir beim Umzug, und ich danke _ sehr.|ihnen|sie|ihr|My friends help me with the move, and I thank them a lot.|danken + Dativ: sie (plural) → ihnen.
+G|📗|Wem gehört das Buch auf dem Tisch? Ich glaube, es gehört _ , Lisa.|dir|dich|du|Who does the book on the table belong to? I think it belongs to you, Lisa.|gehören + Dativ → dir.
+T|🧑‍🤝‍🧑|Ihr seid nett und lustig, deshalb mag ich _ sehr.|euch|You (all) are nice and funny, so I like you a lot.|mögen + Akkusativ: ihr → euch.
+B|🌹|He gives her flowers, because it's her birthday today.|Er schenkt ihr Blumen, denn sie hat heute Geburtstag.|ihn ihm|The person who receives something is Dativ: ihr.
+B|🙋|Do you understand me, or should I speak more slowly once more?|Verstehst du mich, oder soll ich noch einmal langsamer sprechen?|mir dich|verstehen + Akkusativ → mich.
+R|📝|Kannst du mir die Aufgabe noch einmal erklären?|Ja, natürlich erkläre ich sie dir gern.|Ja, natürlich erkläre ich sie dich gern.|Ja, natürlich erkläre ich sie du gern.|Can you explain the task to me again? → Yes, of course I'll gladly explain it to you.|The person who gets the explanation is Dativ: dir.
+S|Akkusativ|Dativ|sie (her)/0;es/0;dich/0;ihnen/1;ihm/1;Ihnen/1|Akk: sie, es, dich – Dat: ihnen, ihm, Ihnen.
+C|📘|Nach der Stunde gibt die Lehrerin ihm das neue Buch.|Tippe das Pronomen im Dativ|Tap the Dativ pronoun|ihm|die Lehrerin|das neue Buch|After the lesson the teacher gives him the new book.|The person who receives is Dativ: ihm.
+
+@topic a2-17
+lv: A1.2
+n: 17
+t: Indirekte Fragen
+de: Können Sie mir sagen, wo …?
+en: Polite indirect questions: the verb goes to the end
+ic: 🤔
+rule: An indirect question is a question inside another sentence: Können Sie mir sagen, wo der Bahnhof ist? The question word stays, but the verb goes to the END. For yes/no questions use ob (= if / whether).
+row: Wo ist der Bahnhof? | Where is the station?
+row: Können Sie mir sagen, wo der Bahnhof ist? | Can you tell me where the station is?
+row: Wann kommt der Bus? | When does the bus come?
+row: Wissen Sie, wann der Bus kommt? | Do you know when the bus comes?
+row: Hast du Zeit? | Do you have time?
+row: Ich möchte wissen, ob du Zeit hast. | I'd like to know if you have time.
+row: Weißt du, wann der Zug ankommt? | Do you know when the train arrives?
+row: Wissen Sie, wo ich parken kann? | Do you know where I can park?
+@set Verb am Ende
+G|🏠|Weißt du, wo _ ?|er wohnt|wohnt er|er wohnen|Do you know where he lives?|In an indirect question the verb goes to the end.
+G|🚌|Wissen Sie, wann _ ?|der Bus kommt|kommt der Bus|der Bus kommen|Do you know when the bus comes?|wann + … + verb at the end.
+G|💶|Weißt du, was _ ?|das kostet|kostet das|das kosten|Do you know what that costs?|The verb kostet goes to the end.
+G|🕐|Ich weiß nicht, _ er kommt.|ob|wenn|was|I don't know if he's coming.|Yes/no question → ob (never wenn).
+T|🧑|Weißt du, wer das _ ?|ist|Do you know who that is?|The verb ist goes to the end.
+B|🏦|Do you know where the bank is?|Weißt du, wo die Bank ist?|sind ob|… wo die Bank ist: verb at the end.
+B|🕘|Do you know when she is coming?|Weißt du, wann sie kommt?|ob kommen|wann + verb at the end.
+C|🥐|Weißt du, wo sie ist?|Tippe das Verb am Ende|Tap the verb at the end|ist|Weißt|wo|Do you know where she is?|In the indirect question the verb ist goes last.
+S|indirekt|direkt|wo er wohnt/0;wann es beginnt/0;was das kostet/0;Wo wohnt er?/1;Wann beginnt es?/1;Was kostet das?/1|Indirect question: verb last. Direct question: verb right after the W-word.
+M|📍=wo;⏰=wann;💰=wie viel;❓=ob;🤷=warum|Question words stay the same; ob is for yes/no questions.
+@set Ja oder nein? ob
+G|🅿️|Wissen Sie, _ ich hier parken darf?|ob|wenn|wer|Do you know if I'm allowed to park here?|Yes/no question → ob.
+G|🏊|Weißt du, ob das Schwimmbad heute _ ?|offen ist|ist offen|offen sind|Do you know if the pool is open today?|After ob the verb goes to the end.
+G|🍕|Ich möchte wissen, ob ihr Hunger _ .|habt|hat|haben|I'd like to know if you (all) are hungry.|ihr → habt, placed at the end.
+G|☔|Weißt du, _ es morgen regnet?|ob|wenn|was|Do you know if it will rain tomorrow?|Yes/no question → ob.
+T|⌛|Weißt du, ob Tom heute Zeit _ ?|hat|Do you know if Tom has time today?|After ob the verb hat goes to the end.
+B|🍽️|I'd like to know if the restaurant is open.|Ich möchte wissen, ob das Restaurant offen ist.|wenn sind|ob + verb at the end.
+B|🚆|Do you know if the train is late?|Weißt du, ob der Zug Verspätung hat?|wenn haben|ob + verb at the end: … Verspätung hat.
+S|ob|W-Wort|Hast du Zeit?/0;Ist das neu?/0;Kommt Tom?/0;Wo wohnst du?/1;Wann kommt Tom?/1;Was kostet das?/1|Questions that start with a verb need ob; W-questions keep their W-word.
+R|📞|Ich möchte wissen, ob Sie morgen kommen.|Ja, ich komme morgen.|Ja, morgen ist Dienstag.|Ich komme aus Polen.|I'd like to know if you're coming tomorrow. → Yes, I'm coming tomorrow.|An ob-question is answered with ja or nein.
+C|🚏|Ich möchte wissen, ob der Bus hier hält.|Tippe das Wort für ja/nein-Fragen|Tap the word for yes/no questions|ob|Ich|hält|I'd like to know if the bus stops here.|ob starts an indirect yes/no question.
+@set Direkt → indirekt
+G|🏨|Wo ist das Hotel? Können Sie mir sagen, _ ?|wo das Hotel ist|wo ist das Hotel|ob das Hotel ist|Where is the hotel? Can you tell me where the hotel is?|Keep wo, move ist to the end.
+G|🙂|Wie heißt du? Ich möchte wissen, _ .|wie du heißt|wie heißt du|ob du heißt|What's your name? I'd like to know what your name is.|Keep wie, move heißt to the end.
+G|🏙️|Wohnst du in Köln? Ich möchte wissen, _ .|ob du in Köln wohnst|ob wohnst du in Köln|wenn du in Köln wohnst|Do you live in Cologne? I'd like to know if you live in Cologne.|Yes/no → ob, and the verb goes last.
+G|📖|Was bedeutet das Wort? Weißt du, _ ?|was das Wort bedeutet|was bedeutet das Wort|ob das Wort bedeutet|What does the word mean? Do you know what the word means?|Keep was, move bedeutet to the end.
+T|🌍|Woher kommen Sie? Darf ich fragen, woher Sie _ ?|kommen|Where are you from? May I ask where you're from?|The verb kommen goes to the end.
+B|🧭|Can you tell me how I get to the station?|Können Sie mir sagen, wie ich zum Bahnhof komme?|kommen ob|wie + … + verb at the end.
+B|🧾|I'd like to know what the blue jacket costs.|Ich möchte wissen, was die blaue Jacke kostet.|kosten ob|was + … + verb at the end.
+R|⌚|Können Sie mir sagen, wie spät es ist?|Ja, es ist zehn Uhr.|Ja, ich bin spät.|Nein, es ist Montag.|Can you tell me what time it is? → Yes, it's ten o'clock.|wie spät = what time.
+S|richtig|falsch|Weißt du, wo er wohnt?/0;Ich weiß nicht, ob sie kommt./0;Sag mir, wann du kommst./0;Weißt du, wo wohnt er?/1;Ich weiß nicht, ob kommt sie./1;Sag mir, wann kommst du./1|In indirect questions the verb is always last.
+C|🏦|Wissen Sie, wann die Bank heute öffnet?|Tippe das Fragewort|Tap the question word|wann|Wissen|öffnet|Do you know when the bank opens today?|wann stays at the start of the indirect question.
+@set Trennbar und Modal
+G|🚆|Entschuldigung, wissen Sie, wann der Zug aus Hamburg _ ?|ankommt|kommt an|ankommen|Excuse me, do you know when the train from Hamburg arrives?|At the end, separable verbs join again: ankommt.
+G|🛍️|Weißt du, wann der neue Laden in der Stadt _ ?|aufmacht|macht auf|aufmachen|Do you know when the new shop in town opens?|Separable verb at the end = one word: aufmacht.
+G|🚗|Können Sie mir sagen, wo ich hier in der Nähe parken _ ?|kann|können|kannst|Can you tell me where I can park near here?|The modal verb goes to the very end: parken kann.
+G|🏥|Ich möchte wissen, ob ich morgen noch einmal in die Praxis _ muss.|kommen|komme|kommt|I'd like to know if I have to come to the practice again tomorrow.|With a modal: infinitive first, then the modal at the very end.
+T|🎞️|Weißt du, wann der Film heute Abend im Kino _ ?|anfängt|Do you know when the film starts at the cinema this evening?|Separable anfangen joins at the end: anfängt.
+B|☎️|Do you know if Tom is calling us this evening or tomorrow?|Weißt du, ob Tom uns heute Abend oder morgen anruft?|ruft an|Separable verb at the end is written as one word.
+B|🍞|Can you tell me where I can buy fresh bread here?|Können Sie mir sagen, wo ich hier frisches Brot kaufen kann?|ob können|Infinitive, then the modal kann at the very end.
+R|🛬|Wissen Sie, wann das Flugzeug aus Rom landet?|Um 15:30 Uhr.|In Berlin.|Mit dem Taxi.|Do you know when the plane from Rome lands? → At 3:30 pm.|wann asks for a time.
+C|🛒|Weißt du, ob Anna heute nach der Arbeit noch einkauft?|Tippe das Verb am Ende|Tap the verb at the end|einkauft|Anna|ob|Do you know if Anna is still going shopping after work today?|At the end, einkaufen joins: einkauft.
+M|🚪=aufmacht;🛫=ankommt;📲=anruft;🧺=einkauft;🌅=aufsteht|In indirect questions separable verbs stay together at the end.
+@set Alles gemischt
+G|👨‍⚕️|Darf ich fragen, wie lange die Praxis heute Nachmittag geöffnet _ ?|ist|sind|bist|May I ask how long the practice is open this afternoon?|The verb ist goes last.
+G|🧳|Ich weiß nicht, _ ich den großen Koffer mit ins Flugzeug nehmen darf.|ob|wenn|wer|I don't know if I'm allowed to take the big suitcase onto the plane.|Yes/no question → ob.
+G|📚|Ich bin neu hier an der Uni. Kannst du mir sagen, _ ?|wo die Bibliothek ist|wo ist die Bibliothek|wo die Bibliothek sind|I'm new here at the university. Can you tell me where the library is?|Verb at the end, and die Bibliothek → ist.
+G|💡|Wissen Sie vielleicht, warum der Zug nach Berlin heute nicht pünktlich _ ?|kommt|kommen|kommst|Do you perhaps know why the train to Berlin isn't on time today?|The verb goes to the end, even after nicht.
+T|🎂|Ich will Lisa etwas schenken, aber ich weiß nicht, wann sie Geburtstag _ .|hat|I want to give Lisa something, but I don't know when her birthday is.|haben goes to the end: hat.
+B|🚕|I don't know if the taxi is coming, so we'll take the bus.|Ich weiß nicht, ob das Taxi kommt, also nehmen wir den Bus.|wenn kommen|ob + verb at the end.
+B|🗣️|Do you know who the man at the door is and what he wants?|Weißt du, wer der Mann an der Tür ist und was er will?|ob sind|wer and was stay; the verbs ist and will go last.
+R|🏪|Wissen Sie, ob der Supermarkt am Sonntag offen ist?|Nein, sonntags ist er geschlossen.|Er ist in der Hauptstraße.|Er hat Brot und Milch.|Do you know if the supermarket is open on Sunday? → No, it's closed on Sundays.|An ob-question needs a yes or no answer.
+S|ob|W-Wort|Ist er krank?/0;Hast du ein Auto?/0;Kann ich hier sitzen?/0;Warum lachst du?/1;Wie alt ist sie?/1;Wer ist das?/1|Verb-first questions → ob; W-questions keep the W-word.
+C|🧑‍💼|Ich möchte gern wissen, warum Sie heute nicht im Büro arbeiten.|Tippe das Verb am Ende|Tap the verb at the end|arbeiten|möchte|warum|I'd like to know why you're not working in the office today.|In the indirect question arbeiten goes last.
+
+@topic a2-18
+lv: A1.2
+n: 18
+t: Infinitiv mit zu
+de: Ich habe Lust, … zu …
+en: Infinitive with zu after phrases like Lust haben, keine Zeit haben, versuchen
+ic: 🎯
+rule: After phrases like Ich habe Lust, Ich habe keine Zeit, Es ist schön or Ich versuche, the second verb goes to the end with zu: Ich habe Lust, Pizza zu essen. Separable verbs put zu in the middle: anzurufen. Never use zu after modal verbs: Ich kann schwimmen.
+row: Ich habe keine Zeit, das Buch zu lesen. | I have no time to read the book.
+row: Es ist schön, dich zu sehen. | It's nice to see you.
+row: Ich versuche, Deutsch zu sprechen. | I try to speak German.
+row: Ich habe Lust, ins Kino zu gehen. | I feel like going to the cinema.
+row: anrufen → anzurufen | to call
+row: einkaufen → einzukaufen | to go shopping
+row: aufstehen → aufzustehen | to get up
+row: Ich kann schwimmen. (kein zu!) | I can swim. (no zu after modals)
+@set Zu + Verb
+G|⚽|Ich habe Lust, _ spielen.|zu|um|für|I feel like playing.|Ich habe Lust, … zu + verb.
+G|😊|Schön, dich _ sehen!|zu|für|an|Nice to see you!|Schön, … zu + verb.
+G|😴|Ich versuche _ schlafen.|zu|um|für|I try to sleep.|versuchen + zu + verb.
+G|🗣️|Ich versuche, Deutsch zu _ .|sprechen|spreche|spricht|I try to speak German.|After zu the verb stays in the infinitive.
+G|📖|Es ist schön, _ .|zu lesen|lesen zu|lesen|It's nice to read.|zu stands right before the verb at the end.
+T|🍦|Hast du Lust, Eis _ essen?|zu|Do you feel like eating ice cream?|Lust haben + zu + infinitive.
+B|🍳|I have no time to cook.|Ich habe keine Zeit zu kochen.|koche um|keine Zeit haben + zu + infinitive.
+B|🍽️|I forget to eat.|Ich vergesse zu essen.|esse um|vergessen + zu + infinitive.
+S|mit zu|ohne zu|Ich habe Lust, …/0;Es ist schön, …/0;Ich versuche, …/0;Ich kann …/1;Ich muss …/1;Ich möchte …/1|Modal verbs never take zu.
+C|🎤|Ich habe Lust zu singen.|Tippe den Infinitiv|Tap the infinitive|singen|Lust|habe|I feel like singing.|The infinitive goes last, right after zu.
+@set Trennbare Verben
+G|📞|Ich versuche, dich morgen _ .|anzurufen|zu anrufen|anrufen zu|I'll try to call you tomorrow.|Separable verbs put zu in the middle: an-zu-rufen.
+G|🛒|Ich habe keine Zeit, heute _ .|einzukaufen|zu einkaufen|einkaufen|I have no time to go shopping today.|ein-zu-kaufen: zu goes between the parts.
+G|⏰|Es ist schwer, früh _ .|aufzustehen|zu aufstehen|aufstehen zu|It's hard to get up early.|auf-zu-stehen.
+G|🧹|Hast du Lust, die Wohnung _ ?|aufzuräumen|zu aufräumen|aufräumen|Do you feel like tidying the flat?|auf-zu-räumen.
+T|🍿|Hast du Lust, ins Kino _ ?|mitzukommen|Do you feel like coming along to the cinema?|mitkommen → mit-zu-kommen.
+B|🛍️|It's nice to go shopping with you.|Es ist schön, mit dir einzukaufen.|zu einkaufen|einkaufen → einzukaufen, one word.
+B|👵|I try to call Grandma every day.|Ich versuche, Oma jeden Tag anzurufen.|zu anrufen|anrufen → anzurufen, one word.
+M|📞=anzurufen;🛒=einzukaufen;⏰=aufzustehen;🧹=aufzuräumen;🚶=mitzukommen|Separable verbs: zu goes between the prefix and the verb.
+R|🎉|Hast du Lust, heute mitzukommen?|Ja, ich komme gern mit!|Ja, ich zu komme mit.|Ja, ich mitzukomme.|Do you feel like coming along today? → Yes, I'd love to come along!|In a normal sentence mitkommen splits: komme … mit.
+C|🌅|Es ist schwer, um sechs Uhr aufzustehen.|Tippe den Infinitiv mit zu|Tap the infinitive with zu|aufzustehen|schwer|um sechs Uhr|It's hard to get up at six.|zu sits inside the separable verb: auf-zu-stehen.
+@set Kein zu nach Modalverb
+G|🏊|Ich kann schon sehr gut im See _ .|schwimmen|zu schwimmen|schwimme|I can already swim very well in the lake.|After modal verbs: no zu!
+G|🏊‍♀️|Ich versuche, im Urlaub jeden Tag _ .|zu schwimmen|schwimmen|schwimme|I try to swim every day on holiday.|After versuchen you need zu.
+G|📝|Ich muss heute Abend noch die Hausaufgaben _ .|machen|zu machen|mache|I still have to do the homework this evening.|müssen is a modal verb: no zu.
+G|🎹|Am Wochenende habe ich Lust, Klavier _ .|zu spielen|spielen|spiele|At the weekend I feel like playing the piano.|Lust haben needs zu.
+T|🅿️|Hier ist ein Schild, wir dürfen hier nicht _ .|parken|There is a sign here, we aren't allowed to park here.|dürfen is a modal verb: just the infinitive, no zu.
+B|🇩🇪|I want to learn German in Berlin this year.|Ich will dieses Jahr in Berlin Deutsch lernen.|zu lerne|wollen is a modal verb: no zu.
+B|🎨|It's nice to paint pictures in the garden.|Es ist schön, im Garten Bilder zu malen.|male um|Es ist schön, … zu + infinitive.
+S|+ zu|ohne zu|Lust haben/0;keine Zeit haben/0;versuchen/0;können/1;dürfen/1;wollen/1|Modal verbs (können, dürfen, wollen …) never take zu.
+R|🏃|Kannst du heute joggen?|Nein, ich habe keine Zeit, heute zu joggen.|Nein, ich habe keine Zeit, heute joggen.|Nein, ich kann nicht zu joggen.|Can you go jogging today? → No, I have no time to go jogging today.|keine Zeit haben + zu; können without zu.
+C|🧑‍🍳|Ich versuche, heute Abend eine Suppe zu kochen.|Tippe den Infinitiv|Tap the infinitive|kochen|versuche|eine Suppe|I'm trying to cook a soup this evening.|The infinitive comes last, after zu.
+@set Es ist schön, …
+G|🌍|Es ist immer interessant, im Urlaub neue Leute _ .|kennenzulernen|zu kennenlernen|kennenlernen|It's always interesting to meet new people on holiday.|kennenlernen → kennen-zu-lernen.
+G|🥗|Es ist gesund, viel Obst _ , aber ich esse lieber Schokolade.|zu essen|essen|isst|It's healthy to eat a lot of fruit, but I prefer eating chocolate.|Es ist + adjective, … zu + infinitive.
+G|📕|Es ist nicht leicht, Deutsch _ , aber es macht mir Spaß.|zu lernen|lernen zu|lernt|It isn't easy to learn German, but I enjoy it.|zu comes right before the infinitive.
+G|☕|Heute ist Sonntag, und ich habe keine Lust, _ .|zu arbeiten|arbeiten|arbeite zu|Today is Sunday, and I don't feel like working.|keine Lust haben + zu + infinitive.
+T|🎁|Es ist schön, zum Geburtstag viele Geschenke _ bekommen.|zu|It's nice to get lots of presents for your birthday.|Es ist schön, … zu + infinitive.
+B|🚲|It's healthy to ride a bike to work every day.|Es ist gesund, jeden Tag mit dem Fahrrad zur Arbeit zu fahren.|fahre um|Es ist gesund, … zu + infinitive.
+B|🛏️|I have no time to tidy up my room today.|Ich habe heute keine Zeit, mein Zimmer aufzuräumen.|zu aufräumen|aufräumen → aufzuräumen, one word.
+R|👋|Schön, dich zu sehen!|Danke! Es ist auch schön, dich zu sehen.|Danke! Es ist auch schön, dich sehen.|Danke! Es ist auch schön, zu dich sehen.|Nice to see you! → Thanks! It's nice to see you too.|zu comes right before the infinitive sehen.
+M|🍎=gesund;😓=schwer;🌈=schön;🤩=interessant;👌=leicht|Use these in: Es ist …, … zu + verb.
+C|🏔️|Im Sommer ist es toll, in den Bergen zu wandern.|Tippe den Infinitiv|Tap the infinitive|wandern|toll|in den Bergen|In summer it's great to hike in the mountains.|The infinitive goes at the very end.
+@set Alles gemischt
+G|📞|Vergiss nicht, Mama heute Abend _ , denn sie hat Geburtstag!|anzurufen|anrufen|zu anrufen|Don't forget to call Mum this evening, because it's her birthday!|vergessen + zu; separable: an-zu-rufen.
+G|☕|Ich versuche, morgens nicht so viel Kaffee _ , aber es ist schwer.|zu trinken|trinken|trinke|I try not to drink so much coffee in the mornings, but it's hard.|versuchen + zu + infinitive.
+G|🚭|Im Restaurant dürfen wir nicht _ , aber draußen ist es erlaubt.|rauchen|zu rauchen|raucht|We aren't allowed to smoke in the restaurant, but outside it's allowed.|dürfen is a modal verb: no zu.
+G|🛌|Am Sonntag habe ich keine Termine und große Lust, lange zu _ .|schlafen|schlafe|schläft|On Sunday I have no appointments and really feel like sleeping in.|After zu: always the infinitive.
+T|🏙️|Es ist spannend, im Urlaub eine neue Stadt _ sehen und viel zu fotografieren.|zu|It's exciting to see a new city on holiday and to take lots of photos.|Es ist + adjective, … zu + infinitive.
+B|🥦|We try to eat healthily and do sport every day.|Wir versuchen, gesund zu essen und jeden Tag Sport zu machen.|isst um|versuchen + zu + infinitive, also in the second part.
+B|🎶|Do you feel like singing a song with us at the party tonight?|Hast du Lust, heute Abend auf der Party mit uns ein Lied zu singen?|singst um|Lust haben + zu + infinitive.
+R|📅|Hast du morgen Zeit?|Nein, leider habe ich morgen keine Zeit, dich zu besuchen.|Nein, leider habe ich morgen keine Zeit, dich besuchen.|Nein, leider habe ich morgen keine Zeit, zu dich besuchen.|Do you have time tomorrow? → No, unfortunately I have no time to visit you tomorrow.|zu comes right before the infinitive.
+S|richtig|falsch|Ich kann kochen./0;Es ist schön, hier zu sein./0;Ich habe Lust, einzukaufen./0;Ich kann zu kochen./1;Es ist schön, hier sein./1;Ich habe Lust, zu einkaufen./1|No zu after modals; zu before the infinitive; separable: einzukaufen.
+C|📬|Vergiss bitte nicht, auf dem Weg zur Arbeit den Brief einzuwerfen.|Tippe den Infinitiv mit zu|Tap the infinitive with zu|einzuwerfen|Vergiss|den Brief|Please don't forget to post the letter on the way to work.|einwerfen is separable: ein-zu-werfen.

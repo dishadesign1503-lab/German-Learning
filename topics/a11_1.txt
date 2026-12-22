@@ -1,0 +1,434 @@
+// A1.1 topics 1-6
+
+@topic a1-01
+lv: A1.1
+n: 1
+t: Personalpronomen
+de: ich, du, er, sie, es, wir, ihr, sie
+en: Personal pronouns: I, you, he, she, it, we, they
+ic: 👤
+rule: Pronouns replace names and nouns. der-words become er, die-words become sie, das-words become es. Use du for friends and family, Sie (capital S) for strangers.
+row: ich | I
+row: du | you (one friend)
+row: er / sie / es | he / she / it
+row: wir | we
+row: ihr | you (several friends)
+row: sie | they
+row: Sie | you (polite, formal)
+row: der Tisch → er · die Lampe → sie · das Buch → es | der → er, die → sie, das → es
+@set Ich und du
+G|🙋|_ heiße Anna.|Ich|Du|Er|I am called Anna.|heiße ends in -e, and the -e ending goes with ich.
+G|👦|Tom? _ ist mein Bruder.|Er|Sie|Wir|Tom? He is my brother.|Tom is a boy, so we use er (he).
+G|👧|_ ist meine Schwester.|Sie|Er|Ihr|She is my sister.|A sister is a girl, so we use sie (she).
+G|👫|_ wohnen in Köln.|Wir|Ihr|Er|We live in Cologne.|wohnen (-en) fits wir; ihr and er would need wohnt.
+T|🙋‍♂️|Hallo, _ bin Max.|ich|Hello, I am Max.|bin always goes with ich.
+B|👋|Are you Tom?|Bist du Tom?|ist er|bist always goes with du.
+B|🏠|We live in Berlin.|Wir wohnen in Berlin.|ihr wohnt|wir = we, and its verb ends in -en.
+M|🙋=ich;👉=du;👦=er;👧=sie;👨‍👩‍👧=wir|Each person has its own pronoun: I, you, he, she, we.
+C|👩|Sie heißt Maria.|Tippe das Pronomen|Tap the pronoun|Sie|heißt|Maria|She is called Maria.|Sie (she) is the pronoun; heißt shows it means she, not they.
+R|🧒|Wie heißt du?|Ich heiße Ben.|Du heißt Ben.|Er heißt du.|What is your name? → My name is Ben.|A question with du is answered with ich.
+@set Er, sie, es
+G|🪑|Der Tisch ist groß. _ ist braun.|Er|Sie|Es|The table is big. It is brown.|der Tisch → er, even for things.
+G|💡|Die Lampe ist neu. _ ist schön.|Sie|Er|Es|The lamp is new. It is nice.|die Lampe → sie.
+G|📖|Das Buch ist alt. _ ist interessant.|Es|Er|Sie|The book is old. It is interesting.|das Buch → es.
+G|🚗|Wo ist das Auto? _ ist hier.|Es|Er|Sie|Where is the car? It is here.|das Auto → es.
+T|☕|Der Kaffee ist heiß. _ ist gut.|Er|The coffee is hot. It is good.|der Kaffee → er.
+T|🏫|Die Schule ist groß. _ ist neu.|Sie|The school is big. It is new.|die Schule → sie.
+S|er (der)|sie (die)|der Hund/0;die Katze/1;der Stuhl/0;die Tür/1;der Apfel/0;die Tasche/1|der-words become er, die-words become sie.
+B|🍎|The apple is red. It is sweet.|Der Apfel ist rot. Er ist süß.|sie es|der Apfel → er, even though English says it.
+R|🐱|Wo ist die Katze?|Sie ist im Garten.|Er ist im Garten.|Es ist im Garten.|Where is the cat? → It is in the garden.|die Katze → sie.
+C|🐶|Der Hund ist klein, aber er ist laut.|Tippe das Pronomen|Tap the pronoun|er|Der Hund|klein|The dog is small, but it is loud.|er replaces der Hund.
+@set Wir, ihr, sie
+G|👨‍👩‍👦|Meine Eltern sind heute zu Hause. _ kochen zusammen.|Sie|Er|Ihr|My parents are at home today. They are cooking together.|Several other people = sie (they), verb with -en.
+G|🧑‍🤝‍🧑|Tim und Ben, _ seid heute sehr laut!|ihr|wir|sie|Tim and Ben, you are very loud today!|Talking to two friends = ihr, and seid goes only with ihr.
+G|⚽|Ben und ich spielen Fußball. _ spielen im Park.|Wir|Ihr|Er|Ben and I play football. We play in the park.|Ben and I = wir.
+G|👵|Frau Weber, wohnen _ schon lange in Wien?|Sie|du|ihr|Mrs Weber, have you lived in Vienna for a long time?|Polite you = Sie, always with a capital S.
+T|🎒|Lisa und Paul, habt _ heute Abend Zeit?|ihr|Lisa and Paul, do you have time this evening?|habt goes with ihr (you, several friends).
+T|🍕|Peter und Maria sind hungrig. _ essen Pizza.|Sie|Peter and Maria are hungry. They are eating pizza.|Peter and Maria = sie (they).
+B|🎉|Are you guys also coming to the party on Saturday?|Kommt ihr am Samstag auch zur Party?|du kommst|Kommt goes with ihr (you, several people).
+B|🏖️|We are on holiday in Spain this week.|Wir sind diese Woche in Spanien im Urlaub.|ihr seid|wir sind = we are.
+S|eine Person|mehrere Personen|ich/0;du/0;er/0;wir/1;ihr/1;es/0|wir and ihr are plural: more than one person.
+R|👩‍🏫|Habt ihr heute die Hausaufgaben?|Ja, wir haben die Hausaufgaben.|Ja, ihr habt die Hausaufgaben.|Ja, er hat die Hausaufgaben.|Do you (pl.) have the homework today? → Yes, we have the homework.|A question with ihr is answered with wir.
+@set Du oder Sie?
+G|👴|Entschuldigung, sprechen _ Englisch? Ich verstehe leider kein Deutsch.|Sie|du|er|Excuse me, do you speak English? Unfortunately I don't understand German.|With strangers use Sie; sprechen fits Sie.
+G|👩|Mama, _ bist super, und das Essen ist sehr lecker!|du|Sie|ihr|Mum, you are great, and the food is very tasty!|Family = du, and bist goes with du.
+G|🧑‍💼|Herr Müller, wo wohnen _ jetzt, in Berlin oder in Hamburg?|Sie|du|ihr|Mr Müller, where do you live now, in Berlin or in Hamburg?|Herr or Frau + surname → polite Sie.
+G|🧒|Paul, was machst _ heute nach der Schule mit Tom?|du|Sie|ihr|Paul, what are you doing with Tom after school today?|machst ends in -st → du.
+T|🗓️|Frau Klein, haben _ heute Nachmittag Zeit für einen Kaffee?|Sie|Mrs Klein, do you have time for a coffee this afternoon?|Polite you = Sie with a capital S.
+T|🐕|Wo ist der Hund? _ schläft im Garten unter dem Baum.|Er|Where is the dog? It is sleeping in the garden under the tree.|der Hund → er, even though English says it.
+C|🧑‍🏫|Herr Schmidt, kommen Sie aus Berlin oder aus München?|Tippe das Pronomen|Tap the pronoun|Sie|kommen|Herr Schmidt|Mr Schmidt, do you come from Berlin or from Munich?|Sie = polite you.
+B|🙏|Where do you come from and where do you live now? (polite)|Woher kommen Sie und wo wohnen Sie jetzt?|du kommst|Strangers get Sie + the verb ending -en.
+B|🍦|Lena, do you like ice cream, or do you prefer cake?|Lena, isst du gern Eis, oder magst du lieber Kuchen?|essen Sie|A friend gets du.
+R|👩‍💼|Wie heißen Sie, und woher kommen Sie?|Ich heiße Sara Lang und komme aus Wien.|Sie heißen Sara Lang und kommen aus Wien.|Du heißt Sara Lang und kommst aus Wien.|What is your name, and where are you from? → My name is Sara Lang and I come from Vienna.|You answer a Sie-question with ich.
+@set Alles gemischt
+G|📱|Mein Handy ist leider kaputt, und _ funktioniert seit gestern nicht mehr.|es|er|sie|My phone is broken, unfortunately, and it hasn't worked since yesterday.|das Handy → es.
+G|🌙|Der Mond ist heute Nacht sehr hell, und _ ist ganz rund.|er|es|sie|The moon is very bright tonight, and it is completely round.|der Mond → er.
+G|🚌|Der Bus kommt um acht Uhr, aber heute hat _ leider Verspätung.|er|es|sie|The bus comes at eight o'clock, but today it is late, unfortunately.|der Bus → er.
+G|🧑‍🍳|Ihr kocht wirklich gut! Was kocht _ heute Abend für die Gäste?|ihr|du|wir|You (pl.) cook really well! What are you cooking for the guests tonight?|kocht + plural you → ihr.
+T|🍰|Die Torte ist sehr lecker. _ ist von meiner Oma aus Hamburg.|Sie|The cake is very tasty. It is from my grandma in Hamburg.|die Torte → sie.
+T|🧸|Das Kind spielt im Garten mit dem Ball. _ ist erst drei Jahre alt.|Es|The child is playing with the ball in the garden. He or she is only three years old.|das Kind → es.
+B|🌍|They come from Spain, but they live in Germany now.|Sie kommen aus Spanien, aber sie wohnen jetzt in Deutschland.|kommt er|sie (they) + verb ending -en.
+B|🚲|My bike is new. It is blue and very fast.|Mein Fahrrad ist neu. Es ist blau und sehr schnell.|er sie|das Fahrrad → es.
+S|du (informell)|Sie (formell)|Mama/0;Herr Braun/1;mein Freund/0;die Ärztin/1;meine Schwester/0;Frau Lehmann/1|Family and friends get du; strangers and Herr or Frau get Sie.
+C|🐦|Der Vogel sitzt auf dem Baum, und er singt jeden Morgen sehr laut.|Tippe das Pronomen|Tap the pronoun|er|Der Vogel|singt|The bird sits in the tree, and it sings very loudly every morning.|er replaces der Vogel.
+
+@topic a1-02
+lv: A1.1
+n: 2
+t: Verbkonjugation – Präsens
+de: Verben im Präsens konjugieren
+en: Regular and irregular verb conjugation
+ic: 🔄
+rule: Take the infinitive (spielen), remove -en, then add the ending: -e, -st, -t, -en, -t, -en. Some verbs change their vowel only with du and er/sie/es: fahren → du fährst.
+row: ich spiele | I play
+row: du spielst | you play
+row: er / sie / es spielt | he / she / it plays
+row: wir spielen | we play
+row: ihr spielt | you (pl.) play
+row: sie / Sie spielen | they / you (polite) play
+row: arbeiten → du arbeitest, er arbeitet | stem ends in -t/-d: extra e
+row: fahren → du fährst, er fährt | a → ä
+row: essen → du isst, er isst | e → i
+row: lesen → du liest, er liest | e → ie
+row: sprechen → du sprichst, er spricht | e → i
+@set Regelmäßige Verben
+G|⚽|Ich _ gern Fußball.|spiele|spielst|spielt|I like playing football.|ich → ending -e.
+G|🎵|Du _ gern Musik.|hörst|höre|hören|You like listening to music.|du → ending -st.
+G|🏠|Er _ in Hamburg.|wohnt|wohnst|wohne|He lives in Hamburg.|er/sie/es → ending -t.
+G|🍳|Wir _ heute Nudeln.|kochen|kocht|kochst|We are cooking pasta today.|wir → ending -en, like the infinitive.
+T|🏊|Ich _ (schwimmen) gern.|schwimme|I like swimming.|ich + -e: schwimme.
+T|💼|Anna _ (arbeiten) bei Siemens.|arbeitet|Anna works at Siemens.|Stems ending in -t add an extra e: arbeitet.
+B|🎮|We play together today.|Wir spielen heute zusammen.|spielt ihr|wir → ending -en.
+B|🛒|You buy bread and milk. (du)|Du kaufst Brot und Milch.|kauft ich|du → ending -st.
+S|ich|du|spiele/0;spielst/1;komme/0;kommst/1;trinke/0;trinkst/1|ich ends in -e, du ends in -st.
+C|📚|Tom lernt jetzt Deutsch.|Tippe das Verb|Tap the verb|lernt|Tom|Deutsch|Tom is learning German now.|lernt is the verb; with er (Tom) it ends in -t.
+@set Alle Personen
+G|🎶|Ihr _ zusammen sehr schön.|singt|singen|singst|You (pl.) sing very nicely together.|ihr → ending -t.
+G|🌍|Meine Eltern _ beide aus Polen.|kommen|kommt|kommst|My parents both come from Poland.|my parents = sie (they) → ending -en.
+G|🚶|Frau Berg, _ Sie nach Hause?|gehen|geht|gehst|Mrs Berg, are you going home?|Sie (polite) → ending -en.
+G|🧃|Das Kind _ jeden Morgen Saft.|trinkt|trinken|trinke|The child drinks juice every morning.|das Kind = es → ending -t.
+T|✍️|Wir _ (schreiben) eine lange E-Mail.|schreiben|We are writing a long email.|wir uses the infinitive form.
+T|🎒|Ihr _ (lernen) zusammen Deutsch.|lernt|You (pl.) learn German together.|ihr → ending -t.
+B|☕|My mother drinks coffee with milk.|Meine Mutter trinkt Kaffee mit Milch.|trinken|my mother = sie (she) → ending -t.
+B|🗺️|Where do you live now, Ben?|Wo wohnst du jetzt, Ben?|wohnt ihr|du → ending -st.
+R|🙂|Was machst du am Wochenende?|Ich besuche meine Oma.|Ich besuchst meine Oma.|Du besuche meine Oma.|What are you doing at the weekend? → I'm visiting my grandma.|ich + -e: ich besuche.
+C|🎨|Wir malen ein Bild für Mama.|Tippe das Verb|Tap the verb|malen|Wir|ein Bild|We are painting a picture for Mum.|malen is the verb; with wir it ends in -en.
+@set Extra e und -s/-z
+G|⏳|Du _ schon zehn Minuten auf den Bus.|wartest|warst|wartst|You have been waiting for the bus for ten minutes.|Stem ends in -t → extra e: du wartest.
+G|🔍|Er _ seinen Schlüssel heute Morgen nicht.|findet|findt|finde|He can't find his key this morning.|Stem ends in -d → extra e: er findet.
+G|💃|Du _ auf der Party sehr gut.|tanzt|tanzst|tanze|You dance very well at the party.|Stem ends in -z → du only adds -t: du tanzt.
+G|👋|Hallo, wie _ du, und woher kommst du?|heißt|heißst|heiße|Hello, what is your name, and where are you from?|Stem ends in -ß → du only adds -t: du heißt.
+T|🏢|Ihr _ (arbeiten) jeden Tag sehr viel.|arbeitet|You (pl.) work a lot every day.|Stem ends in -t → extra e: ihr arbeitet.
+T|🤐|Paul _ (antworten) heute nicht auf meine Nachricht.|antwortet|Paul isn't answering my message today.|Stem ends in -t → extra e: er antwortet.
+B|🔑|She finds the book in the kitchen.|Sie findet das Buch in der Küche.|finden|Stem ends in -d → extra e: sie findet.
+B|📛|Your name is Lena and you come from Bonn. (du)|Du heißt Lena und kommst aus Bonn.|heiße|du heißt: the ß already sounds like s, so just add -t.
+S|mit extra e|ohne extra e|du arbeitest/0;du spielst/1;er wartet/0;er kommt/1;du findest/0;du lernst/1|Stems ending in -t or -d need an extra e before -st or -t.
+R|☎️|Wartest du schon lange?|Ja, ich warte seit zehn Minuten am Bahnhof.|Ja, ich wartest seit zehn Minuten am Bahnhof.|Ja, du warte seit zehn Minuten am Bahnhof.|Have you been waiting long? → Yes, I've been waiting at the station for ten minutes.|ich always ends in -e: ich warte.
+@set Vokalwechsel
+G|🚗|Er _ morgen früh mit dem Auto nach Berlin.|fährt|fahrt|fahre|He is driving to Berlin tomorrow morning.|fahren: a → ä for du and er/sie/es.
+G|🍝|Du _ gern Pizza, aber heute kochen wir Suppe.|isst|esst|esse|You like eating pizza, but today we are cooking soup.|essen: e → i, and du isst (no extra s).
+G|📰|Mein Vater _ jeden Morgen beim Frühstück die Zeitung.|liest|lest|lese|My father reads the newspaper at breakfast every morning.|lesen: e → ie for du and er/sie/es.
+G|🗣️|Maria _ gut Deutsch, denn sie wohnt seit fünf Jahren hier.|spricht|sprecht|spreche|Maria speaks German well, because she has lived here for five years.|sprechen: e → i for du and er/sie/es.
+T|👀|Du _ (sehen) heute Abend mit Anna einen Film.|siehst|You are watching a film with Anna this evening.|sehen: e → ie for du and er/sie/es.
+T|😴|Das Baby _ (schlafen) am Nachmittag immer zwei Stunden.|schläft|The baby always sleeps for two hours in the afternoon.|schlafen: a → ä for du and er/sie/es.
+T|🚍|Er _ (nehmen) jeden Tag um acht Uhr den Bus.|nimmt|He takes the bus at eight o'clock every day.|nehmen is very irregular: er nimmt.
+B|🚆|Are you going to Munich by train tomorrow? (du)|Fährst du morgen mit dem Zug nach München?|Fahrst|fahren: du fährst with ä.
+B|📖|Lisa reads a book in the evening, and her brother sleeps.|Lisa liest am Abend ein Buch, und ihr Bruder schläft.|lest lese|lesen: sie liest with ie; schlafen: er schläft with ä.
+S|Vokalwechsel|kein Vokalwechsel|fahren/0;essen/0;lesen/0;spielen/1;kommen/1;wohnen/1|fahren, essen and lesen change their vowel; spielen, kommen, wohnen don't.
+@set Alles gemischt
+G|🍫|Ihr _ immer zu viel Schokolade, und dann habt ihr Bauchschmerzen.|esst|isst|essen|You (pl.) always eat too much chocolate, and then you have a stomach ache.|The vowel change is only for du and er/sie/es: ihr esst.
+G|🚕|Am Samstag _ wir mit dem Taxi zum Flughafen in Frankfurt.|fahren|fähren|fährt|On Saturday we are taking a taxi to the airport in Frankfurt.|No vowel change with wir: wir fahren.
+G|🧑‍🏫|Die Lehrerin _ langsam, aber die Schüler verstehen sie nicht immer.|spricht|sprecht|sprichst|The teacher speaks slowly, but the pupils don't always understand her.|die Lehrerin = sie → spricht.
+G|🖍️|Die Kinder _ heute im Kindergarten ein großes Bild für ihre Eltern.|malen|malt|malst|Today at nursery the children are painting a big picture for their parents.|die Kinder = sie (they) → ending -en.
+T|🛏️|Am Wochenende _ (schlafen) ich lange, aber am Montag stehe ich früh auf.|schlafe|At the weekend I sleep late, but on Monday I get up early.|No vowel change with ich: ich schlafe.
+T|🤝|Du _ (helfen) Mama heute in der Küche, und ich decke den Tisch.|hilfst|You are helping Mum in the kitchen today, and I am setting the table.|helfen: e → i for du: du hilfst.
+T|🧳|Wohin _ (fahren) ihr im Sommer, nach Italien oder nach Spanien?|fahrt|Where are you (pl.) going in summer, to Italy or to Spain?|ihr has no vowel change: ihr fahrt.
+B|🍏|He eats an apple every day, because it is healthy.|Er isst jeden Tag einen Apfel, denn er ist gesund.|esst|essen: er isst with i.
+B|🐈|You see the cat in the garden, but it doesn't see you. (du)|Du siehst die Katze im Garten, aber sie sieht dich nicht.|seht siehe|sehen: du siehst and sie sieht with ie.
+R|📞|Sprichst du Spanisch oder Italienisch?|Ich spreche ein bisschen Spanisch, aber kein Italienisch.|Ich sprichst ein bisschen Spanisch, aber kein Italienisch.|Ich spricht ein bisschen Spanisch, aber kein Italienisch.|Do you speak Spanish or Italian? → I speak a little Spanish, but no Italian.|ich never changes the vowel: ich spreche.
+
+@topic a1-03
+lv: A1.1
+n: 3
+t: Sein und Haben
+de: Die wichtigsten Verben: sein und haben
+en: Conjugation and usage of sein (to be) and haben (to have)
+ic: 🧩
+rule: sein (to be) and haben (to have) are irregular, so learn them by heart. Use sein for name, age, origin, job and feelings. Use haben for things, family, time, hunger and thirst.
+row: ich bin · ich habe | I am · I have
+row: du bist · du hast | you are · you have
+row: er / sie / es ist · hat | he / she / it is · has
+row: wir sind · wir haben | we are · we have
+row: ihr seid · ihr habt | you (pl.) are · have
+row: sie / Sie sind · haben | they / you (polite) are · have
+row: Ich bin 25 Jahre alt. | I am 25 years old.
+row: Ich habe Hunger. | I am hungry.
+@set Sein
+G|🙋|Hallo, ich _ Anna.|bin|bist|ist|Hello, I am Anna.|ich bin.
+G|👨‍🏫|Mein Vater _ Lehrer.|ist|bin|sind|My father is a teacher.|er ist.
+G|🇩🇪|Wir _ aus Deutschland.|sind|seid|ist|We are from Germany.|wir sind.
+G|🤒|Du _ heute krank.|bist|ist|sind|You are ill today.|du bist.
+T|🎂|Ich _ 20 Jahre alt.|bin|I am 20 years old.|Age uses sein in German: ich bin … alt.
+T|🧑‍🤝‍🧑|Ihr _ meine Freunde.|seid|You (pl.) are my friends.|ihr seid, with a d.
+B|😊|I am very happy.|Ich bin sehr glücklich.|ist habe|ich bin = I am.
+B|🛋️|We are at home.|Wir sind zu Hause.|seid|wir sind = we are.
+M|🙋=ich bin;👉=du bist;👦=er ist;👫=wir sind|Learn sein in pairs: pronoun + form.
+C|👩‍⚕️|Maria ist Ärztin in Berlin.|Tippe das Verb|Tap the verb|ist|Maria|Ärztin|Maria is a doctor in Berlin.|ist is the form of sein for she.
+@set Haben
+G|🐶|Ich _ einen kleinen Hund.|habe|hast|hat|I have a small dog.|ich habe.
+G|🚗|Du _ jetzt ein neues Auto.|hast|habt|hat|You have a new car now.|du hast.
+G|👧|Lisa _ eine Schwester und einen Bruder.|hat|habe|hast|Lisa has a sister and a brother.|er/sie/es hat.
+G|⏰|Wir _ heute keine Zeit.|haben|habt|hat|We have no time today.|wir haben.
+T|📚|Ihr _ viele Bücher zu Hause.|habt|You (pl.) have many books at home.|ihr habt.
+T|🍪|Der Junge _ großen Hunger.|hat|The boy is very hungry.|German says have hunger: Hunger haben.
+B|🥤|After sport I am thirsty.|Nach dem Sport habe ich Durst.|bin|German says have thirst: Durst haben.
+B|🐱|Do you have a cat or a dog?|Hast du eine Katze oder einen Hund?|bist hat|du hast = you have.
+S|sein|haben|bin/0;hast/1;sind/0;hat/1;seid/0;habe/1|bin, sind, seid come from sein; hast, hat, habe from haben.
+R|🛍️|Hast du Geld?|Ja, ich habe zehn Euro.|Ja, ich bin zehn Euro.|Ja, du hast zehn Euro.|Do you have money? → Yes, I have ten euros.|Answer hast du with ich habe.
+@set Sein oder haben?
+G|🍕|Es ist zwölf Uhr, und ich _ Hunger.|habe|bin|ist|It is twelve o'clock, and I am hungry.|Hunger and Durst go with haben.
+G|🥱|Ich _ heute sehr müde, denn ich arbeite viel.|bin|habe|hat|I am very tired today, because I work a lot.|Feelings like müde use sein.
+G|👴|Mein Opa _ schon 80 Jahre alt und sehr fit.|ist|hat|sind|My grandpa is already 80 years old and very fit.|Age uses sein: er ist … alt.
+G|👨‍👩‍👧‍👦|Wir _ drei Kinder und einen Hund.|haben|sind|habt|We have three children and a dog.|Family members and pets you have use haben.
+T|🤧|Du _ eine Erkältung und bleibst heute zu Hause.|hast|You have a cold and are staying at home today.|Illnesses like eine Erkältung go with haben.
+T|🇮🇹|Marco _ aus Italien, aber er wohnt in Köln.|ist|Marco is from Italy, but he lives in Cologne.|Origin uses sein: er ist aus …
+B|👨‍💻|He is an engineer at a big company.|Er ist Ingenieur bei einer großen Firma.|hat|Jobs use sein, without ein.
+B|🎈|We are having a party at home today.|Wir haben heute eine Party zu Hause.|sind|A party you have uses haben.
+R|🙂|Wie alt bist du?|Ich bin 30 Jahre alt.|Ich habe 30 Jahre alt.|Du bist 30 Jahre alt.|How old are you? → I am 30 years old.|Age uses sein, not haben.
+C|🐕|Der Hund hat nach dem Spaziergang Durst.|Tippe das Verb|Tap the verb|hat|Der Hund|Durst|The dog is thirsty after the walk.|Durst haben = to be thirsty.
+@set Fragen
+G|🎓|_ du Student, oder arbeitest du schon in einer Firma?|Bist|Hast|Ist|Are you a student, or do you already work at a company?|du bist → Bist du …?
+G|🕐|_ ihr morgen Abend Zeit für ein Essen bei uns?|Habt|Seid|Hast|Do you (pl.) have time for dinner at our place tomorrow evening?|ihr habt → Habt ihr …?
+G|🏥|Entschuldigung, _ Sie Herr Klein, der neue Arzt?|Sind|Haben|Ist|Excuse me, are you Mr Klein, the new doctor?|Sie sind → Sind Sie …?
+G|🔑|_ er den Schlüssel für die Wohnung, oder hast du ihn?|Hat|Ist|Habe|Does he have the key to the flat, or do you have it?|er hat → Hat er …?
+T|🌍|Woher _ ihr, und wie lange wohnt ihr schon hier?|seid|Where are you (pl.) from, and how long have you lived here?|ihr seid.
+T|👟|Wie viele Schuhe _ du, und wo sind deine Sportschuhe?|hast|How many shoes do you have, and where are your trainers?|du hast.
+B|😃|Are you happy in your new flat in Berlin? (du)|Bist du in deiner neuen Wohnung in Berlin glücklich?|Hast ist|du bist → Bist du …?
+B|🚲|Do you have a bike, or do you go by bus? (polite)|Haben Sie ein Fahrrad, oder fahren Sie mit dem Bus?|Sind hast|Sie haben → Haben Sie …?
+S|sein + …|haben + …|müde/0;Hunger/1;krank/0;Durst/1;glücklich/0;Zeit/1|müde, krank, glücklich use sein; Hunger, Durst, Zeit use haben.
+R|👩|Sind Sie Frau Meier?|Ja, ich bin Frau Meier, und das ist mein Mann.|Ja, Sie sind Frau Meier, und das ist mein Mann.|Ja, ich habe Frau Meier, und das ist mein Mann.|Are you Mrs Meier? → Yes, I am Mrs Meier, and this is my husband.|Answer Sind Sie with ich bin.
+@set Alles zusammen
+G|🏫|Die Kinder _ heute bis drei Uhr in der Schule, dann gehen sie nach Hause.|sind|ist|haben|The children are at school until three today, then they go home.|die Kinder = sie (they) → sind.
+G|📝|Die Schüler _ heute keine Hausaufgaben, denn morgen ist ein Feiertag.|haben|sind|hat|The pupils have no homework today, because tomorrow is a holiday.|die Schüler = sie (they) → haben.
+G|🌧️|Das Wetter _ heute leider schlecht, und wir bleiben den ganzen Tag zu Hause.|ist|hat|sind|Unfortunately the weather is bad today, and we are staying at home all day.|das Wetter = es → ist.
+G|🐈|Meine Schwester _ zwei Katzen und einen Hamster, aber keinen Hund.|hat|ist|haben|My sister has two cats and a hamster, but no dog.|meine Schwester = sie (she) → hat.
+T|🤝|Herr und Frau Roth _ (sein) aus Wien, aber sie wohnen jetzt in Berlin.|sind|Mr and Mrs Roth are from Vienna, but they live in Berlin now.|Two people = sie (they) → sind.
+T|😒|Ich _ heute keine Lust auf Sport, denn ich bin sehr müde.|habe|I don't feel like doing sport today, because I am very tired.|Lust haben = to feel like doing something.
+B|🧒|My son is five years old and has many friends.|Mein Sohn ist fünf Jahre alt und hat viele Freunde.|sind habe|Age uses sein; friends you have use haben.
+B|🏡|They have a big house with a garden in the village.|Sie haben ein großes Haus mit Garten auf dem Dorf.|sind|sie (they) haben.
+C|👨‍🍳|Mein Vater ist Koch und hat ein kleines Restaurant in der Stadt.|Tippe die Form von haben|Tap the form of haben|hat|ist|Koch|My father is a cook and has a small restaurant in town.|hat comes from haben; ist comes from sein.
+R|😋|Hast du Durst?|Nein, aber ich habe Hunger und möchte eine Pizza.|Nein, aber ich bin Hunger und möchte eine Pizza.|Nein, aber du hast Hunger und möchtest eine Pizza.|Are you thirsty? → No, but I am hungry and would like a pizza.|Hunger haben: ich habe Hunger.
+
+@topic a1-04
+lv: A1.1
+n: 4
+t: W-Fragen
+de: Wer, was, wann, wo, warum, wie, woher
+en: Questions with question words
+ic: ❓
+rule: W-questions start with a question word. The verb comes second, then the subject: Wo wohnst du? Wo = where (place), woher = where from, wohin = where to.
+row: Wer? | Who?
+row: Was? | What?
+row: Wann? | When?
+row: Wo? | Where? (place)
+row: Woher? | Where from?
+row: Wohin? | Where to?
+row: Warum? | Why?
+row: Wie? | How?
+row: Wie viel? · Wie viele? | How much? · How many?
+row: Wo wohnst du? | Where do you live? (W-word, verb, subject)
+@set Wer, was, wo
+G|👩|_ ist das? – Meine Mutter.|Wer|Was|Wo|Who is that? – My mother.|Wer asks about a person.
+G|🍎|_ ist das? – Ein Apfel.|Was|Wer|Wie|What is that? – An apple.|Was asks about a thing.
+G|🏠|_ wohnst du? – In München.|Wo|Wer|Was|Where do you live? – In Munich.|Wo asks about a place.
+G|🍲|_ isst du? – Suppe.|Was|Wo|Wer|What are you eating? – Soup.|Was asks about a thing: soup.
+T|👋|_ heißt du? – Jan.|Wie|What is your name? – Jan.|German asks how: Wie heißt du?
+T|📍|_ ist der Bahnhof? – Dort.|Wo|Where is the station? – Over there.|Wo asks about a place.
+B|🧑|Who is that?|Wer ist das?|Was wo|Wer = who.
+B|🤸|What are you doing?|Was machst du?|Wer macht|Was = what; the verb comes second.
+R|🗺️|Wo wohnst du?|In Hamburg.|Ich bin Anna.|Pizza.|Where do you live? → In Hamburg.|Wo asks for a place.
+M|👤=Wer?;📦=Was?;📍=Wo?;🕐=Wann?|Each question word asks for one kind of information.
+@set Wann und wie
+G|🕒|_ kommst du heute? – Um drei Uhr.|Wann|Wo|Wer|When are you coming today? – At three o'clock.|Wann asks about time.
+G|😊|_ geht es dir? – Gut, danke.|Wie|Was|Wann|How are you? – Good, thanks.|Wie asks how.
+G|💶|_ kostet das Brot? – Drei Euro.|Wie viel|Wo|Wer|How much is the bread? – Three euros.|Wie viel asks about a price or amount.
+G|🎂|_ hast du Geburtstag? – Im Mai.|Wann|Wo|Wie|When is your birthday? – In May.|Wann asks about time.
+T|📅|_ beginnt der Kurs? – Am Montag.|Wann|When does the course start? – On Monday.|Wann asks about time.
+T|🧓|_ alt ist dein Bruder? – Er ist 25.|Wie|How old is your brother? – He is 25.|Wie alt = how old.
+B|🚉|When does the train to Bonn come?|Wann kommt der Zug nach Bonn?|Wo wie|Wann = when; the verb comes second.
+B|🍰|How much is the cake?|Wie viel kostet der Kuchen?|Wann was|Wie viel kostet …? = How much is …?
+S|Wann? (Zeit)|Wo? (Ort)|um acht Uhr/0;in Berlin/1;am Montag/0;im Park/1;im Mai/0;zu Hause/1|Wann asks for a time, wo asks for a place.
+R|🙂|Wie geht es dir?|Sehr gut, danke!|Ich bin aus Köln.|Um zehn Uhr.|How are you? → Very good, thanks!|Wie geht es dir? asks how you feel.
+@set Woher, wohin, warum
+G|🇪🇸|_ kommst du? – Ich komme aus Spanien.|Woher|Wohin|Wo|Where are you from? – I come from Spain.|Woher = where from; the answer uses aus.
+G|✈️|_ fährst du im Sommer? – Nach Paris.|Wohin|Woher|Wo|Where are you going in summer? – To Paris.|Wohin = where to; the answer uses nach.
+G|🤔|_ lernst du Deutsch? – Weil ich in Berlin arbeite.|Warum|Wann|Wo|Why are you learning German? – Because I work in Berlin.|Warum asks for a reason; the answer starts with weil.
+G|🎬|_ gehst du heute Abend? – Ins Kino mit Anna.|Wohin|Woher|Wer|Where are you going this evening? – To the cinema with Anna.|Wohin asks for a direction.
+T|🇫🇷|_ kommt Marie? – Sie kommt aus Frankreich.|Woher|Where is Marie from? – She comes from France.|Woher = where from.
+T|😴|_ bist du so müde? – Ich arbeite sehr viel.|Warum|Why are you so tired? – I work a lot.|Warum = why.
+B|🧳|Where are you going on holiday this year?|Wohin fährst du dieses Jahr im Urlaub?|Woher wo|Wohin = where to.
+B|🧭|Where does Ali come from, and where does he live?|Woher kommt Ali, und wo wohnt er?|Wohin Wann|Woher = where from; wo = where.
+S|Woher?|Wohin?|aus Italien/0;nach Rom/1;aus der Schule/0;in die Stadt/1;aus Berlin/0;nach Hause/1|Woher is answered with aus; wohin with nach or in.
+R|🚂|Entschuldigung, wohin fährt dieser Zug?|Er fährt nach Hamburg.|Er kommt aus Hamburg.|Er ist in Hamburg.|Excuse me, where is this train going? → It is going to Hamburg.|Wohin asks for a direction: nach.
+@set Wortstellung
+G|🏘️|Wo _ ihr jetzt, in der Stadt oder auf dem Land?|wohnt|wohnen|wohnst|Where do you (pl.) live now, in the city or in the country?|ihr wohnt; the verb comes after the question word.
+G|🎧|Was _ du am Abend gern? – Ich höre Jazz.|hörst|hört|höre|What do you like listening to in the evening? – I listen to jazz.|du hörst; the verb comes after the question word.
+G|🍕|Was _ ihr heute zum Mittagessen? – Wir essen Pizza.|esst|isst|essen|What are you (pl.) having for lunch today? – We are eating pizza.|ihr esst, without a vowel change.
+B|🍳|What is Mum cooking for the whole family this evening?|Was kocht Mama heute Abend für die ganze Familie?|kochen|W-word + verb + subject.
+B|🕐|When do you have time for a coffee this week? (du)|Wann hast du diese Woche Zeit für einen Kaffee?|habe|W-word + verb + subject.
+B|🎓|Why do you study German for so long every evening? (du)|Warum lernst du jeden Abend so lange Deutsch?|lernt Wo|W-word + verb + subject.
+C|⏰|Wann beginnt der Film heute Abend im Kino am Markt?|Tippe das Fragewort|Tap the question word|Wann|beginnt|der Film|When does the film start this evening at the cinema on the market square?|The question word is in position 1.
+C|🧑‍🎓|Wo studiert deine Schwester, in Berlin oder in Hamburg?|Tippe das Verb|Tap the verb|studiert|Wo|deine Schwester|Where does your sister study, in Berlin or in Hamburg?|The verb comes right after the question word.
+T|🧑‍💼|Wer _ (sein) Ihr Chef, und wie heißt Ihre Firma?|ist|Who is your boss, and what is your company called?|Wer takes the er-form of the verb: Wer ist …?
+R|👤|Wer ist der Mann neben dir auf dem Foto?|Das ist mein Bruder Tom.|Das ist in Berlin.|Das ist um acht Uhr.|Who is the man next to you in the photo? → That's my brother Tom.|Wer asks about a person.
+@set Alles gemischt
+G|🍽️|_ ist dein Lieblingsessen? – Ich esse sehr gern Pizza mit Käse.|Was|Wer|Wie|What is your favourite food? – I really like eating pizza with cheese.|Was asks about a thing.
+G|📞|_ ruft so spät noch an? – Das ist deine Oma aus München.|Wer|Was|Wo|Who is calling so late? – That's your grandma from Munich.|Wer asks about a person.
+G|🏖️|_ macht ihr dieses Jahr Urlaub? – Wir machen in Italien am Meer Urlaub.|Wo|Woher|Wann|Where are you spending your holiday this year? – We are spending it by the sea in Italy.|Wo asks for a place: in Italien.
+G|🍏|_ Äpfel kaufst du für den Kuchen? – Ich kaufe fünf Äpfel.|Wie viele|Wann|Wo|How many apples are you buying for the cake? – I'm buying five apples.|Wie viele = how many, for things you can count.
+T|🌦️|_ ist das Wetter heute in Hamburg? – Es regnet und ist kalt.|Wie|How is the weather in Hamburg today? – It's raining and cold.|Wie asks how something is.
+T|🛒|_ kommt ihr gerade? – Wir kommen aus dem Supermarkt an der Ecke.|Woher|Where are you (pl.) coming from? – We are coming from the supermarket on the corner.|Woher = where from; the answer uses aus.
+B|😢|Why are you so sad today, and why are you crying? (du)|Warum bist du heute so traurig, und warum weinst du?|Wo bin|Warum = why.
+B|🎟️|How much does a ticket for the concert on Saturday cost?|Wie viel kostet ein Ticket für das Konzert am Samstag?|Wann Wer|Wie viel = how much.
+S|Wer?|Was?|mein Lehrer/0;ein Buch/1;Frau Schmidt/0;Kaffee/1;meine Freundin/0;das Auto/1|Wer asks about people, was asks about things.
+R|🚌|Wann fährt der nächste Bus zum Bahnhof?|Um acht Uhr, also gleich.|Mit Paul und seiner Schwester.|Nach Köln und dann nach Bonn.|When does the next bus to the station leave? → At eight o'clock, so very soon.|Wann asks for a time.
+
+@topic a1-05
+lv: A1.1
+n: 5
+t: Ja/Nein-Fragen
+de: Fragen mit dem Verb am Anfang
+en: Yes/no questions that start with the verb
+ic: 👍
+rule: Yes/no questions start with the verb; the subject comes second: Kommst du? German has no do in questions. To answer yes to a negative question, say doch.
+row: Kommst du heute? | Are you coming today?
+row: Hast du Zeit? | Do you have time?
+row: Spricht er Deutsch? | Does he speak German?
+row: Ja, ich komme. | Yes, I'm coming.
+row: Nein, ich komme nicht. | No, I'm not coming.
+row: Kommst du nicht? – Doch! | Aren't you coming? – Yes, I am!
+@set Verb zuerst
+G|☕|_ du gern Kaffee?|Trinkst|Trinkt|Trinke|Do you like drinking coffee?|The verb comes first: Trinkst du …?
+G|🏙️|_ ihr in Berlin?|Wohnt|Wohnst|Wohnen|Do you (pl.) live in Berlin?|ihr wohnt → Wohnt ihr …?
+G|🎾|_ Sie gern Tennis?|Spielen|Spielt|Spielst|Do you like playing tennis? (polite)|Sie spielen → Spielen Sie …?
+G|🐕|_ er einen Hund?|Hat|Hast|Habe|Does he have a dog?|er hat → Hat er …?
+T|🥱|_ (sein) du müde?|Bist|Are you tired?|The verb goes first in yes/no questions.
+B|🍫|Do you like eating chocolate?|Isst du gern Schokolade?|esst Ist|Verb first, then the subject: Isst du …?
+B|🎬|Are you coming to the cinema?|Kommst du ins Kino?|kommt Wo|Verb first, then the subject.
+R|⌛|Hast du Zeit?|Ja, ich habe Zeit.|Ja, du hast Zeit.|Ja, ich bin Zeit.|Do you have time? → Yes, I have time.|Answer a du-question with ich.
+C|📖|Liest du gern Bücher?|Tippe das Verb|Tap the verb|Liest|du|Bücher|Do you like reading books?|In a yes/no question the verb is in position 1.
+S|Ja/Nein-Frage|W-Frage|Kommst du?/0;Wo wohnst du?/1;Hast du Zeit?/0;Was isst du?/1;Bist du müde?/0;Wann kommst du?/1|Yes/no questions start with the verb; W-questions with a question word.
+@set Ja oder nein
+R|🍕|Magst du Pizza?|Ja, ich mag Pizza.|Ja, ich magst Pizza.|Ja, du mag Pizza.|Do you like pizza? → Yes, I like pizza.|mögen: ich mag, du magst.
+R|🇩🇪|Sprichst du Deutsch?|Ja, ein bisschen.|Ja, ich spricht Deutsch.|Doch, ich spreche Deutsch.|Do you speak German? → Yes, a little.|Doch only answers a negative question.
+R|🚗|Hast du ein Auto?|Nein, ich habe kein Auto.|Nein, ich habe ein Auto.|Doch, ich habe kein Auto.|Do you have a car? → No, I don't have a car.|Nein + kein for no.
+G|🎓|Bist du Student? – Ja, ich _ Student.|bin|bist|ist|Are you a student? – Yes, I am a student.|Question with du → answer with ich bin.
+G|👨‍🍳|Kocht ihr? – Ja, wir _ Suppe.|kochen|kocht|kochst|Are you (pl.) cooking? – Yes, we are cooking soup.|Question with ihr → answer with wir.
+G|🎤|Singst du? – _, ich singe nicht.|Nein|Ja|Doch|Are you singing? – No, I'm not singing.|nicht in the answer → Nein.
+G|🥖|Kaufst du Brot? – Ja, ich _ Brot.|kaufe|kaufst|kauft|Are you buying bread? – Yes, I'm buying bread.|ich → ending -e.
+T|🏊|Schwimmst du gern? – Ja, ich _ gern.|schwimme|Do you like swimming? – Yes, I like swimming.|ich → ending -e.
+B|🇬🇧|Do you speak English too? (polite)|Sprechen Sie auch Englisch?|Spricht du|Polite: Sprechen Sie …?
+B|🥤|No, I'm not thirsty.|Nein, ich habe keinen Durst.|bin kein|Durst haben; no = keinen Durst.
+@set Doch!
+R|😟|Kommst du heute nicht mit?|Doch, ich komme gern mit!|Ja, ich komme heute nicht mit.|Doch, ich komme heute nicht mit.|Aren't you coming along today? → Yes, I'd love to come!|After a negative question, doch means yes.
+R|🍰|Isst du keinen Kuchen?|Doch, ich esse gern Kuchen.|Ja, ich esse gern Kuchen.|Nein, ich esse gern Kuchen.|Don't you eat cake? → Yes, I do like eating cake.|To say yes to a negative question, use doch, not ja.
+G|🎉|Hast du heute keine Zeit? – _, ich habe Zeit.|Doch|Ja|Nein|Don't you have time today? – Yes, I do have time.|Yes to a negative question = doch.
+G|😪|Bist du nicht müde? – _, ich bin nicht müde.|Nein|Doch|Ja|Aren't you tired? – No, I'm not tired.|Agreeing with a negative question = nein.
+G|🍎|Magst du Äpfel? – _, ich mag Äpfel sehr.|Ja|Doch|Nein|Do you like apples? – Yes, I like apples a lot.|A normal question gets ja, not doch.
+G|🏫|Gehst du nicht zur Schule? – _, ich gehe zur Schule.|Doch|Ja|Nein|Don't you go to school? – Yes, I do go to school.|Yes to a negative question = doch.
+T|📚|Lernst du heute nicht? – _, ich lerne Deutsch!|Doch|Aren't you studying today? – Yes, I am studying German!|Yes to a negative question = doch.
+S|Antwort: Ja|Antwort: Doch|Kommst du?/0;Kommst du nicht?/1;Hast du Zeit?/0;Hast du keine Zeit?/1;Bist du da?/0;Bist du nicht da?/1|To say yes: ja after a normal question, doch after one with nicht or kein.
+B|🐶|(Don't you have a dog?) Yes, I have a little dog and a cat!|Doch, ich habe einen kleinen Hund und eine Katze!|Ja kein|Yes to a negative question = doch.
+C|🙃|Doch, ich spiele heute mit Tom Fußball.|Tippe das Antwortwort|Tap the answer word|Doch|spiele|heute|Yes, I am playing football with Tom today.|Doch says yes to a negative question.
+@set Fragen bauen
+B|🌳|Is the new park near the station really that big and beautiful?|Ist der neue Park am Bahnhof wirklich so groß und schön?|Wo|Verb first: Ist der Park …?
+B|🧑‍🎓|Are you both students at the university in Bonn?|Seid ihr beide Studenten an der Universität in Bonn?|Sind seit|ihr seid → Seid ihr …?
+B|🚌|Is the next bus to the station coming in five minutes?|Kommt der nächste Bus zum Bahnhof in fünf Minuten?|Kommst|Verb first, then the subject der Bus.
+B|👩‍⚕️|Is your mother a doctor at the big hospital in Cologne?|Ist deine Mutter Ärztin im großen Krankenhaus in Köln?|bist|Verb first, then the subject deine Mutter.
+G|☀️|_ das Wetter am Wochenende schön, oder regnet es wieder?|Ist|Bist|Sind|Is the weather nice at the weekend, or is it raining again?|das Wetter = es → Ist …?
+G|🐱|_ die Katzen schon wieder Hunger, oder nur Durst?|Haben|Hat|Sind|Are the cats hungry again already, or just thirsty?|die Katzen = sie (they) → Haben …?
+G|🍷|Trinkt _ am Abend gern Wein, oder lieber Bier?|ihr|du|ich|Do you (pl.) like drinking wine in the evening, or do you prefer beer?|trinkt fits ihr, not du or ich.
+T|🎸|_ (spielen) Lukas jeden Tag Gitarre, oder nur am Wochenende?|Spielt|Does Lukas play the guitar every day, or only at the weekend?|Lukas = er → Spielt Lukas …?
+C|🚲|Fährt dein Bruder jeden Tag mit dem Fahrrad zur Arbeit?|Tippe das Subjekt|Tap the subject|dein Bruder|Fährt|Fahrrad|Does your brother cycle to work every day?|In a yes/no question the subject comes right after the verb.
+R|🍝|Kochst du heute Abend für uns?|Ja, ich koche Spaghetti mit Tomatensoße.|Ja, ich kochst Spaghetti mit Tomatensoße.|Doch, ich koche Spaghetti mit Tomatensoße.|Are you cooking for us tonight? → Yes, I'm cooking spaghetti with tomato sauce.|A normal question gets ja; ich koche.
+@set Alles gemischt
+G|📘|_ ihr das Buch für die Schule, oder seht ihr lieber den Film?|Lest|Liest|Lesen|Are you (pl.) reading the book for school, or would you rather watch the film?|ihr lest: no vowel change for ihr.
+G|🚆|_ du morgen mit dem Zug nach Hamburg, oder nimmst du das Auto?|Fährst|Fahrst|Fahren|Are you going to Hamburg by train tomorrow, or are you taking the car?|du fährst, with ä.
+G|👩‍🏫|_ Sie Lehrerin an dieser Schule, Frau Lang, oder arbeiten Sie hier im Büro?|Sind|Ist|Bist|Are you a teacher at this school, Mrs Lang, or do you work here in the office?|Sie sind → Sind Sie …?
+G|🥩|_ dein Vater gern Fleisch, oder ist er Vegetarier wie deine Mutter?|Isst|Esst|Essen|Does your father like meat, or is he a vegetarian like your mother?|dein Vater = er → Isst er …?
+T|🎶|_ (singen) die Kinder heute im Konzert, oder spielen sie nur Musik?|Singen|Are the children singing in the concert today, or are they only playing music?|die Kinder = sie (they) → Singen …?
+T|👂|_ (sprechen) Paul Französisch, oder versteht er nur ein bisschen?|Spricht|Does Paul speak French, or does he only understand a little?|Paul = er → Spricht, with i.
+R|🏡|Wohnt ihr nicht mehr in Bonn?|Doch, wir wohnen noch in Bonn.|Ja, wir wohnen noch in Bonn.|Doch, ihr wohnt noch in Bonn.|Don't you live in Bonn any more? → Yes, we still live in Bonn.|Yes to a negative question = doch; ihr → wir.
+R|🎟️|Haben Sie ein Ticket für den Zug nach Berlin?|Ja, ich habe ein Ticket.|Ja, Sie haben ein Ticket.|Doch, ich habe ein Ticket.|Do you have a ticket for the train to Berlin? → Yes, I have a ticket.|Answer a Sie-question with ich; a normal question gets ja.
+B|🌧️|Is it raining in Hamburg today, or is the sun shining?|Regnet es heute in Hamburg, oder scheint die Sonne?|Regen ist|Verb first: Regnet es …?
+S|Frage|Aussage|Kommst du heute?/0;Du kommst heute./1;Hast du Hunger?/0;Er hat Hunger./1;Ist das neu?/0;Das ist neu./1|Verb first = question; subject first = statement.
+
+@topic a1-06
+lv: A1.1
+n: 6
+t: Satzbau – Hauptsatz
+de: Das Verb steht auf Position 2
+en: Main clause word order: subject + verb + object
+ic: 🧱
+rule: In a German statement the verb is always in position 2. Usually the subject comes first: Ich spiele Tennis. If a time word comes first, the subject moves behind the verb: Heute spiele ich Tennis.
+row: Ich trinke Kaffee. | I drink coffee. (subject, verb, object)
+row: Anna liest ein Buch. | Anna reads a book.
+row: Heute trinke ich Tee. | Today I drink tea.
+row: Am Montag arbeite ich. | On Monday I work.
+row: Morgen fahren wir nach Berlin. | Tomorrow we're going to Berlin.
+row: Position 1 · Verb · Rest | position 1 · verb (always 2nd) · the rest
+@set Subjekt, Verb, Objekt
+B|🍎|I eat an apple.|Ich esse einen Apfel.|isst|Subject, verb, object: Ich esse …
+B|📕|Anna reads a book.|Anna liest ein Buch.|lest|Subject, verb, object.
+B|🎸|My brother plays the guitar.|Mein Bruder spielt Gitarre.|spielen|Subject, verb, object.
+G|🍵|Ich _ gern Tee.|trinke|trinken|trinkst|I like drinking tea.|ich → trinke, in position 2.
+G|🥣|Mama _ heute Suppe.|kocht|kochen|koche|Mum is cooking soup today.|Mama = sie → kocht.
+C|🐕|Der Hund frisst Fleisch.|Tippe das Subjekt|Tap the subject|Der Hund|frisst|Fleisch|The dog eats meat.|The subject is who does the action.
+C|🧒|Das Kind malt ein Haus.|Tippe das Objekt|Tap the object|ein Haus|Das Kind|malt|The child paints a house.|The object is what the action happens to.
+C|👜|Lena kauft eine Tasche.|Tippe das Verb|Tap the verb|kauft|Lena|eine Tasche|Lena buys a bag.|The verb is in position 2.
+T|🏀|Wir _ (spielen) Basketball.|spielen|We play basketball.|wir → spielen, in position 2.
+R|🤷|Was machst du?|Ich lerne Deutsch.|Ich Deutsch lerne.|Lerne ich Deutsch.|What are you doing? → I'm learning German.|In a statement the verb is in position 2.
+@set Verb auf Position 2
+G|🗣️|Ich _ sehr gut Englisch.|spreche|spricht|sprechen|I speak English very well.|ich spreche, in position 2.
+G|🥛|Die Katze _ gern warme Milch.|trinkt|trinken|trinkst|The cat likes drinking warm milk.|die Katze = sie → trinkt.
+G|🚪|Herr Klein _ die Tür für uns.|öffnet|öffnen|öffne|Mr Klein opens the door for us.|öffnen gets an extra e: er öffnet.
+R|🧑|Welcher Satz ist richtig?|Er wohnt in Wien.|Er in Wien wohnt.|Wohnt er in Wien.|Which sentence is correct? → He lives in Vienna.|The verb is in position 2 in a statement.
+B|🎧|We listen to music in the car.|Wir hören Musik im Auto.|hört|Subject, verb, object.
+B|🧽|My father washes the car.|Mein Vater wäscht das Auto.|waschen|Mein Vater is position 1, wäscht is position 2.
+B|⚽|The children play football in the park.|Die Kinder spielen Fußball im Park.|spielt|Die Kinder = sie (they) → spielen.
+C|✉️|Paul schreibt einen Brief an Oma.|Tippe das Verb|Tap the verb|schreibt|Paul|einen Brief|Paul is writing a letter to Grandma.|The verb schreibt is in position 2.
+T|📝|Ich _ (machen) die Hausaufgaben.|mache|I am doing the homework.|ich → mache, in position 2.
+S|richtig|falsch|Ich spiele Tennis./0;Ich Tennis spiele./1;Sie trinkt Wasser./0;Sie Wasser trinkt./1;Wir lernen Deutsch./0;Deutsch wir lernen./1|Correct statements have the verb in position 2.
+@set Zeit zuerst
+G|📅|Heute _ ich mit Max im Park Tennis.|spiele|spielt|spielen|Today I'm playing tennis with Max in the park.|Time first, then the verb, then the subject.
+G|🌅|Morgen _ wir mit dem Zug nach Berlin.|fahren|fahrt|fährt|Tomorrow we're going to Berlin by train.|Verb in position 2; wir → fahren.
+G|🏢|Am Montag _ er bis sechs Uhr im Büro.|arbeitet|arbeiten|arbeite|On Monday he works in the office until six o'clock.|Verb in position 2; er → arbeitet.
+G|🌙|Am Abend _ Anna im Bett ein Buch.|liest|lesen|lest|In the evening Anna reads a book in bed.|Verb in position 2; Anna = sie → liest.
+B|🍳|Today I am cooking pasta for my family.|Heute koche ich Nudeln für meine Familie.|kocht|Time first → verb → subject: Heute koche ich.
+B|🏊|On Sunday we swim in the lake with friends.|Am Sonntag schwimmen wir mit Freunden im See.|schwimmt|Time first → verb → subject.
+B|🎂|Tomorrow is my birthday and I'm having a party.|Morgen habe ich Geburtstag und mache eine Party.|bin|Time first → verb → subject; Geburtstag haben.
+C|👵|Heute besucht Tim seine Oma im Krankenhaus.|Tippe das Subjekt|Tap the subject|Tim|Heute|besucht|Today Tim is visiting his grandma in hospital.|When a time word is first, the subject comes after the verb.
+T|🏃|Jetzt _ (gehen) ich schnell nach Hause.|gehe|Now I'm going home quickly.|Verb in position 2; ich → gehe.
+R|🙋|Was machst du heute?|Heute lerne ich Deutsch.|Heute ich lerne Deutsch.|Heute lernen ich Deutsch.|What are you doing today? → Today I'm learning German.|After Heute comes the verb, then ich.
+@set Sätze bauen
+B|🍞|In the morning I eat bread with butter and drink coffee.|Am Morgen esse ich Brot mit Butter und trinke Kaffee.|isst|Time first → verb → subject.
+B|🧑‍🏫|The teacher speaks slowly, and we understand everything.|Der Lehrer spricht langsam, und wir verstehen alles.|sprecht|der Lehrer = er → spricht; each clause has the verb in position 2.
+B|🏠|Now we are going home, because it is late.|Jetzt gehen wir nach Hause, denn es ist spät.|geht|Time first → verb → subject; after denn: subject, verb.
+B|🎁|Lisa is buying a present for her mother today.|Lisa kauft heute ein Geschenk für ihre Mutter.|kaufen|Subject, verb, then time, then object.
+G|🚂|Um acht Uhr _ der Zug nach München von Gleis drei.|fährt|fahren|fahrt|At eight o'clock the train to Munich leaves from platform three.|Verb in position 2; der Zug = er → fährt.
+G|🎶|Am Wochenende _ meine Freunde und ich zusammen Musik.|machen|macht|mache|At the weekend my friends and I make music together.|My friends and I = wir → machen.
+G|🐟|Am Freitag _ wir immer Fisch mit Kartoffeln und Salat.|essen|esst|isst|On Friday we always eat fish with potatoes and salad.|Verb in position 2; wir → essen.
+C|🍦|Im Sommer essen die Kinder jeden Tag ein Eis.|Tippe das Verb|Tap the verb|essen|Im Sommer|die Kinder|In summer the children eat an ice cream every day.|The verb is in position 2, after Im Sommer.
+R|🧩|Welcher Satz ist richtig?|Am Montag gehe ich ins Kino.|Am Montag ich gehe ins Kino.|Am Montag gehe ins Kino ich.|Which sentence is correct? → On Monday I'm going to the cinema.|Time, then verb, then subject.
+S|Verb auf Position 2|Verb nicht auf Position 2|Heute spiele ich./0;Heute ich spiele./1;Morgen kommt Ben./0;Morgen Ben kommt./1;Jetzt esse ich./0;Ich jetzt esse./1|The verb must always be the second part of the sentence.
+@set Alles zusammen
+G|🛌|Am Sonntag _ mein Vater immer lange, und dann frühstücken wir alle zusammen.|schläft|schlafen|schlaft|On Sunday my father always sleeps late, and then we all have breakfast together.|mein Vater = er → schläft, in position 2.
+G|📧|Heute _ ihr eine E-Mail an eure Lehrerin und fragt nach den Hausaufgaben.|schreibt|schreiben|schreibst|Today you (pl.) write an email to your teacher and ask about the homework.|Verb in position 2; ihr → schreibt.
+G|🍽️|Mittags _ die ganze Familie zusammen in der Küche und spricht viel.|isst|essen|esst|At noon the whole family eats together in the kitchen and talks a lot.|die Familie = sie (one family) → isst.
+G|🚴|Jeden Tag _ Anna mit dem Fahrrad zur Arbeit, auch im Winter.|fährt|fahren|fahrt|Every day Anna cycles to work, even in winter.|Anna = sie → fährt, in position 2.
+T|🧁|Am Samstag _ (backen) wir einen Kuchen, denn Oma hat Geburtstag.|backen|On Saturday we are baking a cake, because it's Grandma's birthday.|Verb in position 2; wir → backen.
+T|🗺️|Im Juli _ (reisen) ich mit meiner Freundin nach Spanien ans Meer.|reise|In July I'm travelling to the seaside in Spain with my girlfriend.|Verb in position 2; ich → reise.
+B|☕|Every morning my mother drinks coffee and reads the newspaper.|Jeden Morgen trinkt meine Mutter Kaffee und liest die Zeitung.|trinken|Time first → verb → subject.
+B|📺|In the evening we watch a film, but my sister reads a book.|Am Abend sehen wir einen Film, aber meine Schwester liest ein Buch.|seht|Time first → verb → subject; after aber: subject, verb.
+C|🎻|Am Dienstag spielt Laura Geige, und am Donnerstag hat sie Tanzkurs.|Tippe Position 1|Tap position 1|Am Dienstag|spielt|Laura|On Tuesday Laura plays the violin, and on Thursday she has a dance class.|Position 1 can be a time phrase; the verb still comes second.
+R|💬|Was macht ihr am Wochenende?|Am Wochenende besuchen wir Oma auf dem Land.|Am Wochenende wir besuchen Oma auf dem Land.|Am Wochenende besucht wir Oma auf dem Land.|What are you doing at the weekend? → At the weekend we're visiting Grandma in the country.|Time, then verb, then subject: besuchen wir.

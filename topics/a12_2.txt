@@ -1,0 +1,363 @@
+// German A1.2 – topics 9 to 13
+
+@topic a2-09
+lv: A1.2
+n: 9
+t: Perfekt
+de: Über die Vergangenheit sprechen
+en: Talking about the past with haben / sein + Partizip II
+ic: ⏮️
+rule: Perfekt = haben or sein in position 2 + Partizip II at the very end: Ich habe Pizza gegessen. Use sein for movement or change (gehen, fahren, kommen, aufstehen) and for bleiben. Most other verbs use haben.
+row: Ich habe Pizza gegessen. | I ate pizza.
+row: Wir haben Fußball gespielt. | We played football.
+row: Er ist nach Hause gegangen. | He went home.
+row: Anna ist nach Berlin gefahren. | Anna went to Berlin.
+row: Ich bin um 7 Uhr aufgestanden. | I got up at 7.
+row: Du bist zu Hause geblieben. | You stayed at home.
+row: haben: essen, trinken, kaufen, machen, sehen | most verbs
+row: sein: gehen, fahren, kommen, fliegen, bleiben | movement, change, bleiben
+@set Haben oder sein?
+G|🍕|Ich _ Pizza gegessen.|habe|bin|hat|I ate pizza.|essen is not movement, so it takes haben: ich habe.
+G|🚶|Er _ nach Hause gegangen.|ist|hat|bin|He went home.|gehen is movement, so it takes sein: er ist.
+G|⚽|Wir _ Fußball gespielt.|haben|sind|hat|We played football.|spielen takes haben; wir → haben.
+G|🚆|Anna _ nach Köln gefahren.|ist|hat|sind|Anna went to Cologne.|fahren is movement: sein; Anna = sie → ist.
+T|☕|Ich _ Kaffee getrunken.|habe|I drank coffee.|trinken takes haben: ich habe … getrunken.
+S|haben|sein|gegessen/0;gegangen/1;gekauft/0;gefahren/1;gespielt/0;gekommen/1|Movement verbs (gehen, fahren, kommen) take sein; the others take haben.
+B|📺|I watched TV.|Ich habe ferngesehen.|bin hat|haben in position 2, the Partizip II at the end.
+G|✈️|Wir _ nach Spanien geflogen.|sind|haben|ist|We flew to Spain.|fliegen is movement: sein; wir → sind.
+R|🙂|Was hast du gemacht?|Ich habe Musik gehört.|Ich höre morgen Musik.|Ich bin Musik gehört.|What did you do? → I listened to music.|A Perfekt question gets a Perfekt answer: haben + Partizip II.
+B|🏠|He came home.|Er ist nach Hause gekommen.|hat kommt|kommen takes sein; gekommen goes to the end.
+@set Partizip am Ende
+C|🍎|Ich habe heute einen Apfel gegessen.|Tippe das Partizip II|Tap the Partizip II|gegessen|habe|einen Apfel|I ate an apple today.|The Partizip II stands at the very end of the sentence.
+G|📚|Du _ ein spannendes Buch gelesen.|hast|bist|habt|You read an exciting book.|lesen takes haben; du → hast.
+G|🌙|Ihr _ am Wochenende lange geschlafen.|habt|seid|haben|You (all) slept for a long time at the weekend.|schlafen is not movement: haben; ihr → habt.
+G|🏫|Die Kinder _ in die Schule gegangen.|sind|haben|ist|The children went to school.|gehen takes sein; die Kinder (plural) → sind.
+T|🛒|Wir haben frisches Brot _ . (kaufen)|gekauft|We bought fresh bread.|kaufen is regular: ge + kauf + t.
+B|🎵|She listened to loud music.|Sie hat laute Musik gehört.|ist hört|hören takes haben; gehört goes to the end.
+B|🚌|We went by bus.|Wir sind mit dem Bus gefahren.|haben fahren|fahren takes sein; the Partizip II goes to the end.
+G|👋|Mein bester Freund _ zu uns gekommen.|ist|hat|sind|My best friend came to us.|kommen takes sein; mein Freund = er → ist.
+M|🍝=gegessen;🥤=getrunken;📖=gelesen;😴=geschlafen;🎮=gespielt|Most Partizip II forms start with ge-.
+R|🧳|Wo warst du im Urlaub?|Ich bin nach Italien gefahren.|Ich habe nach Italien gefahren.|Ich fahre nach Italien gefahren.|Where were you on holiday? → I went to Italy.|fahren takes sein: ich bin … gefahren.
+@set Bewegung und bleiben
+G|⏰|Heute _ ich schon um 6 Uhr aufgestanden.|bin|habe|ist|Today I already got up at 6.|aufstehen is a change (from bed to up), so it takes sein.
+G|🏠|Am Sonntag _ wir lange zu Hause geblieben.|sind|haben|seid|On Sunday we stayed at home for a long time.|bleiben always takes sein, even though nothing moves.
+G|🏃|Am Morgen _ er in den Park gelaufen.|ist|hat|bin|In the morning he ran to the park.|laufen is movement: sein; er → ist.
+G|🚗|Gestern _ ich mein Auto vor dem Haus gewaschen.|habe|bin|hat|Yesterday I washed my car in front of the house.|waschen is not movement, so it takes haben.
+T|🌳|Du bist gestern in den Park _ . (gehen)|gegangen|You went to the park yesterday.|gehen is irregular: ge + gang + en.
+T|🛬|Wann _ ihr gestern in Berlin angekommen?|seid|When did you (all) arrive in Berlin yesterday?|ankommen is movement: sein; ihr → seid.
+S|haben|sein|geblieben/1;aufgestanden/1;gelernt/0;gearbeitet/0;geflogen/1;gesehen/0|bleiben and aufstehen also take sein, like movement verbs.
+B|🌧️|Yesterday I stayed at home all day.|Gestern bin ich den ganzen Tag zu Hause geblieben.|habe bleibe|bleiben takes sein: ich bin … geblieben.
+B|🩺|Anna went to the doctor in the morning.|Anna ist am Morgen zum Arzt gegangen.|hat geht|gehen takes sein; gegangen goes to the end.
+C|🛫|Wir sind gestern mit Freunden nach Paris geflogen.|Tippe das Hilfsverb|Tap the helping verb|sind|geflogen|nach Paris|Yesterday we flew to Paris with friends.|sind (from sein) is the helping verb in position 2; fliegen takes sein.
+@set Mein Wochenende
+G|🎂|Am Samstag _ wir mit der ganzen Familie Geburtstag gefeiert.|haben|sind|hat|On Saturday we celebrated a birthday with the whole family.|feiern takes haben; the helping verb stays in position 2.
+G|🍳|Am Sonntagmorgen _ mein Vater für uns alle das Frühstück gemacht.|hat|ist|haben|On Sunday morning my father made breakfast for all of us.|machen takes haben; mein Vater = er → hat.
+G|🚲|Am Sonntag _ ich mit dem Fahrrad zum See gefahren.|bin|habe|ist|On Sunday I rode my bike to the lake.|fahren is movement: ich bin … gefahren.
+G|🎬|Am Abend haben wir zusammen einen lustigen Film _ .|gesehen|gesieht|gesehet|In the evening we watched a funny film together.|sehen → gesehen (ge- … -en).
+T|📞|Am Samstag habe ich meine Oma in Hamburg _ . (anrufen)|angerufen|On Saturday I called my grandma in Hamburg.|Separable verb: an + ge + rufen → angerufen.
+R|🌅|Wann bist du am Samstag aufgestanden?|Ich bin erst um 10 Uhr aufgestanden.|Ich habe erst um 10 Uhr aufgestanden.|Ich stehe morgen um 10 Uhr auf.|When did you get up on Saturday? → I only got up at 10.|aufstehen takes sein: ich bin … aufgestanden.
+B|🛍️|On Saturday I went shopping in town with my mother.|Am Samstag habe ich mit meiner Mutter in der Stadt eingekauft.|bin gekauft|einkaufen takes haben; ge goes in the middle: ein-ge-kauft.
+B|🍰|On Sunday we ate cake and drank coffee.|Am Sonntag haben wir Kuchen gegessen und Kaffee getrunken.|sind essen|After Am Sonntag comes haben (position 2), then the subject.
+M|🏃=gelaufen;✈️=geflogen;🚗=gefahren;🚶=gegangen;🛬=angekommen|These movement verbs all take sein in the Perfekt.
+G|📝|Am Wochenende _ die Schüler für den Test viel gelernt.|haben|sind|hat|At the weekend the students studied a lot for the test.|lernen takes haben; die Schüler (plural) → haben.
+@set Was ist passiert?
+G|🚪|Wann _ du gestern Abend nach der Party endlich nach Hause gekommen?|bist|hast|ist|When did you finally get home after the party last night?|kommen takes sein; du → bist.
+G|🧳|Im Sommer _ meine Eltern eine Woche in Rom geblieben, denn das Wetter war schön.|sind|haben|ist|In summer my parents stayed in Rome for a week, because the weather was nice.|bleiben takes sein; meine Eltern → sind.
+G|💤|Das Baby _ letzte Nacht endlich gut geschlafen, und die Eltern waren sehr froh.|hat|ist|haben|The baby finally slept well last night, and the parents were very happy.|schlafen is not movement, so it takes haben; das Baby = es → hat.
+T|🍷|Habt ihr auf der Party gestern Abend viel Wein _ ? (trinken)|getrunken|Did you (all) drink a lot of wine at the party last night?|trinken → getrunken; in questions the Partizip is still at the end.
+T|🎒|Er ist heute um 5 Uhr _ und sofort zum Bahnhof gegangen. (aufstehen)|aufgestanden|Today he got up at 5 and went straight to the station.|Separable: auf + ge + standen → aufgestanden.
+B|🧑‍🏫|Did you already do the homework for Monday yesterday evening?|Hast du gestern Abend schon die Hausaufgaben für Montag gemacht?|bist machst|Yes/no question: helping verb first, Partizip II at the end.
+B|🚆|Why did you go by train and not by car?|Warum bist du mit dem Zug und nicht mit dem Auto gefahren?|hast fährst|W-question, then sein, and the Partizip II at the very end.
+S|haben|sein|telefoniert/0;eingeschlafen/1;gekocht/0;gereist/1;gewartet/0;geblieben/1|A change of state (einschlafen) and travel (reisen) also take sein.
+R|📱|Hast du Tom angerufen?|Ja, ich habe ihn gestern Abend angerufen, aber er war nicht da.|Ja, ich bin ihn gestern Abend angerufen, aber er war nicht da.|Ja, ich rufe ihn gestern Abend an, aber er ist nicht da.|Did you call Tom? → Yes, I called him yesterday evening, but he wasn't there.|anrufen takes haben, and gestern needs a past form.
+C|🍽️|Heute Abend haben wir mit unseren Freunden in einem italienischen Restaurant Pizza gegessen.|Tippe das Partizip II|Tap the Partizip II|gegessen|haben|mit unseren Freunden|This evening we ate pizza with our friends in an Italian restaurant.|haben and gegessen form a bracket around the whole sentence.
+
+@topic a2-10
+lv: A1.2
+n: 10
+t: Partizip II
+de: Gemacht, gegangen, gegessen
+en: Forming the past participle: ge-…-t, ge-…-en, separable and no-ge- verbs
+ic: 🧩
+rule: Regular verbs: ge + stem + t (machen → gemacht). Irregular verbs: ge + stem (often with a new vowel) + en (gehen → gegangen). Separable verbs put ge in the middle (eingekauft); verbs on -ieren and with be- or ver- get no ge- (studiert, besucht, verstanden).
+row: machen → gemacht | to make, do
+row: kaufen → gekauft | to buy
+row: arbeiten → gearbeitet | to work (extra -e-)
+row: essen → gegessen | to eat
+row: trinken → getrunken | to drink
+row: gehen → gegangen | to go
+row: sehen → gesehen | to see
+row: einkaufen → eingekauft | to shop (separable)
+row: anrufen → angerufen | to call (separable)
+row: studieren → studiert | to study (-ieren: no ge-)
+row: besuchen → besucht | to visit (be-: no ge-)
+row: verstehen → verstanden | to understand (ver-: no ge-)
+@set Regelmäßig: ge-…-t
+T|🎮|Ich habe Fußball _ . (spielen)|gespielt|I played football.|Regular verb: ge + spiel + t.
+T|🧑‍🍳|Mama hat Suppe _ . (kochen)|gekocht|Mum cooked soup.|Regular verb: ge + koch + t.
+G|🛒|Wir haben Obst _ .|gekauft|gekaufen|kaufte|We bought fruit.|kaufen is regular: ge + kauf + t.
+G|📝|Hast du die Übung _ ?|gemacht|gemachen|machte|Did you do the exercise?|machen is regular: gemacht.
+G|🎧|Ich habe Musik _ .|gehört|gehören|hörte|I listened to music.|hören is regular: ge + hör + t.
+T|💼|Er hat lange _ . (arbeiten)|gearbeitet|He worked for a long time.|The stem ends in -t, so add -et: gearbeitet.
+M|🎵=gehört;🛍️=gekauft;🍲=gekocht;🎲=gespielt;📚=gelernt|Regular verbs: ge + stem + t.
+B|🏙️|We lived in Hamburg.|Wir haben in Hamburg gewohnt.|gewohnen sind|wohnen is regular: ge + wohn + t.
+B|❓|What did you ask?|Was hast du gefragt?|gefragen bist|fragen → gefragt; the Partizip II goes to the end.
+S|ge-…-t|ge-…-en|gemacht/0;gegessen/1;gekauft/0;getrunken/1;gelernt/0;geschlafen/1|Regular verbs end in -t, irregular verbs in -en.
+@set Unregelmäßig: ge-…-en
+T|🍔|Ich habe einen Burger _ . (essen)|gegessen|I ate a burger.|essen → gegessen: ge + gess + en.
+T|🥛|Das Kind hat Milch _ . (trinken)|getrunken|The child drank milk.|trinken → getrunken: the i becomes u.
+G|🚶|Wir sind zusammen in die Stadt _ .|gegangen|gegeht|gegehen|We went into town together.|gehen → gegangen: irregular, new stem gang.
+G|👀|Hast du den neuen Film _ ?|gesehen|gesieht|gesehet|Did you see the new film?|sehen → gesehen: ge + seh + en.
+G|✉️|Ich habe meiner Oma einen Brief _ .|geschrieben|geschreibt|geschriebt|I wrote a letter to my grandma.|schreiben → geschrieben: ei becomes ie.
+G|📖|Sie hat das Buch schon _ .|gelesen|gelest|geliest|She has already read the book.|lesen → gelesen: ge + les + en.
+B|😴|The baby slept well.|Das Baby hat gut geschlafen.|geschlaft ist|schlafen → geschlafen (irregular, -en).
+B|🚕|I took a taxi to the station.|Ich bin mit dem Taxi zum Bahnhof gefahren.|gefahrt habe|fahren → gefahren (-en), with sein.
+M|🍽️=gegessen;🥤=getrunken;👁️=gesehen;✍️=geschrieben;🛌=geschlafen|Irregular verbs: ge + stem + en.
+C|📚|Wir haben das Buch zusammen gelesen.|Tippe das Partizip II|Tap the Partizip II|gelesen|haben|das Buch|We read the book together.|gelesen is the Partizip II of lesen and stands at the end.
+@set Trennbare Verben
+T|🛍️|Ich habe gestern im Supermarkt _ . (einkaufen)|eingekauft|Yesterday I went shopping at the supermarket.|ein + ge + kauft: ge goes in the middle.
+T|☎️|Hast du deine Mutter heute schon _ ? (anrufen)|angerufen|Have you called your mother yet today?|an + ge + rufen → angerufen.
+G|⏰|Am Montag bin ich schon um 6 Uhr _ .|aufgestanden|geaufstanden|aufstandet|On Monday I got up at 6 already.|Separable verbs: ge comes after the prefix: auf-ge-standen.
+G|📺|Wir haben am Abend zwei Stunden _ .|ferngesehen|gefernsehen|fernsehen|We watched TV for two hours in the evening.|fern + ge + sehen → ferngesehen.
+G|🛬|Der Zug aus München ist pünktlich _ .|angekommen|gekommenan|angekommt|The train from Munich arrived on time.|an + ge + kommen → angekommen.
+G|🚪|Er hat die Tür für seine Mutter _ .|aufgemacht|geaufmacht|aufmacht|He opened the door for his mother.|auf + ge + macht → aufgemacht.
+B|🧹|On Saturday I tidied up my room.|Am Samstag habe ich mein Zimmer aufgeräumt.|geaufräumt bin|aufräumen: auf + ge + räumt → aufgeräumt.
+B|🌙|The little child fell asleep in the car.|Das kleine Kind ist im Auto eingeschlafen.|hat geeinschlafen|einschlafen → eingeschlafen, with sein (a change).
+R|🧥|Wann seid ihr losgefahren?|Um 9 Uhr sind wir losgefahren.|Um 9 Uhr haben wir gelosfahren.|Wir fahren um 9 los gestern.|When did you (all) set off? → We set off at 9.|losfahren → losgefahren: ge sits after the prefix.
+S|ge in der Mitte|ge am Anfang|eingekauft/0;gekauft/1;angerufen/0;gerufen/1;aufgestanden/0;gestanden/1|Separable verbs put ge between the prefix and the verb.
+@set Ohne ge-
+T|🎓|Sie hat drei Jahre in Berlin Medizin _ . (studieren)|studiert|She studied medicine in Berlin for three years.|Verbs on -ieren have no ge-: studiert.
+T|👵|Am Sonntag haben wir unsere Oma im Krankenhaus _ . (besuchen)|besucht|On Sunday we visited our grandma in hospital.|Verbs with be- have no ge-: besucht.
+G|📱|Gestern Abend habe ich eine Stunde mit Lisa _ .|telefoniert|getelefoniert|telefonieren|Yesterday evening I talked to Lisa on the phone for an hour.|Verbs on -ieren: no ge-.
+G|🤔|Hast du die Frage von der Lehrerin gut _ ?|verstanden|geverstanden|verstehen|Did you understand the teacher's question well?|Verbs with ver- get no ge-: verstanden.
+G|🔑|Ich habe heute Morgen meinen Schlüssel zu Hause _ .|vergessen|gevergessen|vergesst|This morning I forgot my key at home.|vergessen has ver-, so no ge-; it looks like the infinitive.
+G|💶|Er hat im Restaurant 20 Euro für das Essen _ .|bezahlt|gebezahlt|bezahlen|He paid 20 euros for the food at the restaurant.|Verbs with be- get no ge-: bezahlt.
+B|📷|We took photos in the park and in the city.|Wir haben im Park und in der Stadt fotografiert.|gefotografiert sind|Verbs on -ieren: no ge-.
+B|🎁|I got a nice present from my parents.|Ich habe von meinen Eltern ein schönes Geschenk bekommen.|gebekommen bin|bekommen has be-, so no ge-.
+S|mit ge-|ohne ge-|gemacht/0;studiert/1;gesehen/0;besucht/1;gekauft/0;verkauft/1|-ieren, be- and ver- verbs drop the ge-.
+C|🍽️|Ich habe für heute Abend einen Tisch im Restaurant reserviert.|Tippe das Partizip II|Tap the Partizip II|reserviert|habe|einen Tisch|I reserved a table at the restaurant for this evening.|reservieren → reserviert, no ge-.
+@set Alles gemischt
+T|🧳|Letzten Sommer sind wir mit unseren Kindern nach Wien _ . (fliegen)|geflogen|Last summer we flew to Vienna with our children.|fliegen → geflogen: ie becomes o.
+T|🍞|Am Sonntag habe ich für die ganze Familie Brot _ . (backen)|gebacken|On Sunday I baked bread for the whole family.|backen → gebacken (irregular, -en).
+T|🍕|Ich habe heute Abend für uns eine große Pizza _ . (bestellen)|bestellt|This evening I ordered a big pizza for us.|Verbs with be- get no ge-: bestellt.
+G|🏃|Er ist heute Morgen schnell zum Bahnhof _ und hat den Zug noch erreicht.|gelaufen|gelauft|laufte|This morning he ran quickly to the station and still caught the train.|laufen → gelaufen (irregular, -en).
+G|🥳|Am Samstag haben wir mit vielen Freunden im Garten Geburtstag _ .|gefeiert|feiert|gefeieren|On Saturday we celebrated a birthday in the garden with lots of friends.|feiern is regular: ge + feier + t.
+G|🏡|Er ist am Wochenende zu Hause _ und hat viel gelesen.|geblieben|gebleibt|bleibte|He stayed at home at the weekend and read a lot.|bleiben → geblieben: ei becomes ie.
+R|🧾|Was hast du gestern gemacht?|Ich habe eingekauft, gekocht und am Abend mit Freunden telefoniert.|Ich habe geeinkauft, gekocht und am Abend mit Freunden getelefoniert.|Ich habe einkaufen, kochen und am Abend mit Freunden telefonieren.|What did you do yesterday? → I shopped, cooked and talked to friends on the phone in the evening.|eingekauft (ge in the middle), gekocht (ge-…-t), telefoniert (no ge-).
+B|🗺️|Did you visit the museum in Berlin with your parents last year?|Hast du letztes Jahr mit deinen Eltern das Museum in Berlin besucht?|gebesucht bist|besuchen → besucht, no ge-.
+B|🔧|Yesterday my father repaired the old bike in the garden.|Gestern hat mein Vater das alte Fahrrad im Garten repariert.|gerepariert ist|reparieren → repariert, no ge-.
+M|🛫=geflogen;🥖=gebacken;🔧=repariert;📞=angerufen;🧒=gespielt|Watch the type: ge-…-en, ge-…-t, ge in the middle or no ge-.
+
+@topic a2-11
+lv: A1.2
+n: 11
+t: Präteritum – Sein und Haben
+de: war und hatte
+en: Talking about the past with war and hatte
+ic: 🕰️
+rule: For sein and haben, Germans usually use the Präteritum, not the Perfekt: Ich war krank. Ich hatte Zeit. ich and er/sie/es have the same form (war, hatte); du adds -st, ihr adds -t.
+row: ich war · ich hatte | I was · I had
+row: du warst · du hattest | you were · you had
+row: er/sie/es war · hatte | he/she/it was · had
+row: wir waren · wir hatten | we were · we had
+row: ihr wart · ihr hattet | you (all) were · had
+row: sie/Sie waren · hatten | they / you (formal) were · had
+row: Gestern war ich müde. | Yesterday I was tired.
+row: Wir hatten keine Zeit. | We had no time.
+@set Ich war, ich hatte
+G|🤒|Gestern _ ich krank.|war|bin|hatte|Yesterday I was ill.|Past of sein: ich war.
+G|⏳|Ich _ keine Zeit.|hatte|war|hattest|I had no time.|Past of haben: ich hatte.
+G|☀️|Das Wetter _ schön.|war|waren|hatte|The weather was nice.|das Wetter = es → war.
+G|🐶|Er _ einen Hund.|hatte|war|hattet|He had a dog.|er → hatte (same form as ich).
+T|😴|Ich _ gestern sehr müde.|war|I was very tired yesterday.|ich war = I was.
+T|🎂|Lena _ gestern Geburtstag.|hatte|Yesterday was Lena's birthday.|Geburtstag haben → Lena = sie → hatte.
+S|war|hatte|müde/0;Hunger/1;krank/0;Zeit/1;zu Hause/0;Glück/1|Adjectives and places go with war; nouns like Hunger or Zeit go with hatte.
+B|🏖️|I was in Spain.|Ich war in Spanien.|hatte bin|Past of sein: ich war.
+B|🍕|I was hungry.|Ich hatte Hunger.|war habe|German says "have hunger": Ich hatte Hunger.
+R|📞|Wo warst du gestern?|Ich war im Kino.|Ich hatte im Kino.|Ich bin morgen im Kino.|Where were you yesterday? → I was at the cinema.|Wo warst du? is answered with ich war.
+@set Du, er, sie
+G|❓|_ du gestern in der Schule?|Warst|War|Wart|Were you at school yesterday?|du → warst (add -st).
+G|🚗|_ du früher ein eigenes Auto?|Hattest|Hatte|Hattet|Did you use to have your own car?|du → hattest.
+G|👩‍⚕️|Die neue Ärztin _ sehr nett.|war|waren|warst|The new doctor was very nice.|die Ärztin = sie → war.
+G|🤧|Mein kleiner Bruder _ gestern Fieber.|hatte|war|hatten|My little brother had a fever yesterday.|mein Bruder = er → hatte.
+T|🎒|Du _ gestern nicht beim Training.|warst|You weren't at training yesterday.|du → warst.
+T|🐱|Du _ früher eine Katze, oder?|hattest|You used to have a cat, right?|du → hattest.
+C|🏫|Gestern war das Kind in der Schule.|Tippe das Verb|Tap the verb|war|Gestern|das Kind|Yesterday the child was at school.|war is the past of ist and stays in position 2.
+B|🧑‍🏫|The teacher was ill on Monday.|Der Lehrer war am Montag krank.|hatte ist|Past of sein: er war.
+B|🎉|Did you have fun at the party?|Hattest du Spaß auf der Party?|warst hast|Yes/no question: verb first; du → hattest.
+M|🙋=ich war;👉=du warst;👨=er war;👩=sie war;👥=wir waren|ich, er and sie have war; du has warst; wir has waren.
+@set Wir, ihr, sie
+G|🏔️|Wir _ letzten Sommer im Urlaub in Österreich.|waren|war|wart|Last summer we were in Austria on holiday.|wir → waren.
+G|🪩|_ ihr gestern Abend auf der Party von Tim?|Wart|Waren|Warst|Were you (all) at Tim's party last night?|ihr → wart.
+G|📚|Die Kinder _ am Wochenende sehr viele Hausaufgaben.|hatten|hatte|hattet|The children had a lot of homework at the weekend.|die Kinder = sie (plural) → hatten.
+G|🍀|Ihr _ beim Spiel am Sonntag viel Glück!|hattet|hatten|hattest|You (all) were very lucky in the game on Sunday!|ihr → hattet.
+T|🏠|Wir _ gestern den ganzen Tag zu Hause.|waren|We were at home all day yesterday.|wir → waren.
+T|🛫|Meine Eltern _ letzte Woche einen sehr langen Flug.|hatten|My parents had a very long flight last week.|meine Eltern = sie (plural) → hatten.
+R|🙋|Wart ihr schon in Berlin?|Ja, wir waren letztes Jahr da.|Ja, wir wart letztes Jahr da.|Ja, wir hatten letztes Jahr da.|Have you (all) been to Berlin? → Yes, we were there last year.|Answer an ihr-question with wir waren.
+B|⛈️|We had very bad weather on holiday in Italy.|Wir hatten im Urlaub in Italien sehr schlechtes Wetter.|waren hattet|wir → hatten.
+B|🎤|Were you at the concert yesterday, Mr Weber?|Waren Sie gestern im Konzert, Herr Weber?|Warst Wart|Formal Sie uses the same form as plural sie: waren.
+S|war|waren|ich/0;wir/1;er/0;sie (plural)/1;es/0;Sie (formal)/1|Singular ich, er, es → war; wir, sie (plural) and Sie → waren.
+@set Gestern und früher
+G|👶|Als Kind _ ich sehr klein und hatte lange blonde Haare.|war|hatte|waren|As a child I was very small and had long blond hair.|klein is an adjective, so it goes with sein: ich war.
+G|🚲|Früher _ wir kein Auto, aber wir hatten zwei Fahrräder.|hatten|waren|hattet|In the past we had no car, but we had two bikes.|wir → hatten; kein Auto is something you have.
+G|🌨️|Am Wochenende _ es kalt, aber wir waren im Park.|war|hatte|waren|At the weekend it was cold, but we were in the park.|es → war.
+G|🦷|Mein Sohn _ gestern Nachmittag einen Termin beim Zahnarzt.|hatte|war|hattest|My son had a dentist appointment yesterday afternoon.|einen Termin haben → er hatte.
+T|👩‍🏫|Früher _ ich Lehrerin an einer Schule in Hamburg.|war|I used to be a teacher at a school in Hamburg.|Jobs go with sein: ich war.
+T|📵|Ich _ gestern den ganzen Tag kein Handy dabei.|hatte|Yesterday I didn't have my phone with me all day.|ich → hatte.
+C|🌊|Letzten Sommer waren wir zwei Wochen mit den Kindern am Meer.|Tippe das Verb|Tap the verb|waren|wir|am Meer|Last summer we were at the sea with the children for two weeks.|waren comes in position 2, right after the time.
+B|🤕|Yesterday I had a headache and I was very tired.|Gestern hatte ich Kopfschmerzen und ich war sehr müde.|habe bin|hatte + noun (Kopfschmerzen), war + adjective (müde).
+B|🎈|As a child he had a dog and two cats.|Als Kind hatte er einen Hund und zwei Katzen.|war hat|Verb in position 2: Als Kind hatte er …
+M|🤒=Ich war krank.;😋=Ich hatte Hunger.;🥱=Ich war müde.;⏰=Ich hatte keine Zeit.;🥶=Mir war kalt.|war describes a state; hatte goes with a noun.
+@set Alles zusammen
+G|🎬|Wie _ der Film gestern Abend im Kino, gut oder langweilig?|war|hatte|waren|How was the film at the cinema last night, good or boring?|der Film = er → war.
+G|🏨|Im Urlaub _ wir ein schönes Hotel mit einem großen Pool direkt am Meer.|hatten|waren|hattet|On holiday we had a nice hotel with a big pool right by the sea.|wir → hatten + noun.
+G|🧑‍🤝‍🧑|_ ihr am Wochenende Besuch von euren Freunden aus München?|Hattet|Wart|Hattest|Did you (all) have a visit from your friends from Munich at the weekend?|Besuch haben → ihr hattet.
+G|🏥|Warum _ du gestern nicht in der Schule und auch nicht beim Training?|warst|hattest|wart|Why weren't you at school or at training yesterday?|du → warst.
+T|🚂|Der Zug von Berlin nach Hamburg _ heute zehn Minuten Verspätung.|hatte|The train from Berlin to Hamburg was ten minutes late today.|Verspätung haben → der Zug hatte.
+T|🍲|Das Essen im Restaurant _ sehr lecker, aber leider auch sehr teuer.|war|The food at the restaurant was very tasty, but sadly also very expensive.|das Essen = es → war.
+R|🤒|Warum warst du gestern nicht bei der Arbeit?|Ich war krank und hatte hohes Fieber.|Ich hatte krank und war hohes Fieber.|Ich bin morgen krank und habe Fieber.|Why weren't you at work yesterday? → I was ill and had a high fever.|krank goes with war, Fieber with hatte.
+B|🛋️|Were you at home at the weekend or at your parents' in Cologne?|Warst du am Wochenende zu Hause oder bei deinen Eltern in Köln?|hattest wart|Yes/no question: verb first; du → warst.
+B|😄|We had a lot of fun at the party and the music was great.|Wir hatten viel Spaß auf der Party und die Musik war super.|waren hattet|Spaß haben → wir hatten; die Musik = sie → war.
+S|sein (war)|haben (hatte)|krank/0;Durst/1;im Park/0;ein Auto/1;glücklich/0;Kopfschmerzen/1|war + adjective or place; hatte + noun.
+
+@topic a2-12
+lv: A1.2
+n: 12
+t: Satzverbindungen
+de: und, aber, oder, denn, sondern
+en: Joining two sentences with und, aber, oder, denn, sondern
+ic: 🔗
+rule: und, aber, oder, denn and sondern join two sentences. They stand at position 0, so the word order does not change: the verb stays in position 2. Put a comma before aber, denn and sondern.
+row: und · aber · oder · denn · sondern | and · but · or · because · but rather
+row: Ich trinke Tee und er trinkt Kaffee. | I drink tea and he drinks coffee.
+row: Ich bin müde, aber ich arbeite. | I'm tired, but I'm working.
+row: Kommst du heute oder kommst du morgen? | Are you coming today or tomorrow?
+row: Ich bleibe zu Hause, denn ich bin krank. | I'm staying at home because I'm ill.
+row: Das ist nicht Tee, sondern Kaffee. | That isn't tea but coffee.
+row: denn + subject + verb | denn keeps normal word order
+@set Und, aber, oder
+G|☕|Ich trinke Tee _ Kaffee.|und|denn|sondern|I drink tea and coffee.|und adds information.
+G|🌧️|Es regnet, _ wir gehen raus.|aber|oder|denn|It's raining, but we're going out.|aber shows a contrast.
+G|🍵|Möchtest du Tee _ Kaffee?|oder|aber|denn|Would you like tea or coffee?|oder gives a choice.
+G|👨‍👩‍👧|Anna _ Tom kommen heute.|und|denn|aber|Anna and Tom are coming today.|und joins two people.
+T|🍦|Das Eis ist lecker, _ teuer.|aber|The ice cream is tasty but expensive.|aber = but, for a contrast.
+T|🧃|Ist das Tee _ Saft?|oder|Is that tea or juice?|oder = or, for a choice.
+R|🍝|Pizza oder Pasta?|Pasta, bitte.|Ja, und.|Pizza aber Pasta.|Pizza or pasta? → Pasta, please.|An oder-question asks you to choose one.
+B|🏃|I run and he swims.|Ich laufe und er schwimmt.|denn läuft|After und both sentences keep normal word order.
+B|🎮|I'm tired, but happy.|Ich bin müde, aber glücklich.|denn sondern|aber shows a contrast; put a comma before it.
+C|🏫|Ich lerne Deutsch und Englisch.|Tippe das Bindewort|Tap the connector|und|lerne|Englisch|I learn German and English.|und joins two things.
+@set Denn: ein Grund
+G|🤒|Ich bleibe zu Hause, _ ich bin krank.|denn|aber|oder|I'm staying at home because I'm ill.|denn gives a reason; the verb stays in position 2.
+G|🥤|Ich trinke Wasser, _ ich habe Durst.|denn|oder|aber|I'm drinking water because I'm thirsty.|denn = because, with normal word order.
+G|😴|Er geht ins Bett, denn er _ müde.|ist|sein|bist|He goes to bed because he is tired.|After denn the verb stays in position 2: er ist.
+G|☂️|Nimm einen Schirm, _ es regnet.|denn|oder|sondern|Take an umbrella, because it's raining.|denn explains why.
+T|🍎|Ich esse, _ ich habe Hunger.|denn|I'm eating because I'm hungry.|denn + normal word order (verb in position 2).
+T|📚|Sie lernt, denn sie _ einen Test. (haben)|hat|She's studying because she has a test.|After denn: subject, then verb: sie hat.
+S|richtig ✅|falsch ❌|denn ich bin müde/0;denn ich müde bin/1;aber er kommt/0;aber kommt er/1;und ich habe Zeit/0;und habe ich Zeit/1|After und, aber, denn: subject first, then the verb.
+B|🧥|I'm wearing a jacket because it's cold.|Ich trage eine Jacke, denn es ist kalt.|sind bin|denn + normal order: es ist kalt.
+B|🏠|We're staying at home because it's raining.|Wir bleiben zu Hause, denn es regnet.|regnen regnest|denn + normal order: es regnet.
+R|❓|Warum lernst du Deutsch?|Ich lerne Deutsch, denn ich wohne in Berlin.|Ich lerne Deutsch, denn ich in Berlin wohne.|Ich lerne Deutsch, oder ich wohne in Berlin.|Why are you learning German? → Because I live in Berlin.|denn gives the reason and keeps the verb in position 2.
+@set Nicht …, sondern …
+G|🍵|In meiner Tasse ist nicht Kaffee, _ Tee.|sondern|aber|denn|There isn't coffee in my cup but tea.|After nicht or kein, use sondern to correct.
+G|🚗|Ich fahre heute nicht mit dem Auto, _ mit dem Fahrrad.|sondern|oder|denn|Today I'm not going by car but by bike.|sondern corrects a negative statement.
+G|💰|Das neue Handy ist teuer, _ es ist sehr gut.|aber|sondern|oder|The new phone is expensive, but it's very good.|No nicht or kein before it: use aber, not sondern.
+G|🐱|Wir haben zu Hause keinen Hund, _ eine Katze.|sondern|oder|denn|We don't have a dog at home but a cat.|kein …, sondern … = not … but rather.
+T|🇩🇪|Mein Kollege kommt nicht aus Österreich, _ aus Deutschland.|sondern|My colleague isn't from Austria but from Germany.|nicht …, sondern … corrects the information.
+T|🍰|Ich mag den Kuchen, _ er ist zu süß.|aber|I like the cake, but it's too sweet.|aber = but (a contrast); there's nothing to correct.
+C|🏖️|Wir fliegen im Sommer nicht nach Spanien, sondern nach Italien.|Tippe das Bindewort|Tap the connector|sondern|nicht|nach Italien|In summer we're not flying to Spain but to Italy.|sondern comes after a negation and gives the right information.
+B|☕|In the morning I don't drink coffee but tea.|Am Morgen trinke ich keinen Kaffee, sondern Tee.|denn und|kein …, sondern … corrects.
+B|🎒|My sister isn't a teacher but a student.|Meine Schwester ist keine Lehrerin, sondern Studentin.|denn oder|kein …, sondern … corrects.
+S|aber|sondern|klein, _ schön/0;nicht klein, _ groß/1;teuer, _ gut/0;kein Tee, _ Kaffee/1;müde, _ glücklich/0;nicht heute, _ morgen/1|After nicht or kein comes sondern; otherwise aber.
+@set Position 0
+G|🍽️|Am Abend koche ich und mein Mann _ den Tisch.|deckt|decke|decken|In the evening I cook and my husband sets the table.|After und: subject + verb, normal word order.
+G|📝|Ich lerne heute Abend sehr lange, denn _ .|ich habe morgen einen Test|habe ich morgen einen Test|ich morgen einen Test habe|I'm studying very late this evening because I have a test tomorrow.|denn is position 0: subject, then verb.
+G|🎬|Wir gehen am Samstag ins Kino, aber _ .|Lisa kommt nicht mit|kommt Lisa nicht mit|Lisa nicht mitkommt|We're going to the cinema on Saturday, but Lisa isn't coming along.|After aber the verb stays in position 2.
+G|🎾|Am Wochenende spiele ich Fußball _ mein Bruder spielt Tennis.|und|oder|denn|At the weekend I play football and my brother plays tennis.|und joins two sentences.
+T|🎸|Auf der Party singt sie und er _ Gitarre. (spielen)|spielt|At the party she sings and he plays the guitar.|After und: er + verb → er spielt.
+T|🌞|Heute ist es warm und sonnig, aber morgen _ es kalt. (sein)|ist|Today it's warm and sunny, but tomorrow it'll be cold.|aber is position 0; morgen is position 1, so the verb comes next.
+B|🏋️|I go to the gym three times a week because I want to be fit.|Ich gehe dreimal pro Woche ins Fitnessstudio, denn ich will fit sein.|willst bin|denn + normal order: ich will … sein.
+B|🛒|We buy bread and you buy milk and cheese.|Wir kaufen Brot und du kaufst Milch und Käse.|kaufe denn|und doesn't change the word order.
+R|📅|Kommst du heute oder morgen?|Morgen, denn heute habe ich keine Zeit.|Morgen, denn heute ich habe keine Zeit.|Morgen, denn ich keine Zeit habe heute.|Are you coming today or tomorrow? → Tomorrow, because today I have no time.|After denn the verb stays in position 2, even after heute.
+C|🧊|Ich habe nach der Arbeit großen Hunger, aber der Kühlschrank ist leer.|Tippe das Verb im zweiten Satz|Tap the verb in the second sentence|ist|aber|der Kühlschrank|After work I'm really hungry, but the fridge is empty.|aber = position 0, der Kühlschrank = position 1, ist = position 2.
+@set Alles gemischt
+G|🌍|Ich wohne schon seit fünf Jahren in Berlin, _ ich komme aus Spanien.|aber|oder|sondern|I've been living in Berlin for five years, but I come from Spain.|aber shows a contrast.
+G|🧃|Möchtest du zum Mittagessen lieber Saft, Wasser _ eine kalte Cola?|oder|sondern|denn|Would you rather have juice, water or a cold cola with lunch?|oder offers a choice.
+G|🤧|Mein Kollege kommt heute nicht zur Arbeit, _ er ist seit Montag krank.|denn|sondern|oder|My colleague isn't coming to work today because he has been ill since Monday.|denn gives a reason.
+G|🎨|Das Bild in deinem Wohnzimmer ist nicht schön, _ ziemlich hässlich.|sondern|aber|denn|The picture in your living room isn't pretty but rather ugly.|nicht …, sondern … corrects.
+T|🚶|Heute gehen wir zu Fuß zur Arbeit, _ das Wetter ist schön. (because)|denn|Today we're walking to work because the weather is nice.|denn = because, with normal word order.
+T|📖|Ich lese im Wohnzimmer ein Buch _ mein Sohn spielt im Garten. (and)|und|I'm reading a book in the living room and my son is playing in the garden.|und joins two sentences; no comma needed.
+S|richtig ✅|falsch ❌|aber ich bin müde/0;aber bin ich müde/1;denn sie hat Zeit/0;denn sie Zeit hat/1;oder wir bleiben hier/0;und er kommt/0|Connectors at position 0: subject, then verb.
+B|🏖️|We're not flying, we're driving to Italy by car.|Wir fliegen nicht, sondern wir fahren mit dem Auto nach Italien.|fliegt fährst|nicht …, sondern … corrects; normal word order after sondern.
+B|📱|Are you calling me tonight or am I calling you?|Rufst du mich heute Abend an oder rufe ich dich an?|aber ruft|oder joins two questions.
+R|🍕|Wollen wir heute kochen oder essen gehen?|Lass uns essen gehen, denn ich bin sehr müde.|Lass uns essen gehen, denn ich sehr müde bin.|Lass uns essen gehen, sondern ich bin sehr müde.|Shall we cook today or go out to eat? → Let's go out, because I'm very tired.|denn keeps normal word order.
+
+@topic a2-13
+lv: A1.2
+n: 13
+t: Nebensätze mit weil
+de: Gründe nennen: weil …
+en: Giving reasons with weil – the verb goes to the end
+ic: 💡
+rule: weil means because. In a weil-sentence the conjugated verb goes to the very end: …, weil ich krank bin. Always put a comma before weil. denn means the same, but keeps the verb in position 2.
+row: Ich bleibe zu Hause, weil ich krank bin. | I'm staying at home because I'm ill.
+row: Ich lerne Deutsch, weil ich in Berlin wohne. | I learn German because I live in Berlin.
+row: Er kommt nicht, weil er keine Zeit hat. | He isn't coming because he has no time.
+row: Warum lernst du? – Weil ich einen Test habe. | Why are you studying? – Because I have a test.
+row: weil ich krank bin = denn ich bin krank | same meaning, different word order
+row: …, weil ich früh aufstehe. | … because I get up early (separable verb joins up)
+row: …, weil ich arbeiten muss. | … because I have to work (modal verb last)
+@set Verb am Ende
+G|🤒|Weil ich krank _ .|bin|ist|sein|Because I'm ill.|In a weil-sentence the verb goes to the end: … krank bin.
+G|😴|Weil er müde _ .|ist|bin|sind|Because he is tired.|weil sends the verb to the end; er → ist.
+G|🍔|Weil ich Hunger _ .|habe|hat|bin|Because I'm hungry.|Verb at the end: ich … habe.
+G|🌧️|Weil es _ .|regnet|regnen|regnest|Because it's raining.|es → regnet, at the end.
+T|⌛|Weil wir Zeit _ .|haben|Because we have time.|weil: the verb goes to the end; wir → haben.
+C|🏙️|Weil sie in Wien wohnt.|Tippe das Verb im weil-Satz|Tap the verb in the weil-clause|wohnt|sie|in Wien|Because she lives in Vienna.|In the weil-clause the verb (wohnt) is the last word.
+B|☕|Because I'm tired.|Weil ich müde bin.|ist sind|weil: bin goes to the very end.
+B|🧣|Because it's cold.|Weil es kalt ist.|sind bin|weil: ist goes to the very end.
+R|🙅|Warum kommst du nicht?|Weil ich keine Zeit habe.|Weil ich habe keine Zeit.|Weil keine Zeit ich habe.|Why aren't you coming? → Because I have no time.|weil: subject first, verb at the very end.
+S|weil: Verb am Ende|denn: Verb auf Position 2|weil ich krank bin/0;denn ich bin krank/1;weil er Zeit hat/0;denn er hat Zeit/1;weil sie müde ist/0;denn sie ist müde/1|weil sends the verb to the end; denn keeps it in position 2.
+@set Warum? – Weil …
+R|🏃|Warum lernst du Deutsch?|Weil ich in Deutschland arbeite.|Weil ich arbeite in Deutschland.|Ich lerne, weil.|Why are you learning German? → Because I work in Germany.|weil: the verb arbeite goes to the end.
+G|🍰|Ich esse Kuchen, weil er lecker _ .|ist|sind|bin|I'm eating cake because it's tasty.|der Kuchen = er → ist, at the end.
+G|🏥|Ich gehe zum Arzt, weil ich Kopfschmerzen _ .|habe|hat|bin|I'm going to the doctor because I have a headache.|ich → habe, at the end.
+G|💐|Ich kaufe Blumen, weil Mama Geburtstag _ .|hat|habe|ist|I'm buying flowers because it's Mum's birthday.|Mama = sie → hat, at the end.
+G|📚|Ich sitze hier, weil ich _ .|lerne|lernen|lernst|I'm sitting here because I'm studying.|ich lerne; with weil it stands at the end.
+T|🛌|Ich schlafe lange, weil heute Sonntag _ .|ist|I'm sleeping late because today is Sunday.|weil: the verb goes to the end: heute Sonntag ist.
+T|😂|Er lacht, weil der Film so lustig _ .|ist|He's laughing because the film is so funny.|der Film = er → ist, at the very end.
+B|🌞|We're going for a walk because the weather is nice.|Wir gehen spazieren, weil das Wetter schön ist.|sind bin|weil: the verb ist goes to the end.
+B|🧑‍💻|I'm not coming because I have to work.|Ich komme nicht, weil ich arbeiten muss.|musst arbeite|The modal verb goes to the very end: arbeiten muss.
+M|🤒=weil ich krank bin;😴=weil ich müde bin;🍔=weil ich Hunger habe;🥤=weil ich Durst habe;🥶=weil es kalt ist|In every weil-clause the verb is the last word.
+@set Weil oder denn?
+G|🤢|Ich komme heute nicht, _ ich krank bin.|weil|denn|aber|I'm not coming today because I'm ill.|The verb is at the end, so it must be weil.
+G|🤕|Ich komme morgen nicht, _ ich bin krank.|denn|weil|sondern|I'm not coming tomorrow because I'm ill.|The verb is in position 2, so it must be denn.
+G|🎉|Ich gehe heute zur Party, _ ich endlich Zeit habe.|weil|denn|oder|I'm going to the party today because I finally have time.|Verb at the end → weil.
+G|☎️|Sie ruft ihre Lehrerin an, _ sie hat eine Frage.|denn|weil|sondern|She's calling her teacher because she has a question.|Verb in position 2 → denn.
+T|🍕|Wir bestellen Pizza, _ wir keine Lust zum Kochen haben.|weil|We're ordering pizza because we don't feel like cooking.|Verb at the end → weil.
+T|🥡|Wir bestellen Pizza, _ wir haben keine Lust zum Kochen. (because)|denn|We're ordering pizza because we don't feel like cooking.|Verb in position 2 → denn.
+S|weil|denn|_ ich müde bin/0;_ ich bin müde/1;_ er kein Geld hat/0;_ er hat kein Geld/1;_ wir lernen müssen/0;_ wir müssen lernen/1|Verb at the end → weil; verb in position 2 → denn.
+B|🎒|I'm going home because I'm tired. (with weil)|Ich gehe nach Hause, weil ich müde bin.|bist ist|weil: bin goes to the very end.
+B|🚉|I'm running to the station because the train is coming soon. (with denn)|Ich renne zum Bahnhof, denn der Zug kommt gleich.|kommen rennt|denn keeps the verb in position 2: der Zug kommt gleich.
+R|🎓|Warum lernst du so viel?|Weil ich morgen eine Prüfung habe.|Weil ich habe morgen eine Prüfung.|Denn ich morgen eine Prüfung habe.|Why are you studying so much? → Because I have an exam tomorrow.|weil + verb at the end.
+@set Modalverb und trennbar
+G|⏰|Ich gehe früh ins Bett, weil ich morgen um 5 Uhr _ .|aufstehe|stehe auf|aufstehen|I'm going to bed early because I'm getting up at 5 tomorrow.|In a weil-clause a separable verb joins up again at the end: aufstehe.
+G|💼|Er kann heute nicht zum Essen kommen, weil er lange arbeiten _ .|muss|müssen|musst|He can't come to dinner today because he has to work late.|The modal verb goes to the very end.
+G|🛒|Ich gehe nach der Arbeit in die Stadt, weil ich noch _ .|einkaufen möchte|möchte einkaufen|einkaufen möchten|After work I'm going into town because I'd still like to do some shopping.|Modal verb last: einkaufen möchte.
+G|📞|Ich bin heute ein bisschen nervös, weil mein Chef gleich _ .|anruft|ruft an|anrufen|I'm a bit nervous today because my boss is about to call.|A separable verb at the end is one word: anruft.
+T|🏊|Sie geht heute Nachmittag ins Schwimmbad, weil sie schwimmen _ . (wollen)|will|She's going to the pool this afternoon because she wants to swim.|sie → will, at the very end.
+T|📺|Tom ist morgens immer müde, weil er jeden Abend lange _ . (fernsehen)|fernsieht|Tom is always tired in the mornings because he watches TV late every evening.|The separable verb joins up at the end: fernsieht.
+B|🎂|I'm baking a cake today because my sister is coming to visit tomorrow.|Ich backe heute einen Kuchen, weil meine Schwester morgen zu Besuch kommt.|kommen backt|weil: kommt goes to the very end.
+B|🗣️|I study every day because I want to speak German well.|Ich lerne jeden Tag, weil ich gut Deutsch sprechen will.|willst spreche|The modal verb goes to the very end: sprechen will.
+C|🚿|Ich dusche heute nur schnell, weil ich gleich zur Arbeit losfahren muss.|Tippe das letzte Verb|Tap the last verb|muss|losfahren|dusche|I'm only having a quick shower today because I have to leave for work soon.|With weil the modal verb (muss) is the very last word.
+S|richtig ✅|falsch ❌|weil ich aufstehe/0;weil ich stehe auf/1;weil er kommen kann/0;weil er kann kommen/1;weil sie einkauft/0;weil sie kauft ein/1|In weil-clauses separable verbs join up and modal verbs come last.
+@set Alles zusammen
+G|🧳|Wir fahren im Sommer nach Italien, weil wir das Meer so _ .|lieben|liebt|liebe|We're going to Italy in summer because we love the sea so much.|wir → lieben, at the end.
+G|👩‍🍳|Heute koche ich für die ganze Familie, _ meine Frau lange arbeiten muss.|weil|denn|aber|Today I'm cooking for the whole family because my wife has to work late.|The verb is at the end, so it must be weil.
+G|👟|Mein Sohn kauft heute im Kaufhaus neue Sportschuhe, weil _ .|die alten kaputt sind|die alten sind kaputt|sind die alten kaputt|My son is buying new trainers at the department store today because the old ones are broken.|weil: the verb sind is the last word.
+G|🎫|Wir gehen am Samstag nicht ins Konzert, weil die Karten leider zu teuer _ .|sind|ist|seid|We're not going to the concert on Saturday because the tickets are sadly too expensive.|die Karten (plural) → sind, at the end.
+T|🇩🇪|Ich lerne jeden Abend Deutsch, weil ich nächstes Jahr in Deutschland _ möchte. (studieren)|studieren|I learn German every evening because I'd like to study in Germany next year.|The infinitive comes before the modal verb at the end: studieren möchte.
+T|🤧|Meine Tochter bleibt heute im Bett, weil sie Fieber und Halsschmerzen _ .|hat|My daughter is staying in bed today because she has a fever and a sore throat.|sie → hat, at the end.
+R|🙋|Warum kommst du heute so spät zur Arbeit?|Weil der Bus heute Morgen nicht gekommen ist.|Weil der Bus ist heute Morgen nicht gekommen.|Weil heute Morgen der Bus nicht kommt ist.|Why are you so late for work today? → Because the bus didn't come this morning.|Even in the Perfekt, the helping verb (ist) goes to the very end.
+B|📖|She reads a lot in the evening because she has no TV.|Sie liest am Abend viel, weil sie keinen Fernseher hat.|hast haben|weil sends hat to the very end.
+B|🏝️|We're very happy because we have two weeks of holiday in August.|Wir sind sehr glücklich, weil wir im August zwei Wochen Urlaub haben.|hat seid|weil sends haben to the very end.
+S|weil|denn|_ ich keine Zeit habe/0;_ ich habe keine Zeit/1;_ das Essen kalt ist/0;_ das Essen ist kalt/1;_ sie heute arbeitet/0;_ sie arbeitet heute/1|Verb at the end → weil; verb in position 2 → denn.

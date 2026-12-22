@@ -1,0 +1,439 @@
+// A1.1 topics 7-12
+
+@topic a1-07
+lv: A1.1
+n: 7
+t: Artikel – Nominativ
+de: der, die, das und ein, eine
+en: Noun gender and the articles der, die, das, ein, eine
+ic: 📦
+rule: Every German noun has a gender: der (masculine), die (feminine) or das (neuter). Use ein/eine for something new and der/die/das for something known. In the plural the article is always die.
+row: der Mann – ein Mann | the man – a man (masculine)
+row: die Frau – eine Frau | the woman – a woman (feminine)
+row: das Kind – ein Kind | the child – a child (neuter)
+row: die Kinder – Kinder | the children – children (plural)
+row: Das ist ein Tisch. Der Tisch ist neu. | That is a table. The table is new.
+row: -ung, -heit, -keit, often -e → die | die Zeitung, die Lampe
+row: -chen, -lein → always das | das Mädchen, das Brötchen
+@set Der, die, das
+G|👨|_ Mann ist groß.|Der|Die|Das|The man is tall.|Mann is masculine: der Mann.
+G|👩|_ Frau heißt Anna.|Die|Der|Das|The woman is called Anna.|Frau is feminine: die Frau.
+G|👶|_ Kind spielt.|Das|Der|Die|The child is playing.|Kind is neuter: das Kind.
+G|🏠|_ Haus ist alt.|Das|Der|Die|The house is old.|Haus is neuter: das Haus.
+G|🪑|_ Stuhl ist bequem.|Der|Die|Das|The chair is comfortable.|Stuhl is masculine: der Stuhl.
+T|🐱|_ Katze schläft. (der, die or das?)|Die|The cat is sleeping.|Katze is feminine: die Katze.
+M|🐶=der Hund;🐱=die Katze;🐴=das Pferd;🐟=der Fisch;🐦=der Vogel|Learn every noun together with its article.
+S|der|die|Tisch/0;Lampe/1;Löffel/0;Tasche/1;Apfel/0;Blume/1|Many nouns ending in -e are feminine: die Lampe, die Tasche, die Blume.
+B|📚|The book is new.|Das Buch ist neu.|Der Die|Buch is neuter: das Buch.
+C|🚗|Das Auto ist rot.|Tippe den Artikel|Tap the article|Das|Auto|rot|The car is red.|Das is the article; Auto is a neuter noun.
+@set Ein oder eine
+G|🍎|Das ist _ Apfel aus Italien.|ein|eine|einen|That is an apple from Italy.|Apfel is masculine (der), so the indefinite article is ein.
+G|🍌|Das ist _ Banane für dich.|eine|ein|einer|That is a banana for you.|Banane is feminine (die), so: eine.
+G|🚲|Das ist _ Fahrrad für Tom.|ein|eine|einen|That is a bike for Tom.|Fahrrad is neuter (das), so: ein.
+G|👩‍🏫|Das ist _ Lehrerin aus Berlin.|eine|ein|der|That is a (female) teacher from Berlin.|Lehrerin is feminine: eine Lehrerin.
+G|🛏️|Hier im Zimmer steht _ Bett.|ein|eine|einen|Here in the room there is a bed.|Bett is neuter: das Bett → ein Bett.
+T|🍅|Der Käse – ein Käse. Die Tomate – _ Tomate.|eine|The cheese – a cheese. The tomato – a tomato.|die → eine; der and das → ein.
+R|🧑|Was ist das?|Das ist eine Uhr von Oma.|Das ist ein Uhr von Oma.|Das ist einen Uhr von Oma.|What is that? → That is a clock from grandma.|Uhr is feminine: eine Uhr.
+B|☕|That is a cup of tea.|Das ist eine Tasse Tee.|ein einen|Tasse is feminine: eine Tasse.
+S|ein|eine|Hund/0;Lampe/1;Buch/0;Tür/1;Auto/0;Jacke/1|der and das nouns take ein; die nouns take eine.
+M|🍞=das Brot;🥛=die Milch;🧀=der Käse;🍅=die Tomate;🥚=das Ei|Food words: always learn the article with the noun.
+@set Bekannt oder neu
+G|🐕|Im Garten ist ein Hund. _ Hund ist sehr süß.|Der|Das|Die|There is a dog in the garden. The dog is very cute.|First mention: ein. After that the dog is known: der.
+G|🏡|Wir haben ein Haus in Berlin. _ Haus ist groß.|Das|Die|Der|We have a house in Berlin. The house is big.|The house is now known, so use the definite article das.
+G|👧|Heute Nachmittag spielt _ Mädchen allein im Park.|ein|eine|einen|This afternoon a girl is playing alone in the park.|Mädchen ends in -chen, so it is neuter: ein Mädchen.
+G|📱|Wo ist _ Handy? Ich finde es heute nicht.|das|der|die|Where is the phone? I can't find it today.|Handy is neuter: das Handy (es = it).
+G|🌹|Im Garten wächst eine Blume. _ Blume ist rot.|Die|Das|Der|A flower grows in the garden. The flower is red.|The flower is now known → definite article die.
+T|🍰|Das ist ein Kuchen. _ Kuchen ist lecker. (the)|Der|That is a cake. The cake is tasty.|Kuchen is masculine; a known thing → der.
+T|📰|Auf dem Tisch liegt _ Zeitung von heute. (a)|eine|There is a newspaper from today on the table.|Words ending in -ung are feminine: eine Zeitung.
+C|👨‍⚕️|Der Arzt in unserer Praxis ist sehr nett.|Tippe das Nomen|Tap the noun|Arzt|Der|nett|The doctor in our practice is very nice.|Nouns always start with a capital letter: der Arzt.
+B|🐈|There is a cat in the garden. The cat is small.|Da ist eine Katze im Garten. Die Katze ist klein.|ein Der|New thing: eine Katze. Known thing: die Katze.
+S|das|die|Mädchen/0;Zeitung/1;Brötchen/0;Wohnung/1;Kätzchen/0;Rechnung/1|-chen nouns are always das; -ung nouns are always die.
+@set Personen und Dinge
+G|🧔|_ Vater von Lisa ist Koch und arbeitet in einem Restaurant.|Der|Die|Das|Lisa's father is a cook and works in a restaurant.|Male people are masculine: der Vater.
+G|👵|_ Oma wohnt in Berlin, aber sie kommt oft zu uns.|Die|Der|Das|Grandma lives in Berlin, but she often comes to us.|Female people are feminine: die Oma.
+G|🔑|Der Schlüssel ist weg. Wo ist _ denn? Ich brauche ihn.|er|sie|es|The key is gone. Where is it? I need it.|der Schlüssel → er. German it depends on the gender.
+G|🌙|_ Mond ist heute Nacht sehr hell und ganz rund.|Der|Die|Das|The moon is very bright and completely round tonight.|Mond is masculine in German: der Mond.
+G|☀️|_ Sonne scheint heute, und wir gehen in den Park.|Die|Der|Das|The sun is shining today, and we're going to the park.|Sonne is feminine in German: die Sonne.
+R|👨‍🍳|Wer ist der Mann in der Küche?|Das ist ein Koch aus Italien.|Das ist eine Koch aus Italien.|Das ist einer Koch aus Italien.|Who is the man in the kitchen? → That is a cook from Italy.|Koch is masculine: ein Koch.
+T|🧑‍🎓|Das ist _ Student. Er kommt aus Spanien und lernt Deutsch. (a)|ein|That is a student. He comes from Spain and is learning German.|Student is masculine: ein Student.
+T|💡|Die Lampe im Wohnzimmer ist neu. _ ist sehr schön. (it)|Sie|The lamp in the living room is new. It is very beautiful.|die Lampe → sie. German it follows the gender.
+B|🧑‍💼|The man is a teacher and the woman is a doctor.|Der Mann ist Lehrer und die Frau ist Ärztin.|Das ein|Jobs after sein usually have no article: Der Mann ist Lehrer.
+M|👨=der Mann;👩=die Frau;👦=der Junge;👧=das Mädchen;👶=das Baby|Careful: das Mädchen is neuter because of -chen.
+@set Schwierige Artikel
+G|🧈|_ Butter ist im Kühlschrank, aber die Milch steht noch auf dem Tisch.|Die|Der|Das|The butter is in the fridge, but the milk is still on the table.|Butter is feminine in German: die Butter.
+G|🚪|_ Tür ist offen, und es ist sehr kalt hier im Zimmer.|Die|Der|Das|The door is open, and it is very cold here in the room.|Tür is feminine: die Tür.
+G|👥|_ Kinder spielen im Park, denn heute ist das Wetter schön.|Die|Der|Das|The children are playing in the park, because the weather is nice today.|In the plural the article is always die.
+G|🥄|_ Löffel ist schmutzig, aber die Gabel und das Messer sind sauber.|Der|Die|Das|The spoon is dirty, but the fork and the knife are clean.|Löffel is masculine: der Löffel.
+G|🔪|Das ist _ Messer aus der Küche, aber es ist leider nicht scharf.|ein|eine|einen|That is a knife from the kitchen, but unfortunately it isn't sharp.|Messer is neuter: das Messer → ein Messer.
+T|🏢|_ Wohnung ist teuer, aber sie ist groß und hell. (the)|Die|The apartment is expensive, but it is big and bright.|-ung nouns are always feminine: die Wohnung.
+T|🖊️|Das ist _ Kuli. Er ist blau und schreibt sehr gut. (a)|ein|That is a pen. It is blue and writes very well.|Kuli is masculine (er): ein Kuli.
+R|👩|Ist das da auf dem Schreibtisch ein Computer?|Ja, das ist ein Computer, und er ist ganz neu.|Ja, das ist eine Computer, und er ist ganz neu.|Ja, das ist einen Computer, und er ist ganz neu.|Is that a computer on the desk? → Yes, that is a computer, and it's brand new.|Computer is masculine: ein Computer (Nominativ).
+B|🍽️|The plate and the cup are here, but the spoon is gone.|Der Teller und die Tasse sind hier, aber der Löffel ist weg.|das ein|Teller and Löffel are masculine (der), Tasse is feminine (die).
+S|der|das|Tisch/0;Bett/1;Schrank/0;Sofa/1;Teppich/0;Regal/1|Furniture: der Tisch, der Schrank, der Teppich; das Bett, das Sofa, das Regal.
+
+@topic a1-08
+lv: A1.1
+n: 8
+t: Negation
+de: nicht und kein
+en: Saying no with nicht and kein
+ic: 🚫
+rule: Use kein for nouns with ein/eine or with no article: kein, keine (feminine and plural), keinen (masculine Akkusativ). Use nicht for everything else: verbs, adjectives, names, places and nouns with der/die/das or mein.
+row: Das ist ein Hund. → Das ist kein Hund. | That is not a dog.
+row: Ich habe eine Katze. → Ich habe keine Katze. | I have no cat.
+row: Ich habe Zeit. → Ich habe keine Zeit. | I have no time.
+row: Ich habe einen Bruder. → Ich habe keinen Bruder. | I have no brother. (Akkusativ)
+row: Ich komme nicht. | I'm not coming. (verb → nicht at the end)
+row: Das Essen ist nicht gut. | The food is not good. (nicht before the adjective)
+row: Ich wohne nicht in Berlin. | I don't live in Berlin. (nicht before the place)
+row: Das ist nicht mein Auto. | That is not my car.
+@set Kein oder nicht?
+G|🐶|Das ist _ Katze, das ist ein Hund.|keine|nicht|kein|That is not a cat, that is a dog.|Katze is feminine: eine Katze → keine Katze.
+G|😴|Ich bin _ müde.|nicht|kein|keine|I am not tired.|müde is an adjective, so use nicht.
+G|🚗|Das ist _ Auto.|kein|keine|nicht|That is not a car.|Auto is neuter: ein Auto → kein Auto.
+G|🏃|Er kommt heute _ .|nicht|kein|keine|He isn't coming today.|To negate a verb use nicht.
+G|🍕|Das ist _ Pizza.|keine|kein|nicht|That is not a pizza.|eine Pizza → keine Pizza.
+T|🥶|Es ist _ kalt. (not)|nicht|It is not cold.|Adjectives are negated with nicht.
+S|kein / keine|nicht|ein Hund/0;eine Frau/0;müde/1;schnell/1;eine Tasche/0;schlafen/1|Nouns with ein/eine → kein/keine. Adjectives and verbs → nicht.
+B|☕|That is not coffee.|Das ist kein Kaffee.|nicht keine|A noun without an article is negated with kein.
+R|🧑|Bist du müde?|Nein, ich bin nicht müde.|Nein, ich bin kein müde.|Nein, ich bin keine müde.|Are you tired? → No, I'm not tired.|müde is an adjective → nicht.
+C|🏙️|Ich wohne nicht in Berlin.|Tippe die Negation|Tap the negation|nicht|wohne|Berlin|I don't live in Berlin.|nicht stands before the place: nicht in Berlin.
+@set Kein, keine, keinen
+G|👨‍👩‍👧|Ich habe leider _ Bruder, nur eine Schwester.|keinen|kein|keine|Unfortunately I have no brother, only a sister.|haben takes the Akkusativ: masculine nouns take keinen.
+G|⏰|Ich habe heute _ Zeit für dich.|keine|kein|nicht|I have no time for you today.|Zeit is feminine: keine Zeit.
+G|🧒|Meine Frau und ich haben _ Kinder.|keine|kein|keinen|My wife and I have no children.|The plural always uses keine.
+G|🐟|Mein Bruder isst _ Fisch und kein Fleisch.|keinen|keine|nicht|My brother eats no fish and no meat.|Fisch is masculine and the object (Akkusativ) → keinen.
+G|💶|Sie hat heute _ Geld dabei.|kein|keine|keinen|She has no money with her today.|Geld is neuter: kein Geld.
+T|🍞|Wir haben kein Brot und _ Milch. (no)|keine|We have no bread and no milk.|Milch is feminine: keine Milch.
+T|🚙|Ich habe _ Auto, ich fahre Fahrrad. (no)|kein|I have no car, I ride a bike.|Auto is neuter: ein Auto → kein Auto.
+M|🐶=kein Hund;🐱=keine Katze;🐦=kein Vogel;🐭=keine Maus|kein for der and das nouns, keine for die nouns (Nominativ).
+B|🙅‍♀️|I have no sister and no brother.|Ich habe keine Schwester und keinen Bruder.|kein nicht|keine Schwester (feminine), keinen Bruder (masculine Akkusativ).
+R|🛒|Hast du einen Stift für mich?|Nein, leider habe ich keinen Stift.|Nein, leider habe ich kein Stift.|Nein, leider habe ich nicht Stift.|Do you have a pen for me? → No, unfortunately I don't have a pen.|einen becomes keinen.
+@set Wo steht nicht?
+B|🏠|I don't live in Munich, I live in Berlin.|Ich wohne nicht in München, ich wohne in Berlin.|kein keine|nicht goes before the place.
+B|🍷|I'm not drinking the wine today, I'm drinking water.|Ich trinke den Wein heute nicht, ich trinke Wasser.|kein keinen|With a definite article (den Wein), nicht goes at the end.
+G|🎬|Der Film im Kino ist leider _ sehr gut.|nicht|kein|keine|Unfortunately the film at the cinema is not very good.|nicht stands before the adjective.
+G|📞|Ich kenne den Mann an der Tür _ .|nicht|kein|keinen|I don't know the man at the door.|den Mann has a definite article, so use nicht at the end.
+G|🧑|Das ist _ mein Handy, meins ist schwarz.|nicht|kein|keine|That's not my phone, mine is black.|Before mein, dein and so on use nicht, not kein.
+G|🇩🇪|Ich komme _ aus Deutschland, sondern aus Österreich.|nicht|kein|keine|I don't come from Germany, but from Austria.|nicht goes before the place: nicht aus Deutschland.
+T|🍳|Ich koche heute Abend _ . (not)|nicht|I'm not cooking this evening.|To negate the whole verb, nicht goes at the end.
+C|👨|Peter arbeitet heute nicht, denn er ist krank.|Tippe die Negation|Tap the negation|nicht|heute|arbeitet|Peter isn't working today, because he is ill.|nicht negates the verb and stands at the end of the clause.
+R|🧑‍🦱|Heißt du Tom?|Nein, ich heiße nicht Tom, ich heiße Tim.|Nein, ich heiße kein Tom, ich heiße Tim.|Nein, ich heiße keine Tom, ich heiße Tim.|Are you called Tom? → No, I'm not called Tom, I'm called Tim.|Names are negated with nicht.
+S|nicht am Ende|nicht vor Adjektiv/Ort|Ich schlafe nicht./0;Ich bin nicht krank./1;Ich komme nicht./0;Ich wohne nicht hier./1;Ich arbeite nicht./0;Das ist nicht gut./1|nicht goes at the end for a verb, but before an adjective or a place.
+@set Nein sagen
+R|🍎|Möchtest du einen Apfel?|Nein danke, ich möchte heute keinen Apfel.|Nein danke, ich möchte heute nicht Apfel.|Nein danke, ich möchte heute kein Apfel.|Would you like an apple? → No thanks, I don't want an apple today.|einen Apfel (Akkusativ) → keinen Apfel.
+G|🐕|Hast du einen Hund? – Nein, ich habe _ Hund, aber eine Katze.|keinen|kein|nicht|Do you have a dog? – No, I don't have a dog, but a cat.|einen Hund → keinen Hund.
+G|🏖️|Hast du im Sommer Urlaub? – Nein, ich habe leider _ Urlaub.|keinen|keine|nicht|Do you have a holiday in summer? – No, unfortunately I have no holiday.|Urlaub is masculine (der Urlaub) → keinen Urlaub.
+G|🤒|Ist deine Schwester krank? – Nein, sie ist _ krank, nur müde.|nicht|kein|keine|Is your sister ill? – No, she isn't ill, just tired.|krank is an adjective → nicht.
+G|🎸|Spielst du Gitarre? – Nein, ich spiele _ Gitarre, aber Klavier.|keine|kein|keinen|Do you play guitar? – No, I don't play guitar, but piano.|Gitarre is feminine → keine Gitarre.
+G|🧂|Ist hier noch Salz? – Nein, hier ist _ Salz.|kein|keine|nicht|Is there any salt left here? – No, there's no salt here.|Salz has no article → kein; Salz is neuter.
+T|🍺|Trinkst du am Abend Bier? – Nein, ich trinke _ Bier. (no)|kein|Do you drink beer in the evening? – No, I don't drink beer.|A noun without an article is negated with kein; Bier is neuter.
+T|👓|Ist das deine Brille? – Nein, das ist _ meine Brille.|nicht|Are those your glasses? – No, those aren't my glasses.|Before a possessive (meine) use nicht.
+B|🚌|The bus isn't coming today, so we're going on foot.|Der Bus kommt heute nicht, also gehen wir zu Fuß.|kein keinen|Negate the verb with nicht at the end of the clause.
+S|kein|keine|Hund/0;Zeit/1;Geld/0;Kinder/1;Auto/0;Lust/1|kein for der and das nouns, keine for die nouns and the plural.
+@set Alles gemischt
+G|🌧️|Heute scheint die Sonne _ , und es regnet den ganzen Tag.|nicht|kein|keine|The sun isn't shining today, and it's raining all day.|The verb is negated, so nicht goes at the end of the clause.
+G|🥛|Im Kühlschrank ist _ Milch mehr, wir müssen heute einkaufen gehen.|keine|nicht|kein|There's no more milk in the fridge, we have to go shopping today.|keine … mehr = no more; Milch is feminine.
+G|🧑‍🍳|Mein Vater ist _ Koch, er ist Arzt und arbeitet im Krankenhaus.|kein|keine|keinen|My father isn't a cook, he's a doctor and works in the hospital.|Koch is masculine Nominativ (after sein) → kein.
+G|📖|Ich lese das Buch _ , denn es ist mir zu langweilig.|nicht|kein|keines|I'm not reading the book, because it's too boring for me.|das Buch has a definite article → nicht at the end of the clause.
+G|👟|Er hat _ Schuhe für den Sport, also kauft er heute neue.|keine|kein|keinen|He has no shoes for sport, so he's buying new ones today.|Plural → keine.
+T|📺|Wir sehen heute Abend _ fern, wir spielen lieber zusammen Karten. (not)|nicht|We're not watching TV this evening, we'd rather play cards together.|With separable verbs nicht stands before the prefix (fern).
+T|🍬|Die Kinder essen _ Süßigkeiten, denn sie sind schlecht für die Zähne. (no)|keine|The children don't eat sweets, because they are bad for their teeth.|Plural nouns without an article → keine.
+B|🧑‍🤝‍🧑|We have no time today and no money for the cinema.|Wir haben heute keine Zeit und kein Geld für das Kino.|nicht keinen|keine Zeit (feminine), kein Geld (neuter).
+C|🐈|Das ist nicht unsere Katze, unsere Katze ist schwarz und klein.|Tippe die Negation|Tap the negation|nicht|unsere|Katze|That is not our cat, our cat is black and small.|Before a possessive (unsere) use nicht, not kein.
+R|☎️|Kommst du morgen zu meiner Party?|Nein, ich komme morgen nicht, ich muss arbeiten.|Nein, ich komme morgen kein, ich muss arbeiten.|Nein, ich komme keine morgen, ich muss arbeiten.|Are you coming to my party tomorrow? → No, I'm not coming tomorrow, I have to work.|Negating the verb → nicht at the end of the clause.
+
+@topic a1-09
+lv: A1.1
+n: 9
+t: Pluralbildung
+de: Ein Hund, zwei Hunde
+en: Singular and plural nouns
+ic: 👥
+rule: In the plural the article is always die. German plurals have different endings: -e, -er, -n/-en, -s or no ending, and many add an umlaut (a → ä). Always learn a noun with its plural.
+row: der Tisch → die Tische | -e
+row: der Stuhl → die Stühle | -e + umlaut
+row: das Kind → die Kinder | -er
+row: das Buch → die Bücher | -er + umlaut
+row: die Lampe → die Lampen | -n (most feminine nouns)
+row: die Frau → die Frauen | -en
+row: das Auto → die Autos | -s (words ending in -o, -y, foreign words)
+row: der Lehrer → die Lehrer | no change (-er, -el, -chen)
+row: die Mutter → die Mütter | only umlaut
+row: ein Hund → zwei Hunde | one dog → two dogs
+@set Plural mit die
+G|🧒|Das Kind spielt. _ Kinder spielen.|Die|Das|Der|The child plays. The children play.|The plural article is always die.
+G|🚗|ein Auto, zwei _|Autos|Auten|Autoe|one car, two cars|Words ending in -o take -s: Autos.
+G|🐕|ein Hund, drei _|Hunde|Hunden|Hunds|one dog, three dogs|Hund → Hunde (-e).
+G|🌸|eine Blume, viele _|Blumen|Blumes|Blumer|one flower, many flowers|Feminine nouns ending in -e add -n.
+T|📕|ein Buch, zwei _|Bücher|one book, two books|Buch → Bücher (-er + umlaut).
+T|🍎|ein Apfel, fünf _|Äpfel|one apple, five apples|Apfel → Äpfel: only an umlaut, no ending.
+M|👫=die Kinder;🐕=die Hunde;🚗=die Autos;🌸=die Blumen;📕=die Bücher|In the plural every noun takes die.
+S|-n / -en|-e|Lampe/0;Tisch/1;Frau/0;Hund/1;Tasche/0;Brief/1|Feminine nouns usually take -(e)n; many masculine nouns take -e.
+B|🐱|The cats are sleeping.|Die Katzen schlafen.|Der Katze|Katze → Katzen; the plural article is die.
+R|🧑|Wie viele Kinder hast du?|Ich habe zwei Kinder.|Ich habe zwei Kind.|Ich habe zwei Kinds.|How many children do you have? → I have two children.|Kind → Kinder (-er).
+@set Die Endungen -e und -er
+T|🍽️|In der Küche stehen zwei _ . (Tisch)|Tische|There are two tables in the kitchen.|Tisch → Tische (-e).
+T|🏠|In der Straße sind viele _ . (Haus)|Häuser|There are many houses in the street.|Haus → Häuser (-er + umlaut).
+T|👨|Drei _ warten an der Tür. (Mann)|Männer|Three men are waiting at the door.|Mann → Männer (-er + umlaut).
+G|🪑|Wir brauchen vier _ für den Tisch.|Stühle|Stuhle|Stühlen|We need four chairs for the table.|Stuhl → Stühle (-e + umlaut).
+G|🍷|Ich hole zwei _ aus der Küche.|Gläser|Glase|Glasen|I'm getting two glasses from the kitchen.|Glas → Gläser (-er + umlaut).
+G|🍞|Ich kaufe drei _ beim Bäcker.|Brote|Bröter|Broten|I'm buying three loaves at the baker's.|Brot → Brote (-e).
+G|👗|Anna hat viele _ im Schrank.|Kleider|Kleide|Kleiden|Anna has a lot of dresses in the wardrobe.|Kleid → Kleider (-er).
+S|-e|-er|Tag/0;Kind/1;Freund/0;Bild/1;Schuh/0;Ei/1|Tage, Freunde, Schuhe take -e; Kinder, Bilder, Eier take -er.
+B|🏘️|The houses in our street are big.|Die Häuser in unserer Straße sind groß.|Das Hauses ist|Haus → Häuser; plural verb sind.
+C|🧒|Die Kinder spielen heute im Garten.|Tippe das Nomen im Plural|Tap the plural noun|Kinder|Garten|spielen|The children are playing in the garden today.|Kinder is the plural of Kind (-er).
+@set Die Endungen -n, -en, -s
+G|👩|Im Büro arbeiten zwei _ und ein Mann.|Frauen|Fraus|Frauer|Two women and a man work in the office.|Feminine nouns not ending in -e add -en.
+G|🚪|Unsere Wohnung hat drei _ und zwei Fenster.|Türen|Türe|Türs|Our apartment has three doors and two windows.|Tür → Türen (-en).
+G|📸|Im Urlaub macht Lisa viele _ am Strand.|Fotos|Foten|Fotoe|On holiday Lisa takes lots of photos on the beach.|Words ending in -o take -s.
+G|🏨|In unserer Stadt gibt es nur zwei _ .|Hotels|Hotele|Hoteln|There are only two hotels in our town.|Foreign words like Hotel take -s.
+T|👩‍🎓|In meinem Kurs sind zehn _ . (Studentin)|Studentinnen|There are ten female students in my course.|-in becomes -innen in the plural.
+T|🍌|Im Supermarkt kaufe ich heute sechs _ . (Banane)|Bananen|Today I'm buying six bananas at the supermarket.|Feminine nouns ending in -e add -n.
+S|-s|-n / -en|Handy/0;Zeitung/1;Kino/0;Uhr/1;Baby/0;Schwester/1|Words ending in -o or -y take -s; feminine nouns usually take -(e)n.
+M|📱=die Handys;🏨=die Hotels;👩=die Frauen;🚪=die Türen;⏰=die Uhren|-s for foreign words, -(e)n for most feminine nouns.
+B|📲|The phones in the shop are very expensive.|Die Handys im Laden sind sehr teuer.|Handyen ist|Handy → Handys (-s).
+R|🧑‍🍳|Was kaufst du für die Suppe?|Ich kaufe drei Tomaten und zwei Zwiebeln.|Ich kaufe drei Tomate und zwei Zwiebeln.|Ich kaufe drei Tomatens und zwei Zwiebeln.|What are you buying for the soup? → I'm buying three tomatoes and two onions.|Tomate → Tomaten (-n).
+@set Ohne Endung oder nur Umlaut
+G|👨‍🏫|An unserer Schule arbeiten viele _ , und alle sind nett.|Lehrer|Lehrers|Lehreren|Many teachers work at our school, and they are all nice.|Masculine nouns ending in -er often don't change: die Lehrer.
+G|👩‍👧|Vor der Schule warten zwei _ mit ihren Kindern.|Mütter|Mutteren|Mutters|Two mothers are waiting with their children in front of the school.|Mutter → Mütter (only umlaut).
+G|🧳|Wir fahren in den Urlaub und brauchen zwei große _ .|Koffer|Koffers|Köffer|We're going on holiday and need two big suitcases.|Koffer stays Koffer in the plural.
+G|🧑‍🤝‍🧑|Ich habe drei _ , aber leider keine Schwester.|Brüder|Bruders|Brudern|I have three brothers, but unfortunately no sister.|Bruder → Brüder (only umlaut).
+T|🔑|Ich habe zwei _ für die Wohnung und das Auto. (Schlüssel)|Schlüssel|I have two keys for the apartment and the car.|Nouns ending in -el often stay the same in the plural.
+T|👧|Im Park spielen zwei _ mit einem Ball. (Mädchen)|Mädchen|Two girls are playing with a ball in the park.|-chen nouns never change in the plural.
+S|keine Änderung|nur Umlaut|Lehrer/0;Vater/1;Zimmer/0;Tochter/1;Fenster/0;Garten/1|Lehrer, Zimmer, Fenster stay the same; Väter, Töchter, Gärten only add an umlaut.
+B|🛏️|The rooms in our new apartment are small but bright.|Die Zimmer in unserer neuen Wohnung sind klein, aber hell.|Zimmers ist|Zimmer stays Zimmer; only the article changes to die.
+C|👨‍👧|Die Väter warten jeden Tag um drei Uhr vor der Schule.|Tippe das Nomen im Plural|Tap the plural noun|Väter|Schule|warten|The fathers wait in front of the school every day at three o'clock.|Vater → Väter (only umlaut).
+R|🧑|Hast du eigentlich Geschwister?|Ja, ich habe zwei Schwestern und einen Bruder.|Ja, ich habe zwei Schwester und einen Bruder.|Ja, ich habe zwei Schwesters und einen Bruder.|Do you actually have siblings? → Yes, I have two sisters and a brother.|Schwester → Schwestern (-n).
+@set Gemischte Plurale
+G|👶|Die _ schlafen schon, also sprechen wir jetzt bitte ganz leise.|Babys|Baby|Babies|The babies are already asleep, so let's speak very quietly now.|Baby → Babys: German uses -s, not -ies.
+G|🧑‍🤝‍🧑|Meine _ kommen heute Abend, und wir kochen zusammen Spaghetti.|Freunde|Freund|Freunden|My friends are coming this evening, and we're cooking spaghetti together.|Freund → Freunde (-e).
+G|🗓️|Eine Woche hat sieben _ , und am Wochenende habe ich frei.|Tage|Tag|Tagen|A week has seven days, and I'm free at the weekend.|Tag → Tage (-e).
+G|📰|Mein Opa liest jeden Morgen zwei _ und trinkt dabei Kaffee.|Zeitungen|Zeitung|Zeitungs|My grandpa reads two newspapers every morning while drinking coffee.|-ung nouns always add -en.
+T|🥚|Für den Kuchen brauche ich zehn _ und etwas Milch. (Ei)|Eier|For the cake I need ten eggs and some milk.|Ei → Eier (-er).
+T|🐭|Die Katze sitzt im Garten und sieht drei kleine _ . (Maus)|Mäuse|The cat is sitting in the garden and sees three little mice.|Maus → Mäuse (-e + umlaut).
+B|👫|The women and the men are waiting in the garden for the children.|Die Frauen und die Männer warten im Garten auf die Kinder.|Frau Mann|Frau → Frauen, Mann → Männer; plural article die.
+S|Singular|Plural|der Stuhl/0;die Stühle/1;das Zimmer/0;die Zimmer/1;die Lampe/0;die Lampen/1|The article and the ending show the plural: das Zimmer → die Zimmer.
+R|🛍️|Wie viele Äpfel möchten Sie?|Ich möchte vier Äpfel und zwei Bananen, bitte.|Ich möchte vier Apfel und zwei Bananen, bitte.|Ich möchte vier Äpfeln und zwei Bananen, bitte.|How many apples would you like? → I'd like four apples and two bananas, please.|Apfel → Äpfel (only umlaut).
+M|👟=die Schuhe;🧦=die Socken;👖=die Hosen;🧤=die Handschuhe|Clothes in the plural: the article is always die.
+
+@topic a1-10
+lv: A1.1
+n: 10
+t: Possessivartikel
+de: mein, dein, sein, ihr, unser
+en: Saying who something belongs to
+ic: 🔑
+rule: Possessive articles show who something belongs to. They work like ein: mein for der and das nouns, meine for die nouns and the plural. In the Akkusativ, masculine nouns add -en: meinen.
+row: ich → mein / meine | my
+row: du → dein / deine | your (informal)
+row: er / es → sein / seine | his / its
+row: sie → ihr / ihre | her
+row: wir → unser / unsere | our
+row: ihr → euer / eure | your (plural)
+row: sie → ihr / ihre · Sie → Ihr / Ihre | their · your (formal)
+row: mein Vater, meine Mutter, mein Kind | my father, my mother, my child
+row: meine Eltern | my parents (plural → -e)
+row: Ich sehe meinen Bruder. | I see my brother. (Akkusativ der → -en)
+@set Mein und dein
+G|👨|Das ist _ Vater.|mein|meine|meinen|That is my father.|Vater is masculine → mein (no ending).
+G|👩|Das ist _ Mutter.|meine|mein|meinen|That is my mother.|Mutter is feminine → meine.
+G|👶|Das ist _ Kind.|mein|meine|meinen|That is my child.|Kind is neuter → mein (no ending).
+G|🐶|Ist das _ Hund, Tom?|dein|deine|deinen|Is that your dog, Tom?|Talking to Tom (du) → dein; Hund is masculine.
+G|👫|Das sind _ Eltern.|meine|mein|meinen|These are my parents.|Plural → meine.
+T|🏠|Das ist _ Haus. (my)|mein|That is my house.|Haus is neuter → mein.
+T|📕|Ist das _ Buch? (your, du)|dein|Is that your book?|du → dein; Buch is neuter, so no ending.
+M|🧔=mein Opa;👵=meine Oma;👦=mein Sohn;👧=meine Tochter;👨‍👩‍👧=meine Familie|Feminine nouns add -e: meine Oma, meine Tochter.
+B|👭|That is my sister.|Das ist meine Schwester.|mein meinen|Schwester is feminine → meine.
+R|🧑|Wer ist das?|Das ist mein Bruder.|Das ist meine Bruder.|Das ist meinen Bruder.|Who is that? → That is my brother.|Bruder is masculine → mein Bruder.
+@set Sein und ihr
+G|👦|Tom hat einen Hund. _ Hund heißt Bello.|Sein|Ihr|Seine|Tom has a dog. His dog is called Bello.|Tom is male → sein.
+G|👧|Anna hat eine Katze. _ Katze ist weiß.|Ihre|Seine|Ihr|Anna has a cat. Her cat is white.|Anna → ihr; Katze is feminine → ihre.
+G|👨|Peter wohnt in Köln. _ Wohnung ist klein.|Seine|Sein|Ihre|Peter lives in Cologne. His apartment is small.|Peter → sein; Wohnung is feminine → seine.
+G|👩|Lisa fährt jeden Tag _ Auto.|ihr|ihre|ihren|Lisa drives her car every day.|Auto is neuter → ihr (no ending).
+G|👩‍🦰|Maria und _ Mann wohnen in Wien.|ihr|ihre|ihrer|Maria and her husband live in Vienna.|Maria → ihr; Mann is masculine → no ending.
+T|👦|Max und _ Schwester spielen. (his)|seine|Max and his sister are playing.|Max → sein; Schwester is feminine → seine.
+T|👩|Sabine und _ Bruder kochen. (her)|ihr|Sabine and her brother are cooking.|Sabine → ihr; Bruder is masculine → no ending.
+S|sein / seine|ihr / ihre|Tom/0;Anna/1;der Vater/0;die Mutter/1;Herr Meier/0;Frau Meier/1|A male owner → sein; a female owner → ihr.
+B|👴|His grandpa is old and very nice.|Sein Opa ist alt und sehr nett.|Seine Ihr|Opa is masculine → sein without ending.
+C|👩‍👦|Frau Schmidt sucht ihre Tasche.|Tippe den Possessivartikel|Tap the possessive article|ihre|sucht|Tasche|Mrs Schmidt is looking for her bag.|Frau Schmidt → ihr; Tasche is feminine → ihre.
+@set Unser, euer, Ihr
+G|🏡|Wir haben ein Haus. _ Haus ist groß und hell.|Unser|Unsere|Unseren|We have a house. Our house is big and bright.|wir → unser; Haus is neuter → no ending.
+G|👨‍👩‍👧‍👦|Wir sind Familie Klein, und das sind _ Kinder.|unsere|unser|unseren|We are the Klein family, and these are our children.|Plural → unsere.
+G|🧑‍🤝‍🧑|Kinder, wo ist denn _ Lehrerin heute Morgen?|eure|euer|euren|Children, where is your teacher this morning?|ihr → euer; feminine → eure (euer drops its e).
+G|👔|Herr Braun, ist das _ Mantel an der Tür?|Ihr|Ihre|Ihren|Mr Braun, is that your coat by the door?|Formal Sie → Ihr with a capital I; Mantel is masculine.
+G|🐕|Ihr habt einen Hund. Wie heißt _ Hund denn?|euer|eure|eurer|You have a dog. What's your dog called?|ihr → euer; Hund is masculine.
+T|🏫|Wir gehen jeden Tag gern in _ Schule. (our)|unsere|We like going to our school every day.|wir → unser; Schule is feminine → unsere.
+T|📄|Frau Weber, ist das hier _ Pass? (your, formal)|Ihr|Mrs Weber, is this your passport?|Formal Sie → Ihr with a capital I.
+R|👮|Wie ist Ihr Name, bitte?|Mein Name ist Anna Klein.|Ihr Name ist Anna Klein.|Meine Name ist Anna Klein.|What is your name, please? → My name is Anna Klein.|Answer Ihr (your) with mein (my); Name is masculine.
+B|🏙️|Our city is small but very beautiful.|Unsere Stadt ist klein, aber sehr schön.|Unser Eure|Stadt is feminine → unsere.
+M|🙋=mein;🫵=dein;👨=sein;👩=ihr;👨‍👩‍👧=unser|ich → mein, du → dein, er → sein, sie → ihr, wir → unser.
+@set Mit oder ohne -e?
+G|👟|Wo sind _ Schuhe? Wir müssen jetzt gehen. (du)|deine|dein|deinen|Where are your shoes? We have to go now.|Plural → deine.
+G|🚲|_ Fahrrad ist kaputt, also nehme ich heute den Bus. (ich)|Mein|Meine|Meinen|My bike is broken, so I'm taking the bus today.|Fahrrad is neuter → mein.
+G|🎒|_ Tasche ist sehr schwer, denn er hat viele Bücher. (er)|Seine|Sein|Seinen|His bag is very heavy, because he has a lot of books.|Tasche is feminine → seine.
+G|💻|_ Computer ist neu und sehr schnell. (sie, she)|Ihr|Ihre|Ihren|Her computer is new and very fast.|Computer is masculine → ihr (no ending).
+G|👨‍👩‍👦|Wo wohnen _ Großeltern? In Berlin oder in Hamburg? (ihr)|eure|euer|euren|Where do your grandparents live? In Berlin or in Hamburg?|Plural → eure.
+T|🐈|_ Katze heißt Mimi und schläft gern auf dem Sofa. (my)|Meine|My cat is called Mimi and likes sleeping on the sofa.|Katze is feminine → meine.
+T|📱|Wo ist _ Handy? Ich kann es nicht finden. (your, du)|dein|Where is your phone? I can't find it.|Handy is neuter → dein.
+S|mein|meine|Vater/0;Mutter/1;Auto/0;Eltern/1;Bruder/0;Freundin/1|der and das nouns → mein; die nouns and the plural → meine.
+B|👓|Where are my glasses? I can't see anything.|Wo ist meine Brille? Ich kann nichts sehen.|mein sind|Brille is singular and feminine in German → meine.
+C|🧑|Unser Lehrer ist sehr nett und hilft uns immer.|Tippe den Possessivartikel|Tap the possessive article|Unser|Lehrer|nett|Our teacher is very nice and always helps us.|Lehrer is masculine → unser without ending.
+@set Possessiv im Akkusativ
+G|🔑|Ich suche _ Schlüssel, denn ich muss jetzt zur Arbeit gehen.|meinen|mein|meine|I'm looking for my key, because I have to go to work now.|Akkusativ: masculine adds -en → meinen.
+G|👨‍👦|Er besucht am Sonntag _ Vater, und sie trinken zusammen Kaffee.|seinen|sein|seine|He visits his father on Sunday, and they drink coffee together.|Akkusativ masculine → seinen.
+G|🚗|Wir verkaufen _ Auto, denn es ist alt und oft kaputt.|unser|unseren|unsere|We're selling our car, because it is old and often broken.|Neuter doesn't change in the Akkusativ → unser.
+G|🧥|Es ist sehr kalt draußen. Hast du _ Jacke dabei?|deine|deinen|dein|It's very cold outside. Do you have your jacket with you?|Feminine doesn't change in the Akkusativ → deine.
+G|👩‍❤️‍👨|Sie liebt _ Mann, und sie wohnen seit zehn Jahren zusammen.|ihren|ihr|ihre|She loves her husband, and they have lived together for ten years.|Akkusativ masculine → ihren.
+T|🍏|Ich esse jetzt _ Apfel, denn ich habe großen Hunger. (my)|meinen|I'm eating my apple now, because I'm very hungry.|Apfel is masculine; Akkusativ → meinen.
+T|🧔|Herr Müller sucht _ Pass, denn er fliegt morgen nach Rom. (his)|seinen|Mr Müller is looking for his passport, because he's flying to Rome tomorrow.|Pass is masculine; Akkusativ → seinen.
+R|☎️|Wen rufst du heute Abend an?|Ich rufe meinen Bruder an, er hat Geburtstag.|Ich rufe mein Bruder an, er hat Geburtstag.|Ich rufe meine Bruder an, er hat Geburtstag.|Who are you calling this evening? → I'm calling my brother, it's his birthday.|Akkusativ masculine → meinen Bruder.
+B|🐕|I see your dog in the garden, but where is your cat?|Ich sehe deinen Hund im Garten, aber wo ist deine Katze?|dein deinem|Hund is masculine; Akkusativ → deinen. Katze is feminine → deine.
+S|Nominativ|Akkusativ|Mein Bruder schläft./0;Ich sehe meinen Bruder./1;Unser Lehrer kommt./0;Wir fragen unseren Lehrer./1;Sein Vater kocht./0;Er ruft seinen Vater an./1|The masculine ending -en shows the Akkusativ: meinen, unseren, seinen.
+
+@topic a1-11
+lv: A1.1
+n: 11
+t: Akkusativ
+de: den, die, das und einen, eine, ein
+en: The direct object: den, die, das; einen, eine, ein
+ic: 🎯
+rule: The Akkusativ is the object: the person or thing the action is done to. Only masculine nouns change: der → den, ein → einen, kein → keinen. Feminine, neuter and plural stay the same.
+row: der → den · ein → einen | masculine changes
+row: die → die · eine → eine | feminine stays
+row: das → das · ein → ein | neuter stays
+row: die → die | plural stays
+row: Der Mann trinkt den Kaffee. | The man drinks the coffee.
+row: Ich habe einen Bruder. | I have a brother.
+row: Ich kaufe eine Jacke. | I'm buying a jacket.
+row: Es gibt einen Park. | There is a park.
+row: haben, sehen, kaufen, brauchen, essen, trinken, nehmen | verbs + Akkusativ
+row: Wen? Was? | Whom? What? → Akkusativ question
+@set Der wird den
+G|☕|Ich trinke _ Kaffee.|den|der|dem|I drink the coffee.|Kaffee is masculine: der → den in the Akkusativ.
+G|🍎|Ich esse _ Apfel.|einen|ein|eine|I'm eating an apple.|Masculine Akkusativ: ein → einen.
+G|🍌|Ich esse _ Banane.|eine|einen|ein|I'm eating a banana.|Feminine doesn't change: eine.
+G|📕|Ich lese _ Buch.|das|den|der|I'm reading the book.|Neuter doesn't change: das.
+G|🐶|Wir haben _ Hund.|einen|ein|eine|We have a dog.|haben + Akkusativ: masculine → einen.
+T|🥛|Ich trinke _ Milch. (the)|die|I drink the milk.|Feminine stays die in the Akkusativ.
+C|👩|Die Frau kauft einen Tisch.|Tippe das Akkusativ-Objekt|Tap the object (Akkusativ)|einen Tisch|Die Frau|kauft|The woman buys a table.|einen Tisch is what she buys → Akkusativ.
+S|der → den|bleibt gleich|der Hund/0;die Katze/1;der Tisch/0;das Auto/1;der Ball/0;die Lampe/1|Only masculine nouns change in the Akkusativ.
+B|🍰|I'd like the cake.|Ich möchte den Kuchen.|der dem|Kuchen is masculine → den.
+M|🍕=die Pizza;🍔=den Burger;🍝=die Nudeln;🥗=den Salat;🍞=das Brot|Akkusativ: masculine den, feminine die, neuter das, plural die.
+@set Haben und brauchen
+G|🧑|Hast du _ Bruder oder eine Schwester?|einen|ein|eine|Do you have a brother or a sister?|haben + Akkusativ; Bruder is masculine → einen.
+G|✏️|Ich brauche _ Stift für die Schule.|einen|ein|einer|I need a pen for school.|brauchen + Akkusativ → einen Stift.
+G|🧳|Sie braucht _ Koffer für die Reise.|einen|ein|eine|She needs a suitcase for the trip.|Koffer is masculine → einen.
+G|👜|Er braucht _ Tasche für den Sport.|eine|einen|ein|He needs a bag for sport.|Feminine stays eine.
+G|🚲|Ich habe _ Fahrrad, aber kein Auto.|ein|einen|eine|I have a bike, but no car.|Neuter stays ein.
+T|🐈|Wir haben _ Katze und zwei Hunde. (a)|eine|We have a cat and two dogs.|Feminine: eine stays eine.
+T|☂️|Es regnet. Du brauchst _ Regenschirm. (a)|einen|It's raining. You need an umbrella.|Regenschirm is masculine → einen.
+R|🛒|Was brauchst du noch?|Ich brauche einen Löffel, bitte.|Ich brauche ein Löffel, bitte.|Ich brauche der Löffel, bitte.|What else do you need? → I need a spoon, please.|Löffel is masculine → einen.
+B|🧑‍💼|I have a job in Berlin.|Ich habe einen Job in Berlin.|ein eine|Job is masculine (der Job) → einen.
+C|👦|Der Junge braucht heute einen Ball.|Tippe das Akkusativ-Objekt|Tap the object (Akkusativ)|einen Ball|Der Junge|braucht|The boy needs a ball today.|einen Ball answers: Was braucht er?
+@set Subjekt oder Objekt?
+C|🐕|Der Hund sieht den Mann im Park.|Tippe das Akkusativ-Objekt|Tap the object (Akkusativ)|den Mann|Der Hund|sieht|The dog sees the man in the park.|den shows the object; der shows the subject.
+C|🎞️|Den Film sieht der Mann heute im Kino.|Tippe das Subjekt (Nominativ)|Tap the subject (Nominativ)|der Mann|Den Film|sieht|The man is seeing the film at the cinema today.|der Mann is the subject even after the verb: the article shows the case.
+G|👩‍🍳|Der Koch kocht heute _ Suppe für die Gäste.|die|den|der|Today the cook is making the soup for the guests.|Suppe is feminine and stays die.
+G|👨‍👩‍👧|Die Mutter ruft _ Sohn, denn das Essen ist fertig.|den|der|dem|The mother calls the son, because the food is ready.|Sohn is the object → den.
+G|🧒|_ Kind isst den Apfel in der Küche.|Das|Den|Dem|The child is eating the apple in the kitchen.|Das Kind is the subject → Nominativ das.
+G|👴|_ Opa liest jeden Morgen die Zeitung.|Der|Den|Dem|Grandpa reads the newspaper every morning.|Opa is the subject → Nominativ der.
+G|🚌|Ich nehme heute _ Bus zur Arbeit.|den|der|die|Today I'm taking the bus to work.|Bus is masculine → den.
+T|🌳|Ich sehe _ Baum vor dem Fenster. (the)|den|I see the tree in front of the window.|Baum is masculine → den.
+B|👨‍🏫|In the lesson the teacher asks the student.|Im Unterricht fragt der Lehrer den Schüler.|dem die|Subject der Lehrer, object den Schüler.
+S|Nominativ|Akkusativ|der Mann/0;den Mann/1;ein Hund/0;einen Hund/1;der Tee/0;den Tee/1|Masculine shows the case: der/ein = subject, den/einen = object.
+@set Es gibt …
+G|🏞️|In unserer Stadt gibt es _ Park mit vielen Bäumen.|einen|ein|eine|In our town there is a park with lots of trees.|es gibt always takes the Akkusativ → einen Park.
+G|🏊|In unserem Dorf gibt es _ Schwimmbad, aber kein Kino.|ein|einen|eine|In our village there is a swimming pool, but no cinema.|Neuter stays ein.
+G|🥐|Entschuldigung, gibt es hier in der Nähe _ Bäckerei?|eine|einen|ein|Excuse me, is there a bakery near here?|Feminine stays eine.
+G|🚉|Hier gibt es leider _ Bahnhof, nur eine Bushaltestelle. (no)|keinen|kein|keine|Unfortunately there is no train station here, only a bus stop.|es gibt + Akkusativ: masculine kein → keinen.
+G|🛋️|Im Zimmer gibt es _ Tisch, ein Bett und zwei Stühle.|einen|ein|eine|In the room there is a table, a bed and two chairs.|Tisch is masculine → einen; Bett is neuter → ein.
+T|🏥|Entschuldigung, gibt es hier im Dorf _ Arzt? (a)|einen|Excuse me, is there a doctor here in the village?|es gibt + Akkusativ; Arzt is masculine → einen.
+T|🥗|Heute gibt es in der Kantine _ Salat mit Tomaten. (a)|einen|Today there's a salad with tomatoes in the canteen.|Salat is masculine → einen.
+R|🗺️|Was gibt es in deiner Stadt?|Es gibt einen Zoo und ein Kino.|Es gibt ein Zoo und ein Kino.|Es gibt einen Zoo und einen Kino.|What is there in your town? → There's a zoo and a cinema.|Zoo is masculine → einen; Kino is neuter → ein.
+B|🏪|There is a supermarket and a bakery here.|Hier gibt es einen Supermarkt und eine Bäckerei.|ein ist|es gibt + Akkusativ: einen Supermarkt, eine Bäckerei.
+M|🏦=die Bank;🏨=das Hotel;🚂=den Bahnhof;🏫=die Schule;⛪=die Kirche|After es gibt only masculine changes: den Bahnhof.
+@set Alles zusammen
+G|🎁|Ich kaufe _ Geschenk für Mama, denn sie hat morgen Geburtstag.|ein|einen|eine|I'm buying a present for mum, because it's her birthday tomorrow.|Geschenk is neuter → ein.
+G|🧶|Er kauft _ Pullover, denn im Winter ist es sehr kalt.|einen|ein|eine|He's buying a sweater, because it's very cold in winter.|Pullover is masculine → einen.
+G|🐟|Wir essen heute _ Fisch, wir essen lieber Nudeln mit Tomatensoße.|keinen|kein|keine|We're not eating fish today, we'd rather eat pasta with tomato sauce.|kein works like ein: masculine Akkusativ → keinen.
+G|📺|Siehst du _ Fernseher? Er steht im Wohnzimmer neben dem Sofa.|den|der|dem|Do you see the TV? It's in the living room next to the sofa.|Fernseher is masculine → den.
+G|👦|Ich kenne _ Jungen nicht, aber er wohnt in unserer Straße.|den|der|dem|I don't know the boy, but he lives in our street.|Akkusativ masculine → den (Junge also adds -n).
+T|🧀|Ich esse _ Käse nicht, denn er ist zu alt. (the)|den|I'm not eating the cheese, because it's too old.|Käse is masculine → den.
+T|👕|Ich brauche _ T-Shirts für den Urlaub am Meer. (the)|die|I need the T-shirts for the holiday by the sea.|The plural stays die in the Akkusativ.
+B|🍷|In the restaurant we order a wine, a water and a pizza.|Im Restaurant bestellen wir einen Wein, ein Wasser und eine Pizza.|einer einem|Wein is masculine → einen; Wasser is neuter → ein; Pizza is feminine → eine.
+C|🧑‍🎨|Mein Bruder malt am Wochenende einen Hund für unsere Oma.|Tippe das Akkusativ-Objekt|Tap the object (Akkusativ)|einen Hund|Mein Bruder|malt|My brother is painting a dog for our grandma at the weekend.|einen Hund is what he paints → Akkusativ.
+R|🍽️|Guten Abend, was möchten Sie essen?|Ich nehme den Salat und ein Glas Wasser.|Ich nehme der Salat und ein Glas Wasser.|Ich nehme dem Salat und ein Glas Wasser.|Good evening, what would you like to eat? → I'll have the salad and a glass of water.|nehmen + Akkusativ: der Salat → den Salat.
+
+@topic a1-12
+lv: A1.1
+n: 12
+t: Modalverben
+de: können, müssen, wollen, dürfen, möchten
+en: Saying what you can, must, want and may do
+ic: 💪
+rule: Modal verbs say if you can, must, want or may do something. The modal verb is in position 2; the second verb goes to the end as an infinitive. ich and er/sie/es have the same form with no ending: ich kann, er kann.
+row: können: ich kann, du kannst, er kann | can / be able to
+row: müssen: ich muss, du musst, er muss | must / have to
+row: wollen: ich will, du willst, er will | want to
+row: dürfen: ich darf, du darfst, er darf | may / be allowed to
+row: möchten: ich möchte, du möchtest, er möchte | would like to
+row: wir können, ihr könnt, sie/Sie können | plural forms
+row: Ich kann gut schwimmen. | I can swim well.
+row: Du musst heute arbeiten. | You have to work today.
+row: Hier darf man nicht rauchen. | You may not smoke here.
+@set Können
+G|🏊|Ich _ gut schwimmen.|kann|kannst|können|I can swim well.|ich kann – no ending, the same as er kann.
+G|🎸|_ du Gitarre spielen?|Kannst|Kann|Könnt|Can you play guitar?|du kannst.
+G|⚽|Er _ sehr gut Fußball spielen.|kann|kannt|können|He can play football very well.|er kann – like ich, no ending.
+G|🗣️|Wir _ Deutsch sprechen.|können|kann|könnt|We can speak German.|wir können.
+G|🚗|Ihr _ das Auto nehmen.|könnt|können|kannst|You (all) can take the car.|ihr könnt.
+T|🍳|Mein Vater _ gut kochen. (können)|kann|My father can cook well.|er/sie/es kann.
+T|🎹|Du _ sehr gut Klavier spielen. (können)|kannst|You can play the piano very well.|du kannst.
+B|🚴|I can ride a bike.|Ich kann Fahrrad fahren.|kannst fahre|The infinitive fahren goes to the end.
+M|🏊=schwimmen;🎸=Gitarre spielen;🍳=kochen;💃=tanzen;✍️=schreiben|Ich kann … + an infinitive at the end.
+R|🧑|Kannst du tanzen?|Ja, ich kann gut tanzen.|Ja, ich kann gut tanze.|Ja, ich könne gut tanzen.|Can you dance? → Yes, I can dance well.|After a modal verb the infinitive (tanzen) goes at the end.
+@set Müssen und dürfen
+G|💼|Ich _ heute bis sechs Uhr arbeiten.|muss|musst|müssen|I have to work until six o'clock today.|ich muss.
+G|📚|Du _ jetzt die Hausaufgaben machen.|musst|muss|müsst|You have to do your homework now.|du musst.
+G|🚭|Im Restaurant _ man nicht rauchen.|darf|darfst|dürfen|You may not smoke in the restaurant.|man works like er: man darf.
+G|🍦|_ ich ein Eis essen, Mama?|Darf|Darfst|Dürfen|May I have an ice cream, mum?|ich darf – for asking permission.
+G|🏥|Anna _ zum Arzt gehen. Sie ist krank.|muss|müssen|musst|Anna has to go to the doctor. She is ill.|Anna = sie (she) → muss.
+T|⏰|Wir _ morgen früh aufstehen. (müssen)|müssen|We have to get up early tomorrow.|wir müssen.
+T|🐕|Der Hund _ nicht im Bett schlafen. (dürfen)|darf|The dog isn't allowed to sleep in the bed.|er/sie/es darf.
+S|müssen|dürfen|Ich muss/0;Du darfst/1;Wir müssen/0;Ihr dürft/1;Er muss/0;Sie darf/1|müssen = must, have to; dürfen = may, be allowed to.
+B|🚘|Children are not allowed to drive a car.|Kinder dürfen nicht Auto fahren.|darf fahrt|Plural → dürfen; the infinitive fahren goes to the end.
+C|👨|Mein Bruder muss heute lange arbeiten.|Tippe den Infinitiv|Tap the infinitive|arbeiten|muss|Bruder|My brother has to work late today.|The infinitive arbeiten goes to the end.
+@set Wollen und möchten
+G|✈️|Ich _ im Sommer nach Spanien fliegen.|will|willst|wollen|I want to fly to Spain in the summer.|ich will – no ending.
+G|🎬|_ du heute Abend mit mir ins Kino gehen?|Willst|Will|Wollt|Do you want to go to the cinema with me tonight?|du willst.
+G|🍰|Ich _ ein Stück Kuchen und einen Kaffee, bitte.|möchte|möchtest|möchten|I'd like a piece of cake and a coffee, please.|ich möchte; möchte can also stand without a second verb.
+G|☕|Guten Tag, was _ Sie zum Essen trinken?|möchten|möchte|möchtest|Hello, what would you like to drink with your meal?|Sie (formal) → möchten.
+G|🏖️|Wir _ am Wochenende mit dem Auto ans Meer fahren.|wollen|will|wollt|We want to drive to the sea at the weekend.|wir wollen.
+T|🎮|Die Kinder _ nach der Schule im Garten spielen. (wollen)|wollen|The children want to play in the garden after school.|sie (they) wollen.
+T|🍕|_ du heute Abend eine Pizza? (möchten)|Möchtest|Would you like a pizza this evening?|du möchtest.
+R|🧑‍🍳|Was möchtest du heute essen?|Ich möchte Nudeln mit Tomatensoße essen.|Ich möchte essen Nudeln mit Tomatensoße.|Ich möchtest Nudeln mit Tomatensoße essen.|What would you like to eat today? → I'd like to eat pasta with tomato sauce.|The modal is in position 2, the infinitive essen at the end.
+B|📞|He wants to call his mother this evening.|Er will heute Abend seine Mutter anrufen.|willst ruft|The separable verb anrufen stays together as an infinitive at the end.
+M|🙋=ich will;🫵=du willst;👨=er will;👨‍👩‍👧=wir wollen;👥=ihr wollt|wollen: will, willst, will, wollen, wollt – ich and er are the same.
+@set Satzbau mit Modalverb
+B|🧑‍🎓|I have to learn German every day, because I work in Berlin.|Ich muss jeden Tag Deutsch lernen, denn ich arbeite in Berlin.|lerne musst|The infinitive lernen goes to the end of its clause.
+B|🛒|We want to buy a new car, but we have no money.|Wir wollen ein neues Auto kaufen, aber wir haben kein Geld.|kauft will|Modal verb in position 2, kaufen at the end of the clause.
+B|🙏|Can you help me with my homework today?|Kannst du mir heute bei den Hausaufgaben helfen?|hilfst kann|In a question the modal comes first, helfen goes to the end.
+G|🎤|Meine Schwester kann sehr gut _ und Gitarre spielen.|singen|singt|singe|My sister can sing very well and play guitar.|After a modal verb the second verb is an infinitive.
+G|🚿|Du musst jetzt schnell _ , denn wir gehen gleich los.|duschen|duschst|duscht|You have to shower quickly now, because we're leaving soon.|Infinitive at the end: duschen.
+G|📖|Am Abend möchte er im Bett ein Buch _ .|lesen|liest|lest|In the evening he'd like to read a book in bed.|Infinitive at the end: lesen.
+G|🧹|Wir müssen heute die Küche _ , denn morgen kommen Gäste.|putzen|putzt|putze|We have to clean the kitchen today, because guests are coming tomorrow.|Infinitive at the end: putzen.
+C|👩|Lisa möchte morgen mit ihren Freunden ins Kino gehen.|Tippe das Modalverb|Tap the modal verb|möchte|gehen|morgen|Lisa would like to go to the cinema with her friends tomorrow.|The modal verb is in position 2; gehen is at the end.
+T|🚌|Ich muss heute den Bus um acht Uhr _ . (nehmen)|nehmen|Today I have to take the bus at eight o'clock.|The infinitive stays unchanged at the end.
+S|richtig|falsch|Ich kann schwimmen./0;Ich kann schwimme./1;Er muss arbeiten./0;Er muss arbeitet./1;Du darfst spielen./0;Du darfst spielst./1|After a modal verb the second verb is always an infinitive.
+@set Alles gemischt
+G|🏨|_ ihr heute Abend zu unserer Party kommen, oder habt ihr keine Zeit?|Könnt|Kannst|Können|Can you (all) come to our party tonight, or don't you have time?|ihr könnt.
+G|🅿️|Hier _ du nicht parken, aber dort drüben ist ein Parkplatz.|darfst|darf|dürft|You may not park here, but there's a car park over there.|du darfst.
+G|🦷|Herr Klein, Sie _ morgen um neun Uhr zum Zahnarzt gehen.|müssen|muss|musst|Mr Klein, you have to go to the dentist tomorrow at nine o'clock.|Formal Sie → müssen.
+G|🌍|Meine Eltern _ im Sommer eine Reise nach Italien machen.|wollen|will|wollt|My parents want to take a trip to Italy in the summer.|sie (they) → wollen.
+G|🍾|Kinder _ keinen Alkohol trinken, das ist nicht gut für sie.|dürfen|darf|dürft|Children aren't allowed to drink alcohol, it isn't good for them.|Plural → dürfen.
+T|💊|Du _ die Tabletten dreimal am Tag nehmen, sagt der Arzt. (müssen)|musst|You have to take the tablets three times a day, says the doctor.|du musst.
+T|🚲|Ihr _ heute mit dem Fahrrad in die Schule fahren. (dürfen)|dürft|You (all) may ride your bikes to school today.|ihr dürft.
+R|🧑‍💼|Entschuldigung, können Sie mir bitte helfen?|Ja, natürlich kann ich Ihnen helfen.|Ja, natürlich ich kann Ihnen helfen.|Ja, natürlich kann ich Ihnen hilft.|Excuse me, can you help me, please? → Yes, of course I can help you.|The verb stays in position 2 (kann); the infinitive goes at the end.
+B|🪟|May I open the window? It is very warm here.|Darf ich das Fenster öffnen? Es ist hier sehr warm.|darfst öffne|In a question the modal comes first; öffnen goes to the end.
+C|👦|Mama, darf ich heute nach dem Abendessen noch länger fernsehen?|Tippe den Infinitiv|Tap the infinitive|fernsehen|darf|länger|Mum, may I watch TV a bit longer after dinner today?|The infinitive fernsehen goes at the very end.
