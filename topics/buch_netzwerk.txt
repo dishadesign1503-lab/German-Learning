@@ -1,0 +1,361 @@
+// Vocabulary units that follow the 12 chapters of Netzwerk neu A1. Sentences are our own.
+
+@topic k-01
+grp: netz
+lv: A1.1
+n: 1
+t: Guten Tag!
+de: Begrüßung, Länder, Sprachen
+en: Greetings, countries and languages
+ic: 👋
+rule: Say aus for your country and sprechen for your language. Most countries have no article, but die Schweiz, die Türkei and die USA do: aus der Schweiz, aus den USA.
+row: Ich komme aus Polen. | I come from Poland.
+row: Ich komme aus der Schweiz. | I come from Switzerland.
+row: Ich spreche ein bisschen Deutsch. | I speak a little German.
+row: Können Sie das buchstabieren? | Can you spell that?
+marg: prepbasic conj
+@words Im Kurs
+🔤=der Buchstabe=letter;🗣️=die Sprache=language;🏳️=das Land=country;🏙️=die Stadt=city;❓=die Frage=question;💬=die Antwort=answer;🔢=die Zahl=number;☎️=die Telefonnummer=phone number;🏷️=der Name=name;🧑=die Person=person;📋=die Tabelle=table, chart;👥=der Partner=partner
+@words Länder und Sprachen
+🇦🇹=Österreich=Austria;🇨🇭=die Schweiz=Switzerland;🇫🇷=Frankreich=France;🇬🇷=Griechenland=Greece;🇵🇱=Polen=Poland;🇹🇷=die Türkei=Turkey;🇧🇷=Brasilien=Brazil;🇪🇸=Spanisch=Spanish;🇸🇦=Arabisch=Arabic;🇷🇺=Russisch=Russian
+@words Verben im Kurs
+🔡=buchstabieren=to spell;✍️=schreiben=to write;👂=hören=to hear;🙋=fragen=to ask;💡=verstehen=to understand;🧺=sammeln=to collect;👋=grüßen=to greet;🤝=vorstellen=to introduce;🏠=wohnen=to live;🎲=raten=to guess
+@set Sätze mit neuen Wörtern
+G|🔡|Können Sie Ihren Namen bitte _ ?|buchstabieren|wohnen|grüßen|Can you spell your name, please?|buchstabieren = say every letter: A-N-N-A.
+G|🐢|Bitte sprechen Sie _ !|langsam|laut|kurz|Please speak slowly!|langsam = slowly. A very useful sentence for learners!
+G|🇨🇭|Marco kommt aus _ Schweiz.|der|die|den|Marco comes from Switzerland.|die Schweiz has an article, and aus + Dativ makes it der.
+T|🗣️|Meine _ ist Hindi.|Muttersprache|My mother tongue is Hindi.|die Mutter + die Sprache = die Muttersprache.
+B|🤷|I don't understand that.|Das verstehe ich nicht. // Ich verstehe das nicht.|kein verstehst|Das comes first, so the verb verstehe comes before ich.
+B|🤏|I speak a little German.|Ich spreche ein bisschen Deutsch.|sprechen kleine|ein bisschen = a little. It never changes.
+R|☎️|Wie ist deine Telefonnummer?|Meine Nummer ist 0176 45 32.|Mein Name ist Lea.|Ich wohne in Bonn.|What is your phone number? → My number is 0176 45 32.|Telefonnummer asks for numbers.
+R|🧑|Noch einmal, bitte!|Ja, gern: Mein Name ist Kowalski.|Nein, ich heiße nicht.|Auf Wiedersehen!|Once more, please! → Yes, gladly: my name is Kowalski.|noch einmal = once more, again.
+
+@topic k-02
+grp: netz
+lv: A1.1
+n: 2
+t: Freunde, Kollegen und ich
+de: Hobbys, Berufe, Wochentage
+en: Hobbies, jobs and personal details
+ic: 🧑‍🤝‍🧑
+rule: For women, jobs end in -in: der Lehrer, die Lehrerin. Use gern after the verb to say you like doing something: Ich singe gern.
+row: Ich bin Ärztin von Beruf. | I am a doctor by profession.
+row: Ich arbeite als Koch. | I work as a cook.
+row: Ich tanze gern. | I like dancing.
+row: Er tanzt nicht gern. | He doesn't like dancing.
+marg: conj gender
+@words Hobbys
+📸=fotografieren=to take photos;🏃=joggen=to jog;🎤=singen=to sing;💃=tanzen=to dance;🏊=schwimmen=to swim;✈️=reisen=to travel;🎬=das Kino=cinema;🏛️=das Museum=museum;🏟️=das Stadion=stadium;🎭=das Theater=theatre
+@words Berufe
+📐=der Architekt=architect;💇=die Friseurin=hairdresser (woman);👷=der Ingenieur=engineer;🧑‍🍳=der Kellner=waiter;🩺=die Krankenpflegerin=nurse (woman);🔌=der Elektriker=electrician;📰=die Journalistin=journalist (woman);🔧=der Mechaniker=mechanic;👮=die Polizistin=police officer (woman);🛍️=der Verkäufer=shop assistant;🚕=der Taxifahrer=taxi driver;🧸=die Erzieherin=nursery teacher (woman)
+@words Persönliche Angaben
+👪=der Familienname=surname;🎂=das Geburtsdatum=date of birth;🍼=der Geburtsort=place of birth;📮=die Postleitzahl=postcode;📍=der Wohnort=place of residence;🏠=die Adresse=address;📝=das Formular=form;🔢=die Hausnummer=house number;🏢=die Firma=company;💼=der Beruf=job, profession
+@set Sätze mit neuen Wörtern
+G|📰|Meine Freundin ist _ und schreibt für eine Zeitung.|Journalistin|Friseurin|Elektrikerin|My friend is a journalist and writes for a newspaper.|A journalist writes for newspapers.
+G|💼|Was sind Sie von _ ?|Beruf|Arbeit|Firma|What is your profession?|Was sind Sie von Beruf? is a fixed question.
+G|📮|Die _ von Weimar ist 99423.|Postleitzahl|Hausnummer|Adresse|The postcode of Weimar is 99423.|German postcodes have five numbers.
+T|📸|Er macht Fotos. Er _ gern.|fotografiert|He takes photos. He likes photography.|fotografieren → er fotografiert.
+B|🎤|My colleague likes singing.|Mein Kollege singt gern.|singe gerner|gern comes after the verb.
+B|🏃|Shall we go jogging on Saturday?|Joggen wir am Samstag?|im jogge|A question or suggestion starts with the verb.
+R|🎭|Gehen wir am Freitag ins Theater?|Nein, am Freitag geht es leider nicht.|Ich bin Mechaniker.|Das Theater ist ein Kino.|Shall we go to the theatre on Friday? → No, unfortunately Friday doesn't work.|Es geht leider nicht = unfortunately it isn't possible.
+S|Beruf|Hobby|der Verkäufer/0;tanzen/1;die Polizistin/0;fotografieren/1;der Ingenieur/0;schwimmen/1|People at work are nouns with der/die; hobbies are often verbs.
+
+@topic k-03
+grp: netz
+lv: A1.1
+n: 3
+t: In der Stadt unterwegs
+de: Verkehrsmittel, Orte, Jahreszeiten
+en: Transport, places and seasons
+ic: 🚋
+rule: Use mit + Dativ for transport: mit dem Bus, mit der U-Bahn. Walking is the exception: zu Fuß. Seasons and months use im.
+row: Ich fahre mit dem Zug. | I go by train.
+row: Ich fahre mit der Straßenbahn. | I go by tram.
+row: Ich gehe zu Fuß. | I walk.
+row: im Frühling, im März | in spring, in March
+marg: datprep time
+@words Verkehrsmittel
+🚌=der Bus=bus;🚆=der Zug=train;🚋=die Straßenbahn=tram;🚇=die U-Bahn=underground;✈️=das Flugzeug=plane;🚢=das Schiff=ship;🚲=das Fahrrad=bicycle;🎫=die Fahrkarte=ticket (for transport);🛣️=der Weg=way, path;🗺️=der Plan=map, plan
+@words In Hamburg
+🗼=der Turm=tower;🌊=der Fluss=river;⚓=der Hafen=harbour;🎻=das Konzert=concert;🖼️=die Ausstellung=exhibition;🎟️=die Konzertkarte=concert ticket;🎶=das Orchester=orchestra;🎭=der Schauspieler=actor;🧑‍🤝‍🧑=die Gäste=guests;🎉=das Festival=festival
+@words Jahreszeiten
+🌷=der Frühling=spring;☀️=der Sommer=summer;🍂=der Herbst=autumn;❄️=der Winter=winter;🗓️=der Monat=month;🍀=das Glück=luck, happiness;⚡=schnell=fast;🏔️=hoch=high;↔️=breit=wide;🤔=interessant=interesting
+@set Sätze mit neuen Wörtern
+G|🚋|Ich fahre mit der _ zur Arbeit.|Straßenbahn|Flugzeug|Zug|I go to work by tram.|der after mit shows a feminine word: die Straßenbahn.
+G|🍂|Im _ sind die Blätter rot und gelb.|Herbst|Frühling|Sommer|In autumn the leaves are red and yellow.|der Herbst = autumn. All seasons are der-words.
+G|👣|Der Bus kommt nicht. Wir gehen zu _ .|Fuß|Füße|Fußball|The bus isn't coming. We are walking.|zu Fuß gehen = to walk. It is always singular.
+T|🎫|Ohne _ darfst du nicht mit dem Bus fahren.|Fahrkarte|You may not travel by bus without a ticket.|fahren + die Karte = die Fahrkarte.
+B|🗼|The tower is very high.|Der Turm ist sehr hoch.|Die hohe|After sein the adjective has no ending: hoch.
+B|⚓|Many ships come to the harbour.|Viele Schiffe kommen in den Hafen.|dem Schiff|Movement to a place: in + Akkusativ = in den Hafen.
+R|🖼️|Wie findest du die Ausstellung?|Sehr interessant!|Mit dem Zug.|Im Winter.|What do you think of the exhibition? → Very interesting!|Wie findest du …? asks for your opinion.
+M|🌷=der Frühling;☀️=der Sommer;🍂=der Herbst;❄️=der Winter|All four seasons are der-words.
+
+@topic k-04
+grp: netz
+lv: A1.1
+n: 4
+t: Guten Appetit!
+de: Lebensmittel, Einkaufen, Kochen
+en: Food, shopping and cooking
+ic: 🍽️
+rule: After an amount there is no article and no "of": ein Kilo Kartoffeln, eine Flasche Wasser. Use ich möchte or ich hätte gern to be polite.
+row: ein Liter Milch | a litre of milk
+row: 200 Gramm Käse | 200 grams of cheese
+row: eine Dose Tomaten | a tin of tomatoes
+row: Das schmeckt lecker! | That tastes delicious!
+marg: akkverbs neg
+@words Lebensmittel
+🥔=die Kartoffel=potato;🧈=die Butter=butter;🥒=die Gurke=cucumber;🧅=die Zwiebel=onion;🍗=das Hähnchen=chicken;🍚=der Reis=rice;🍐=die Birne=pear;🥩=das Fleisch=meat;🌭=die Wurst=sausage;🧂=das Salz=salt;🍓=die Marmelade=jam;🍫=die Schokolade=chocolate
+@words Einkaufen
+🛒=der Einkaufswagen=shopping trolley;📝=der Einkaufszettel=shopping list;🥫=die Dose=tin, can;📦=die Packung=packet;🛍️=die Tüte=bag;⚖️=das Kilogramm=kilogram;🥖=die Bäckerei=bakery;🔪=die Metzgerei=butcher's shop;🏷️=der Preis=price;🧾=der Kassenzettel=receipt
+@words Essen und Kochen
+🌅=das Frühstück=breakfast;🍝=das Mittagessen=lunch;🌙=das Abendessen=dinner;🥤=das Getränk=drink;🔥=grillen=to grill, to barbecue;🔪=schneiden=to cut;🥄=probieren=to try, to taste;😋=schmecken=to taste (good);🥗=gesund=healthy;🤤=lecker=delicious;🙅=satt=full (not hungry)
+@set Sätze mit neuen Wörtern
+G|🥫|Wir brauchen noch eine _ Tomaten.|Dose|Flasche|Kanne|We still need a tin of tomatoes.|die Dose = tin. Tomatoes come in a tin.
+G|🥩|Fleisch kaufe ich in der _ .|Metzgerei|Bäckerei|Apotheke|I buy meat at the butcher's.|Metzgerei = meat, Bäckerei = bread.
+G|🙅|Nein, danke. Ich bin _ .|satt|lecker|teuer|No, thank you. I am full.|satt = you have eaten enough.
+T|🧾|Ist das der richtige Preis? Wo ist der _ ?|Kassenzettel|Is that the right price? Where is the receipt?|die Kasse + der Zettel = der Kassenzettel.
+B|🔥|On Sunday we are having a barbecue in the park.|Am Sonntag grillen wir im Park. // Wir grillen am Sonntag im Park.|grillt den|Am Sonntag is first, so the verb comes before wir.
+B|🧅|First I cut the onions.|Zuerst schneide ich die Zwiebeln. // Ich schneide zuerst die Zwiebeln.|schneidet Zwiebel|Zuerst is position 1, the verb is position 2.
+R|😋|Wie schmeckt die Suppe?|Sehr lecker, danke!|Zwei Euro fünfzig.|In der Bäckerei.|How does the soup taste? → Very delicious, thank you!|schmecken asks about the taste.
+S|gesund 🥦|ungesund 🍭|das Obst/0;die Chips/1;das Gemüse/0;die Schokolade/1;die Gurke/0;die Süßigkeiten/1|Fruit and vegetables are healthy; sweets are not.
+
+@topic k-05
+grp: netz
+lv: A1.1
+n: 5
+t: Alltag und Familie
+de: Uhrzeit, Familie, Termine
+en: Time, family and appointments
+ic: 👨‍👩‍👧
+rule: Official time: 14 Uhr 30. In everyday life: halb drei. halb always means half BEFORE the next hour. Um is for clock time.
+row: Viertel nach acht | quarter past eight
+row: Viertel vor neun | quarter to nine
+row: halb neun | half past eight
+row: Ich hätte gern einen Termin. | I would like an appointment.
+marg: time poss
+@words Familie
+👨‍👩‍👧=die Eltern=parents;👫=die Geschwister=brothers and sisters;👴=der Großvater=grandfather;👵=die Großmutter=grandmother;👦=der Sohn=son;👧=die Tochter=daughter;🧔=der Onkel=uncle;🧒=der Junge=boy;👸=das Mädchen=girl;💍=verheiratet=married;🧍=ledig=single, unmarried;👪=die Verwandten=relatives
+@words Alltag
+🚿=duschen=to have a shower;📞=telefonieren=to talk on the phone;🎻=die Geige=violin;🎺=die Trompete=trumpet;🏋️=das Training=training;📅=der Kalender=calendar;📚=die Hausaufgabe=homework;📰=die Zeitung=newspaper;🍲=die Mensa=university canteen;📖=die Bibliothek=library
+@words Termine
+📆=der Termin=appointment;⏰=pünktlich=on time;🐌=die Verspätung=delay;👥=die Besprechung=meeting;⏱️=die Minute=minute;🙏=entschuldigen=to excuse, to apologise;🤝=vereinbaren=to arrange;🏥=die Praxis=doctor's practice;🚪=offen=open;😰=der Stress=stress
+@set Sätze mit neuen Wörtern
+G|🐌|Der Zug hat 20 Minuten _ .|Verspätung|Termin|Pause|The train is 20 minutes late.|Verspätung haben = to be late.
+G|💍|Mein Bruder ist _ und hat zwei Kinder.|verheiratet|pünktlich|offen|My brother is married and has two children.|verheiratet = married.
+G|🧍|Ich bin nicht verheiratet. Ich bin _ .|ledig|leider|lustig|I am not married. I am single.|ledig is the opposite of verheiratet.
+T|🕣|Es ist 8:30 Uhr. Es ist halb _ .|neun|It is 8:30. It is half past eight.|halb neun = half an hour BEFORE nine.
+B|📆|I would like an appointment on Tuesday.|Ich möchte am Dienstag einen Termin. // Ich möchte einen Termin am Dienstag.|ein im|der Termin → einen Termin in the Akkusativ.
+B|🙏|Sorry, I am too late.|Entschuldigung, ich bin zu spät.|habe früh|zu spät = too late.
+R|📞|Praxis Dr. Roth, guten Tag.|Guten Tag, ich möchte einen Termin vereinbaren.|Ja, ich bin verheiratet.|Meine Geige ist neu.|Dr Roth's practice, hello. → Hello, I'd like to make an appointment.|einen Termin vereinbaren = to make an appointment.
+C|👵|Meine Großmutter liest jeden Morgen die Zeitung.|Tippe: Wer macht das?|Tap: who does it?|Meine Großmutter|jeden Morgen|die Zeitung|My grandmother reads the newspaper every morning.|The person who does it is the subject.
+
+@topic k-06
+grp: netz
+lv: A1.1
+n: 6
+t: Zeit mit Freunden
+de: Freizeit, Feiern, im Restaurant
+en: Free time, parties and restaurants
+ic: 🎉
+rule: Many verbs split: abholen → Ich hole dich ab. In a restaurant you can pay zusammen (together) or getrennt (separately).
+row: Ich lade dich ein. | I invite you.
+row: Wir möchten bitte zahlen. | We would like to pay, please.
+row: Zusammen oder getrennt? | Together or separately?
+row: Das macht 24 Euro. | That comes to 24 euros.
+marg: trenn pron
+@words Freizeit
+🧗=klettern=to climb;🥾=wandern=to hike;⛷️=Ski fahren=to ski;🧺=das Picknick=picnic;🚴=die Fahrradtour=bike tour;🎁=das Geschenk=present;🎉=feiern=to celebrate;✉️=die Einladung=invitation;😲=die Überraschung=surprise;📍=der Treffpunkt=meeting point
+@words Im Restaurant
+📜=die Speisekarte=menu;🍴=die Gabel=fork;🥄=der Löffel=spoon;🔪=das Messer=knife;🍽️=der Teller=plate;☕=die Tasse=cup;🧻=die Serviette=napkin;🧾=die Rechnung=bill;🪙=das Trinkgeld=tip (money);🍻=die Kneipe=pub;🌳=der Biergarten=beer garden
+@words Neue Verben
+🚗=abholen=to pick up;🎒=mitbringen=to bring along;💌=einladen=to invite;🏁=anfangen=to start;🛑=aufhören=to stop;📨=schicken=to send;🛎️=bestellen=to order;💳=bezahlen=to pay;🎀=schenken=to give (a present);👀=aufpassen=to watch out
+@set Sätze mit neuen Wörtern
+G|🚗|Ich _ dich um acht Uhr ab.|hole|bringe|lade|I'll pick you up at eight.|abholen → ich hole … ab.
+G|🍴|Entschuldigung, ich habe kein Messer und keine _ .|Gabel|Teller|Löffel|Excuse me, I have no knife and no fork.|keine shows a die-word: die Gabel.
+G|💌|Ich _ dich zu meiner Party ein.|lade|hole|rufe|I invite you to my party.|einladen → ich lade … ein.
+T|🧾|Wir möchten zahlen. Die _ , bitte!|Rechnung|We would like to pay. The bill, please!|die Rechnung = bill. Words in -ung are always die.
+B|🎒|I'll bring a salad along.|Ich bringe einen Salat mit.|ein mitbringe|mitbringen splits: bringe … mit.
+B|🎬|When does the film start?|Wann fängt der Film an?|anfängt fangt|anfangen: a → ä, and an goes to the end.
+R|🧑‍🍳|Zahlen Sie zusammen oder getrennt?|Getrennt, bitte.|Mit Käse, bitte.|Um acht Uhr.|Are you paying together or separately? → Separately, please.|getrennt = everybody pays their own part.
+M|🍴=die Gabel;🥄=der Löffel;🔪=das Messer;🍽️=der Teller;☕=die Tasse|Fork is die, spoon is der, knife is das: all three genders on one table!
+
+@topic k-07
+grp: netz
+lv: A1.2
+n: 7
+t: Arbeitsalltag
+de: Büro, Computer, Bank, Post
+en: Office, computer, bank and post office
+ic: 💻
+rule: Use zu + Dativ for places like the bank or post office: zur Bank, zum Bahnhof. nach Hause = going home, zu Hause = being at home.
+row: Ich gehe zur Post. | I go to the post office.
+row: Ich gehe zum Arzt. | I go to the doctor.
+row: Ich gehe nach Hause. | I go home.
+row: Ich bin zu Hause. | I am at home.
+marg: datprep conn
+@words Im Büro
+🖨️=der Drucker=printer;📄=die Datei=file (computer);🔋=der Akku=battery;🔐=das Passwort=password;☕=die Pause=break;🧑‍💼=die Mitarbeiterin=employee (woman);❌=der Fehler=mistake;📑=der Bericht=report;🛗=der Aufzug=lift;🧹=der Hausmeister=caretaker
+@words Bank und Post
+🏦=das Konto=bank account;💳=die Kreditkarte=credit card;💶=bar=in cash;📤=überweisen=to transfer (money);📦=das Paket=parcel;✉️=der Brief=letter;📮=die Post=post office;🖊️=die Unterschrift=signature;📬=der Empfänger=recipient;👤=der Absender=sender
+@words Am Computer
+▶️=anmachen=to switch on;⏹️=ausmachen=to switch off;🖱️=öffnen=to open;🖨️=drucken=to print;⌨️=eingeben=to enter, to type in;🗣️=reden=to talk;🧠=denken=to think;📺=die Serie=series;🥱=langweilig=boring;🌍=der Urlaub=holiday
+@set Sätze mit neuen Wörtern
+G|🔋|Mein Handy geht nicht. Der _ ist leer.|Akku|Drucker|Fehler|My phone doesn't work. The battery is empty.|der Akku = battery of a phone.
+G|🖨️|Kannst du den Text bitte _ ?|drucken|reden|denken|Can you print the text, please?|drucken = to print. The printer is der Drucker.
+G|💶|Zahlen Sie _ oder mit Karte?|bar|leer|leicht|Are you paying in cash or by card?|bar zahlen = to pay in cash.
+T|🏠|Es ist 18 Uhr. Ich gehe jetzt nach _ .|Hause|It is 6 pm. I am going home now.|nach Hause = movement home.
+B|📦|I have to take the parcel to the post office.|Ich muss das Paket zur Post bringen.|den bringe|Modal verb in position 2, bringen at the end.
+B|🏦|He is transferring the money to my account.|Er überweist das Geld auf mein Konto.|überweise meinen|auf + Akkusativ: das Konto → auf mein Konto.
+R|🔐|Der Computer geht nicht an.|Hast du das richtige Passwort?|Ich habe Hunger.|Der Brief ist kurz.|The computer won't start. → Do you have the right password?|das Passwort = password.
+S|zum 🔵🟢|zur 🔴|Bank/1;Bahnhof/0;Post/1;Arzt/0;Schule/1;Büro/0|zu + dem = zum (der/das words), zu + der = zur (die words).
+
+@topic k-08
+grp: netz
+lv: A1.2
+n: 8
+t: Fit und gesund
+de: Körper, Krankheit, Medikamente
+en: Body, illness and medicine
+ic: 🩹
+rule: Say Ich habe …schmerzen or Mein … tut weh. nicht dürfen = must not. müssen = have to. sollen = someone told you to.
+row: Ich habe Halsschmerzen. | I have a sore throat.
+row: Mein Rücken tut weh. | My back hurts.
+row: Sie dürfen nicht rauchen. | You must not smoke.
+row: Gute Besserung! | Get well soon!
+marg: modal imp
+@words Der Körper
+🦴=der Rücken=back;🧣=der Hals=neck, throat;🤰=der Bauch=stomach, belly;🦵=das Knie=knee;🙂=das Gesicht=face;💇=das Haar=hair;👄=der Mund=mouth;👃=die Nase=nose;👂=das Ohr=ear;🦷=der Zahn=tooth
+@words Krank sein
+🤒=das Fieber=fever;🤧=der Schnupfen=cold, runny nose;😮‍💨=der Husten=cough;🩹=das Pflaster=plaster;💊=die Tablette=tablet;🧴=die Salbe=ointment;💧=die Tropfen=drops;📜=das Rezept=prescription;🚑=der Unfall=accident;🩸=das Blut=blood;🍯=der Honig=honey
+@words Fit bleiben
+😴=müde=tired;🏅=sportlich=sporty;🛋️=faul=lazy;🍽️=hungrig=hungry;🚬=rauchen=to smoke;🧘=die Übung=exercise;⚠️=gefährlich=dangerous;✅=erlaubt=allowed;🚫=verboten=forbidden;😣=anstrengend=tiring, hard;🙆=sich bewegen=to move, to exercise
+@set Sätze mit neuen Wörtern
+G|🤧|Ich habe _ . Meine Nase läuft.|Schnupfen|Husten|Rücken|I have a cold. My nose is running.|der Schnupfen = a cold in the nose.
+G|📜|Die Ärztin schreibt ein _ für die Tabletten.|Rezept|Pflaster|Gesicht|The doctor writes a prescription for the tablets.|das Rezept = prescription (it also means recipe!).
+G|🚬|Hier ist Rauchen _ .|verboten|gefallen|hungrig|Smoking is forbidden here.|verboten = forbidden, erlaubt = allowed.
+T|🌷|Du bist krank? Gute _ !|Besserung|You are ill? Get well soon!|Gute Besserung! is what you say to ill people.
+B|💊|You should take the tablets three times a day.|Sie sollen dreimal am Tag die Tabletten nehmen. // Sie sollen die Tabletten dreimal am Tag nehmen.|nimmt soll|sollen in position 2, nehmen at the end.
+B|🛏️|I am tired and have a fever.|Ich bin müde und habe Fieber.|hat bist|bin + adjective, habe + noun.
+R|🩺|Was fehlt Ihnen denn?|Ich habe Husten und Halsschmerzen.|Ich habe zwei Kinder.|Mir fehlt ein Euro.|What is wrong with you? → I have a cough and a sore throat.|The doctor asks: Was fehlt Ihnen? = What's wrong?
+M|🤒=das Fieber;💊=die Tablette;🩹=das Pflaster;🩸=das Blut;🍯=der Honig|Learn every noun with its article.
+
+@topic k-09
+grp: netz
+lv: A1.2
+n: 9
+t: Meine Wohnung
+de: Möbel, Wohnungssuche, Farben
+en: Furniture, looking for a flat, colours
+ic: 🏡
+rule: After sein, colours and adjectives have no ending: Die Wand ist blau. zu + adjective = too: zu teuer, zu dunkel.
+row: Die Wohnung liegt zentral. | The flat is central.
+row: Die Miete ist zu hoch. | The rent is too high.
+row: Die Lampe hängt über dem Tisch. | The lamp hangs above the table.
+row: im ersten Stock | on the first floor
+marg: wechsel adj
+@words Möbel und Geräte
+📚=das Regal=shelf;🖥️=der Schreibtisch=desk;🍽️=die Spülmaschine=dishwasher;🧊=der Kühlschrank=fridge;🧺=die Waschmaschine=washing machine;☕=die Kaffeemaschine=coffee machine;🪴=die Pflanze=plant;🧶=der Teppich=carpet;🚪=der Flur=hallway;📦=die Kiste=box
+@words Wohnungssuche
+💶=die Miete=rent;🔑=der Vermieter=landlord;✍️=der Vertrag=contract;🚚=der Umzug=house move;🌇=die Terrasse=terrace;📰=die Anzeige=advert;🏢=das Hochhaus=high-rise building;👀=besichtigen=to view, to visit;🎯=zentral=central;💡=hell=bright;🌑=dunkel=dark;🏷️=günstig=cheap, good value
+@words Farben
+🔴=rot=red;🔵=blau=blue;🟢=grün=green;🟡=gelb=yellow;🟤=braun=brown;⚫=schwarz=black;⚪=weiß=white;🟠=orange=orange;🟣=lila=purple;🐘=grau=grey
+@set Sätze mit neuen Wörtern
+G|🌑|Das Zimmer hat kein Fenster. Es ist sehr _ .|dunkel|hell|günstig|The room has no window. It is very dark.|dunkel is the opposite of hell.
+G|🚚|Am Samstag ist unser _ . Wir haben 40 Kisten.|Umzug|Vertrag|Flur|Our move is on Saturday. We have 40 boxes.|der Umzug = moving house.
+G|📚|Die Bücher stehen im _ .|Regal|Teppich|Flur|The books are on the shelf.|im Regal = on the shelf.
+T|💶|Die Wohnung kostet 700 Euro _ im Monat.|Miete|The flat costs 700 euros rent per month.|die Miete = rent, der Mieter = tenant.
+B|🏢|The flat is on the third floor.|Die Wohnung ist im dritten Stock.|den drei|im dritten Stock: Dativ, so the ending is -en.
+B|🔑|We are signing the contract today.|Wir unterschreiben heute den Vertrag. // Heute unterschreiben wir den Vertrag. // Wir unterschreiben den Vertrag heute.|der unterschreibt|der Vertrag → den Vertrag in the Akkusativ.
+R|🏡|Wann kann ich die Wohnung besichtigen?|Morgen um 17 Uhr.|Sie ist zu teuer.|Im Kühlschrank.|When can I view the flat? → Tomorrow at 5 pm.|Wann asks for a time.
+S|hell ☀️|dunkel 🌑|weiß/0;schwarz/1;gelb/0;dunkelblau/1;hellgrün/0;dunkelbraun/1|hell- and dunkel- go before a colour: hellgrün = light green.
+
+@topic k-10
+grp: netz
+lv: A1.2
+n: 10
+t: Studium und Beruf
+de: Tagesablauf, Jobsuche, Telefonieren
+en: Study, job search and phone calls
+ic: 🎓
+rule: Tell your day in the Perfekt: Ich habe gearbeitet. Verbs in -ieren have no ge-: studiert, telefoniert, trainiert.
+row: Ich habe viel gelernt. | I studied a lot.
+row: Ich bin zur Uni gefahren. | I went to university.
+row: Ich habe trainiert. | I trained.
+row: Kann ich bitte Frau Klein sprechen? | Can I speak to Ms Klein, please?
+marg: perf
+@words Studium
+🎓=das Studium=studies;📝=die Prüfung=exam;👨‍🏫=der Professor=professor;📆=das Semester=semester;📊=das Projekt=project;📖=der Unterricht=lessons, teaching;🐝=fleißig=hard-working;🌆=der Feierabend=end of the working day;🎨=malen=to paint;🏋️=trainieren=to train
+@words Jobsuche
+📄=die Bewerbung=job application;💼=die Stelle=job, position;🏗️=die Baustelle=building site;🔧=die Werkstatt=workshop, garage;🧑‍💻=der Arbeitsplatz=workplace;🚷=arbeitslos=unemployed;💰=verdienen=to earn;🌍=das Ausland=foreign countries, abroad;🧑‍💼=die Sekretärin=secretary (woman);🏬=das Kaufhaus=department store
+@words Am Telefon
+📞=der Anruf=phone call;🔗=verbinden=to connect;📵=besetzt=busy, engaged;👂=Wie bitte?=Pardon?;📰=die Nachrichten=news;🎪=die Bühne=stage;🎄=der Weihnachtsmarkt=Christmas market;🎫=die Veranstaltung=event;🌟=berühmt=famous;🏠=die Heimat=home, homeland
+@set Sätze mit neuen Wörtern
+G|📵|Die Nummer ist leider _ .|besetzt|berühmt|fleißig|Unfortunately the line is busy.|besetzt = somebody else is on the phone.
+G|📄|Ich habe gestern eine _ geschrieben.|Bewerbung|Baustelle|Bühne|Yesterday I wrote a job application.|die Bewerbung = job application.
+G|🏋️|Wir haben im Studio _ .|trainiert|getrainiert|trainieren|We trained at the gym.|Verbs in -ieren never take ge-.
+T|💰|In diesem Job kann man viel Geld _ .|verdienen|In this job you can earn a lot of money.|Geld verdienen = to earn money.
+B|🔗|I'll connect you with Ms Berger.|Ich verbinde Sie mit Frau Berger.|Ihnen verbinden|verbinden + Akkusativ: Sie.
+B|📝|She passed the exam.|Sie hat die Prüfung geschafft.|ist schafft|schaffen → hat geschafft.
+R|📞|Kann ich bitte Herrn Wolf sprechen?|Er ist leider nicht da.|Ja, ich spreche Deutsch.|Der Wolf ist grau.|Can I speak to Mr Wolf, please? → Unfortunately he isn't here.|Kann ich … sprechen? = the normal phone question.
+C|🌍|Mein Bruder arbeitet seit zwei Jahren im Ausland.|Tippe: Wo?|Tap: where?|im Ausland|seit zwei Jahren|Mein Bruder|My brother has been working abroad for two years.|Wo? asks for a place: im Ausland = abroad.
+
+@topic k-11
+grp: netz
+lv: A1.2
+n: 11
+t: Die Jacke gefällt mir!
+de: Kleidung, Komplimente, im Kaufhaus
+en: Clothes, compliments and shopping
+ic: 🧥
+rule: gefallen, stehen and passen take the Dativ: Die Jacke gefällt mir. Sie steht dir. Sie passt ihm. Choose with welcher and point with dieser.
+row: Das steht dir gut! | That suits you!
+row: Die Hose passt mir nicht. | The trousers don't fit me.
+row: Welcher Rock? Dieser hier. | Which skirt? This one.
+row: Kann ich das anprobieren? | Can I try this on?
+marg: datverbs pron
+@words Kleidung
+👔=das Hemd=shirt;👖=die Hose=trousers;👗=das Kleid=dress;🧥=die Jacke=jacket;👚=die Bluse=blouse;🧣=der Schal=scarf;🎩=der Hut=hat;👢=der Stiefel=boot;🤵=der Anzug=suit;🧶=der Pullover=jumper;🩳=der Rock=skirt;🧢=die Mütze=cap, woolly hat
+@words Im Kaufhaus
+💳=die Kasse=checkout, till;⬇️=das Untergeschoss=basement;💍=der Schmuck=jewellery;🌸=das Parfüm=perfume;🧸=die Spielwaren=toys;✏️=die Schreibwaren=stationery;🔌=das Elektrogerät=electrical device;👜=die Tasche=bag;🔄=umtauschen=to exchange;🪞=anprobieren=to try on;🪧=das Schild=sign
+@words Meinungen
+😐=doof=stupid, silly;🩱=eng=tight;👘=weit=wide, loose;👍=empfehlen=to recommend;🙄=nerven=to annoy;😠=böse=angry, evil;🤥=der Quatsch=nonsense;🤔=die Entscheidung=decision;💥=kaputt=broken;🌆=die Hauptstadt=capital city
+@set Sätze mit neuen Wörtern
+G|👗|Das Kleid _ dir super!|steht|stehst|stellt|The dress really suits you!|Das Kleid is the subject, so the verb is steht.
+G|🩱|Die Hose ist zu _ . Haben Sie Größe 40?|eng|böse|doof|The trousers are too tight. Do you have size 40?|eng = tight, weit = loose.
+G|🔄|Das Hemd ist kaputt. Ich möchte es _ .|umtauschen|anprobieren|empfehlen|The shirt is damaged. I would like to exchange it.|umtauschen = to exchange it in the shop.
+T|🧥|_ Jacke gefällt dir? Diese hier?|Welche|Which jacket do you like? This one?|die Jacke → welche. The ending is like die.
+B|🪞|May I try on this jumper?|Darf ich diesen Pullover anprobieren?|dieser probiere|der Pullover → diesen Pullover in the Akkusativ.
+B|💳|Where is the checkout here?|Wo ist hier die Kasse?|der Wer|die Kasse = the place where you pay.
+R|👕|Wie findest du mein neues Hemd?|Schön! Es steht dir gut.|Es ist im Untergeschoss.|Ich bin Verkäufer.|What do you think of my new shirt? → Nice! It suits you.|Es steht dir gut is a compliment.
+M|👔=das Hemd;👖=die Hose;👗=das Kleid;🧣=der Schal;🎩=der Hut|die Hose is singular in German, but trousers is plural in English!
+
+@topic k-12
+grp: netz
+lv: A1.2
+n: 12
+t: Ab in den Urlaub!
+de: Reisen, Wetter, Himmelsrichtungen
+en: Travel, weather and directions
+ic: 🏖️
+rule: man means people or you in general: In Berlin kann man viel sehen. denn gives a reason and does not change the word order.
+row: Man kann hier baden. | You can swim here.
+row: Ich bleibe hier, denn es regnet. | I'm staying here because it's raining.
+row: im Norden, im Süden | in the north, in the south
+row: Es sind 25 Grad. | It is 25 degrees.
+marg: conn wechsel
+@words Reisen
+🧳=der Koffer=suitcase;🛂=der Ausweis=ID card;🏖️=der Strand=beach;🏝️=die Insel=island;⛰️=der Berg=mountain;🌲=der Wald=forest;🏕️=das Zelt=tent;👙=der Badeanzug=swimsuit;🕶️=die Sonnenbrille=sunglasses;📮=die Postkarte=postcard;🐄=der Bauernhof=farm
+@words Am Bahnhof
+🚉=der Bahnsteig=platform;🛫=die Abfahrt=departure;🛬=die Ankunft=arrival;🚪=der Ausgang=exit;🔁=umsteigen=to change (trains);⬆️=einsteigen=to get on;⬇️=aussteigen=to get off;ℹ️=die Auskunft=information;🧍=der Reisende=traveller;🏛️=die Sehenswürdigkeit=sight, attraction
+@words Wetter und Richtung
+⬆️=der Norden=north;⬇️=der Süden=south;➡️=der Osten=east;⬅️=der Westen=west;🌧️=der Regen=rain;🌨️=der Schnee=snow;💨=der Wind=wind;☁️=die Wolke=cloud;☀️=die Sonne=sun;🌡️=der Grad=degree
+@set Sätze mit neuen Wörtern
+G|🔁|Fährt der Zug direkt? – Nein, Sie müssen in Erfurt _ .|umsteigen|aussehen|einkaufen|Does the train go direct? – No, you have to change in Erfurt.|umsteigen = to change trains.
+G|⬆️|Hamburg liegt im _ von Deutschland.|Norden|Süden|Osten|Hamburg is in the north of Germany.|All four directions are der-words, so im Norden.
+G|🏛️|In Rom gibt es viele _ .|Sehenswürdigkeiten|Bahnsteige|Zelte|There are many sights in Rome.|sehen + würdig = worth seeing.
+T|🧍|Hier kann _ gut wandern.|man|You can hike well here.|man = people in general. The verb is like er/sie.
+B|🌧️|We are staying at home because it is raining.|Wir bleiben zu Hause, denn es regnet.|weil regnen|After denn the normal word order stays: es regnet.
+B|🏖️|In summer we go to the beach.|Im Sommer fahren wir an den Strand. // Wir fahren im Sommer an den Strand.|am dem|Wohin? → an + Akkusativ = an den Strand.
+R|🌡️|Wie ist das Wetter bei euch?|Es ist sonnig, 28 Grad.|Wir sind im Hotel.|Um 28 Uhr.|What is the weather like where you are? → It is sunny, 28 degrees.|Temperature uses Grad.
+S|Zug 🚆|Strand 🏖️|der Bahnsteig/0;die Sonnenbrille/1;die Abfahrt/0;der Badeanzug/1;umsteigen/0;baden/1|Group new words by place: it makes them easier to remember.

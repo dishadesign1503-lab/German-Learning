@@ -1,0 +1,184 @@
+// Lessons 19-24 follow Momente A1.2. Sentences are our own.
+
+@topic l19
+grp: momente
+lv: A1.2
+n: 19
+t: Sei doch nicht sauer!
+de: Haushalt, Imperativ, mich/dich/ihn
+en: Housework, giving instructions, object pronouns
+ic: 🧹
+rule: To tell a friend what to do, drop -st and du: du räumst auf → Räum auf! For several friends use the ihr form without ihr: Räumt auf! doch and bitte make it friendlier.
+row: Räum bitte auf! | Please tidy up! (one friend)
+row: Räumt bitte auf! | Please tidy up! (several friends)
+row: Sei nicht sauer! | Don't be annoyed!
+row: Vergiss den Müll nicht! | Don't forget the rubbish!
+row: der Müll → Bring ihn raus! | the rubbish → Take it out!
+marg: imp pron trenn
+@words Im Haushalt
+🗑️=der Müll=rubbish;🧹=putzen=to clean;🧽=abwaschen=to wash up;🧺=aufräumen=to tidy up;👔=bügeln=to iron;🌀=staubsaugen=to vacuum;🍽️=den Tisch decken=to lay the table;🛏️=das Bett machen=to make the bed;🪟=Fenster putzen=to clean windows;🧼=sauber=clean;💩=schmutzig=dirty
+@words Streit und Hilfe
+😠=sauer=annoyed, sour;🤝=helfen=to help;🙉=leise=quiet;📢=laut=loud;🧠=vergessen=to forget;👂=zuhören=to listen;😌=ruhig=calm;🏠=der Haushalt=household;🧑‍🤝‍🧑=der Mitbewohner=flatmate
+@set Imperativ und Pronomen
+G|🗑️|Lukas, _ bitte den Müll raus!|bring|bringst|bringt|Lukas, please take out the rubbish!|One friend: verb without -st and without du.
+G|🧺|Kinder, _ euer Zimmer auf!|räumt|räum|räumen|Children, tidy up your room!|Several people you know: use the ihr form, räumt.
+G|😠|_ doch nicht so sauer, Mia!|Sei|Bist|Seid|Don't be so annoyed, Mia!|sein is special: Sei …! for one friend.
+G|🧠|_ den Schlüssel nicht!|Vergiss|Vergesst du|Vergess|Don't forget the key!|e → i stays in the imperative: du vergisst → Vergiss!
+G|🍽️|Die Teller sind schmutzig. Wasch _ bitte ab!|sie|ihn|es|The plates are dirty. Please wash them up!|Plural: die Teller → sie.
+G|🪟|Der Boden ist schmutzig. Kannst du _ putzen?|ihn|er|es|The floor is dirty. Can you clean it?|der Boden → ihn in the Akkusativ.
+T|🎧|Ich lerne! _ bitte leise, Kinder!|Seid|I'm studying! Please be quiet, children!|sein for several friends: Seid …!
+B|👂|Please listen to me!|Hör mir bitte zu!|Hörst mich|zuhören splits and takes the Dativ: mir.
+R|😠|Du hast schon wieder nicht abgewaschen!|Tut mir leid, ich mache es sofort.|Der Teller ist rund.|Ich heiße Jonas.|You didn't wash up again! → I'm sorry, I'll do it right away.|Say sorry first, then say what you will do.
+S|du-Form|ihr-Form|Komm!/0;Kommt!/1;Lies!/0;Lest!/1;Seid leise!/1;Nimm!/0|The ihr form ends in -t, the du form has no -st.
+
+@topic l20
+grp: momente
+lv: A1.2
+n: 20
+t: Sympathisch und fleißig
+de: Aussehen, Charakter, Perfekt ohne ge-
+en: Looks, character, Perfekt without ge-
+ic: 😎
+rule: Verbs that start with be-, ver-, er-, ent-, ge- or zer- never split and have no extra ge-: bekommen → hat bekommen. The prefix un- makes the opposite: freundlich, unfreundlich.
+row: Sie hat blonde Haare. | She has blonde hair.
+row: Er sieht nett aus. | He looks nice.
+row: Ich habe es vergessen. | I forgot it.
+row: Es hat mir gefallen. | I liked it.
+marg: perf adj
+@words Aussehen
+👱‍♀️=blond=blonde;🧔=der Bart=beard;👓=die Brille=glasses;👨‍🦲=die Glatze=bald head;👩‍🦱=lockig=curly;📏=schlank=slim;🦒=groß=tall, big;👧=jung=young;👵=alt=old;💅=hübsch=pretty
+@words Charakter
+🙂=freundlich=friendly;🤗=sympathisch=likeable, nice;🤭=schüchtern=shy;🤣=lustig=funny;🐝=fleißig=hard-working;🧘=geduldig=patient;🧐=neugierig=curious;😐=ernst=serious;🎨=kreativ=creative;🧠=intelligent=intelligent
+@set Menschen beschreiben
+G|👓|Mein Lehrer trägt eine _ .|Brille|Glatze|Bart|My teacher wears glasses.|die Brille is singular in German.
+G|👩‍🦱|Sie _ sehr sympathisch aus.|sieht|siehst|seht|She looks very nice.|aussehen: sie sieht … aus.
+G|🙁|Der Kellner war sehr _ . Er hat nie gelacht.|unfreundlich|freundlich|unsportlich|The waiter was very unfriendly. He never laughed.|un- makes the opposite.
+G|🎁|Ich habe ein Geschenk _ .|bekommen|gebekommen|bekommt|I got a present.|be- verbs never take ge-.
+G|🎬|Der Film hat mir gut _ .|gefallen|gegefallen|gefällt|I really liked the film.|gefallen already has ge-, so nothing is added.
+T|🤔|Ich habe deinen Namen leider _ .|vergessen|Unfortunately I have forgotten your name.|ver- verbs: no ge-. The participle looks like the infinitive.
+B|🗣️|He explained the exercise to me.|Er hat mir die Übung erklärt.|geerklärt mich|er- verbs have no ge-: erklärt.
+B|🧔|My brother has a beard and brown eyes.|Mein Bruder hat einen Bart und braune Augen.|ein ist|der Bart → einen Bart in the Akkusativ.
+R|👀|Wie sieht deine Chefin aus?|Sie ist groß und hat kurze Haare.|Sie ist im Büro.|Sie heißt Frau Lang.|What does your boss look like? → She is tall and has short hair.|Wie sieht … aus? asks about looks.
+S|mit ge-|ohne ge-|machen/0;bekommen/1;verstehen/1;kaufen/0;erzählen/1;spielen/0|gemacht, gekauft, gespielt, but bekommen, verstanden, erzählt.
+
+@topic l21
+grp: momente
+lv: A1.2
+n: 21
+t: Darf man das?
+de: Regeln, Verkehr, Umwelt
+en: Rules, traffic and the environment
+ic: 🚦
+rule: dürfen = to be allowed to. nicht dürfen = must not. müssen = to have to. nicht müssen = you don't have to, but you can. This one is different from English!
+row: Hier darf man parken. | You may park here.
+row: Hier darf man nicht parken. | You must not park here.
+row: Man muss einen Helm tragen. | You have to wear a helmet.
+row: Du musst nicht kommen. | You don't have to come.
+marg: modal verbpos
+@words Verkehr
+🪖=der Helm=helmet;🅿️=parken=to park;🛑=anhalten=to stop;🚦=die Ampel=traffic light;🛣️=die Autobahn=motorway;🪪=der Führerschein=driving licence;👮=die Polizei=police;🚶=der Fußgänger=pedestrian;🪧=das Verkehrsschild=road sign;📜=die Regel=rule
+@words Umwelt und Regeln
+🌍=die Umwelt=environment;♻️=Müll trennen=to separate rubbish;🐕‍🦺=die Leine=lead, leash;🤫=stören=to disturb;🚯=wegwerfen=to throw away;🙄=egal=doesn't matter;✅=richtig=right, correct;❌=falsch=wrong;🌳=die Natur=nature;💡=Strom sparen=to save electricity
+@set Müssen und dürfen
+G|🚭|Im Krankenhaus _ man nicht rauchen.|darf|muss|dürfen|You must not smoke in hospital.|nicht dürfen = it is forbidden.
+G|🪖|Auf dem Motorrad _ man einen Helm tragen.|muss|darf|musst|You have to wear a helmet on a motorbike.|müssen = it is a rule, you have no choice.
+G|🏖️|Heute ist Sonntag. Du _ nicht arbeiten.|musst|muss|müsst|Today is Sunday. You don't have to work.|nicht müssen = not necessary, but possible.
+G|🐕‍🦺|Ihr _ den Hund an die Leine nehmen.|müsst|musst|müssen|You (all) have to put the dog on a lead.|ihr müsst, du musst: the umlaut is with ihr.
+G|🅿️|_ ich hier parken?|Darf|Dürfen|Darfst|May I park here?|ich darf: no ending with ich and er.
+T|🤫|Es ist 23 Uhr. Wir _ nicht so laut sein.|dürfen|It is 11 pm. We must not be so loud.|wir dürfen, but ich darf.
+B|♻️|In Germany you have to separate the rubbish.|In Deutschland muss man den Müll trennen.|der trennt|The modal verb is second, trennen is last.
+B|🪪|You must not drive without a licence.|Du darfst nicht ohne Führerschein fahren.|musst fährst|nicht dürfen = must not!
+R|🚲|Darf man hier Fahrrad fahren?|Nein, das ist leider verboten.|Ja, ich habe ein Fahrrad.|Das Fahrrad ist rot.|May you cycle here? → No, unfortunately that is forbidden.|verboten = not allowed.
+S|erlaubt ✅|verboten 🚫|Hier darf man parken./0;Rauchen verboten!/1;Du darfst fotografieren./0;Man darf hier nicht baden./1;Eintritt frei!/0;Kein Zutritt!/1|Look for nicht, kein or verboten.
+
+@topic l22
+grp: momente
+lv: A1.2
+n: 22
+t: Mehr, mehr, mehr?
+de: Kleidung vergleichen, welcher, dieser
+en: Comparing clothes, which one, this one
+ic: 👗
+rule: Compare with -er + als: billiger als. Same = so … wie. The top is am …-sten: am billigsten. gern, gut and viel are irregular. welcher and dieser have the same endings as der.
+row: billig – billiger – am billigsten | cheap – cheaper – cheapest
+row: gut – besser – am besten | good – better – best
+row: gern – lieber – am liebsten | like – prefer – like best
+row: viel – mehr – am meisten | much – more – most
+row: Welchen Hut nimmst du? Diesen. | Which hat are you taking? This one.
+marg: compar adj
+@words Kleidung
+🧦=die Socke=sock;👟=der Turnschuh=trainer, sneaker;👖=die Jeans=jeans;👕=das T-Shirt=T-shirt;🪡=nähen=to sew;🔁=tauschen=to swap;🛍️=der Secondhandladen=second-hand shop;📏=die Größe=size;🎨=die Farbe=colour;⭐=die Qualität=quality
+@words Vergleichen
+🪙=billig=cheap;💎=teuer=expensive;📐=lang=long;✂️=kurz=short;⚖️=genauso=just as;🏆=am besten=best;➕=mehr=more;➖=weniger=less, fewer;🛋️=bequem=comfortable;🤡=witzig=funny
+@set Vergleiche
+G|👖|Die blaue Jeans ist _ als die schwarze.|billiger|billig|am billigsten|The blue jeans are cheaper than the black ones.|als shows you need the -er form.
+G|👟|Diese Schuhe sind genauso teuer _ meine.|wie|als|denn|These shoes are just as expensive as mine.|genauso … wie = just as … as.
+G|🏆|Dieser Mantel gefällt mir am _ .|besten|gut|besser|I like this coat best.|gut, besser, am besten.
+G|🎩|_ Hut gefällt dir?|Welcher|Welchen|Welche|Which hat do you like?|Der Hut gefällt: subject, so Nominativ, welcher.
+G|🎩|_ Hut möchtest du kaufen?|Welchen|Welcher|Welches|Which hat would you like to buy?|You buy the hat: Akkusativ, welchen.
+T|☕|Ich trinke gern Tee, aber _ Kaffee.|lieber|I like tea, but I prefer coffee.|gern → lieber → am liebsten.
+B|🧥|The jacket is more expensive than the dress.|Die Jacke ist teurer als das Kleid.|wie teuer|teuer loses an e: teurer.
+B|👕|I find this T-shirt nicer.|Ich finde dieses T-Shirt schöner.|diesen schönsten|das T-Shirt → dieses T-Shirt.
+R|🧣|Welche Mütze nimmst du?|Diese hier, sie ist wärmer.|Dieser hier, er ist warm.|Ja, eine Mütze.|Which hat are you taking? → This one, it is warmer.|die Mütze → diese, sie.
+S|Komparativ|Superlativ|größer/0;am größten/1;mehr/0;am meisten/1;lieber/0;am schönsten/1|Superlativ: am …-sten.
+
+@topic l23
+grp: momente
+lv: A1.2
+n: 23
+t: Es regnet. Na und?
+de: Wetter, denn, ans Meer / am Meer
+en: Weather, giving reasons, going to or being at a place
+ic: 🌦️
+rule: Wohin? → Akkusativ: ans Meer, in die Berge, auf die Insel. Wo? → Dativ: am Meer, in den Bergen, auf der Insel. -los means without: wolkenlos = without clouds.
+row: Es regnet. / Es schneit. | It is raining. / It is snowing.
+row: Es ist windig und kühl. | It is windy and cool.
+row: Wir fahren ans Meer. | We are going to the sea.
+row: Wir sind am Meer. | We are at the seaside.
+marg: wechsel conn
+@words Wetter
+☀️=sonnig=sunny;🌬️=windig=windy;☁️=bewölkt=cloudy;🌫️=der Nebel=fog;⛈️=das Gewitter=thunderstorm;🧊=der Hagel=hail;🥵=heiß=hot;🥶=kalt=cold;🧥=kühl=cool;❄️=schneien=to snow;🌧️=regnen=to rain;⚡=der Blitz=lightning
+@words Reiseziele
+🌊=das Meer=sea;🏔️=die Berge=mountains;🏜️=die Wüste=desert;🌴=der Dschungel=jungle;🏝️=die Insel=island;🌕=der Mond=moon;🗺️=die Reise=journey;🏨=das Reisebüro=travel agency;💭=der Traum=dream;🌌=der Himmel=sky
+@set Wetter und Reisen
+G|🌊|Im Sommer fahren wir _ Meer.|ans|am|im|In summer we go to the sea.|Wohin? → Akkusativ: an + das = ans.
+G|🏖️|Jetzt sind wir _ Meer.|am|ans|zum|Now we are at the seaside.|Wo? → Dativ: an + dem = am.
+G|🏔️|Meine Eltern wandern in _ Bergen.|den|die|dem|My parents are hiking in the mountains.|Wo? + plural = in den Bergen, with -n.
+G|🏝️|Wir fliegen auf _ Insel.|eine|einer|einem|We are flying to an island.|Wohin? → Akkusativ: auf eine Insel.
+G|🌂|Nimm den Schirm mit, _ es regnet bald.|denn|weil|aber|Take the umbrella, because it will rain soon.|After denn the verb stays second. weil would send it to the end.
+T|❄️|Schau, alles ist weiß! Es _ .|schneit|Look, everything is white! It is snowing.|schneien → es schneit.
+B|☀️|The sun is shining and the sky is blue.|Die Sonne scheint und der Himmel ist blau.|das scheinen|und joins two normal sentences.
+B|💨|I don't like autumn because it is often windy.|Ich mag den Herbst nicht, denn es ist oft windig.|der weil|denn + normal word order.
+R|⛈️|Wie ist das Wetter in Hamburg?|Schlecht! Es gibt ein Gewitter.|Hamburg ist groß.|Am Wochenende.|What is the weather like in Hamburg? → Bad! There is a thunderstorm.|Wie ist das Wetter? = the standard weather question.
+S|Wohin? ➡️|Wo? 📍|ans Meer/0;am Meer/1;in die Stadt/0;in der Stadt/1;ins Kino/0;im Kino/1|ins, ans, in die = going there. im, am, in der = being there.
+
+@topic l24
+grp: momente
+lv: A1.2
+n: 24
+t: Mein Glückstag
+de: Feste, Datum, ich würde gern
+en: Celebrations, dates, wishes with würde
+ic: 🎊
+rule: Dates: 1 to 19 get -te, from 20 on -ste. With am add -n: am ersten Mai, am zwanzigsten Juni. Wishes: ich würde gern + infinitive at the end.
+row: der erste, zweite, dritte Mai | the first, second, third of May
+row: am siebten Juli | on the seventh of July
+row: am einundzwanzigsten März | on the twenty-first of March
+row: Ich würde gern tanzen. | I would like to dance.
+row: Herzlichen Glückwunsch! | Congratulations!
+marg: time modal
+@words Feste
+🎂=der Geburtstag=birthday;🎄=Weihnachten=Christmas;🐣=Ostern=Easter;🎆=Silvester=New Year's Eve;💒=die Hochzeit=wedding;🎭=der Karneval=carnival;🎈=die Feier=party, celebration;🍀=der Glückstag=lucky day;🎊=gratulieren=to congratulate;🥂=anstoßen=to clink glasses
+@words Ordinalzahlen
+1.=der erste=the first;2.=der zweite=the second;3.=der dritte=the third;4.=der vierte=the fourth;7.=der siebte=the seventh;8.=der achte=the eighth;10.=der zehnte=the tenth;20.=der zwanzigste=the twentieth;31.=der einunddreißigste=the thirty-first
+@set Datum und Wünsche
+G|📅|Heute ist der _ Mai. (3.5.)|dritte|drei|dritten|Today is the third of May.|Heute ist der …te: Nominativ, ending -e.
+G|🎂|Ich habe am _ August Geburtstag. (1.8.)|ersten|erste|eins|My birthday is on the first of August.|am + -ten: am ersten August.
+G|🎆|Silvester ist am einunddreißig_ Dezember.|sten|ten|ste|New Year's Eve is on 31 December.|From 20 on it is -sten after am.
+G|💃|Ich _ gern tanzen gehen.|würde|werde|wurde|I would like to go dancing.|ich würde gern = I would like to. Mind the ü!
+G|🧺|Wir _ gern ein Picknick machen.|würden|würde|werden|We would like to have a picnic.|wir würden + infinitive at the end.
+T|🎂|Du hast heute Geburtstag? Herzlichen _ !|Glückwunsch|It's your birthday today? Congratulations!|Herzlichen Glückwunsch fits every happy event.
+B|🎸|What would you like to do today?|Was würdest du heute gern machen?|würde machst|würdest is second, machen is at the end.
+B|💒|The wedding is on the seventh of July.|Die Hochzeit ist am siebten Juli.|siebte im|am + date: siebten.
+R|📆|Wann hast du Geburtstag?|Am zwölften März.|Um zwölf Uhr.|Zwölf Jahre.|When is your birthday? → On the twelfth of March.|A date answers with am + -ten or -sten.
+S|-te(n)|-ste(n)|4. Mai/0;25. Mai/1;12. Juni/0;20. Juni/1;19. Juli/0;31. Juli/1|1 to 19 = -te, from 20 on = -ste.

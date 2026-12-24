@@ -1,0 +1,1054 @@
+# Wörterbuch for the "Wörter" margin.  lemma|English|forms
+#   ~  = add the regular verb forms    a = add the adjective endings    ein+kaufen = separable verb
+#   Words from the vocabulary lists are added automatically; list them here only when they need more forms.
+# --- little words ---
+ich|I
+du|you (one friend)
+er|he / it
+sie|she / they
+Sie|you (polite)
+es|it
+wir|we
+ihr|you (all) / her
+mich|me
+dich|you (direct object)
+ihn|him / it
+uns|us
+euch|you (all)
+mir|(to) me
+dir|(to) you
+ihm|(to) him
+ihnen|(to) them
+Ihnen|(to) you (polite)
+sich|himself / herself / themselves
+der|the
+die|the
+das|the / that
+den|the (direct object)
+dem|(to) the
+ein|a, one|eine einen einem einer eines
+kein|no, not a|keine keinen keinem keiner keines
+mein|my|meine meinen meinem meiner meines
+meins|mine
+dein|your (one friend)|deine deinen deinem deiner deines
+seine|his|sein seinen seinem seiner seines
+ihre|her / their|ihren ihrem ihrer ihres
+Ihr|your (polite)|Ihre Ihren Ihrem Ihrer
+unser|our|unsere unseren unserem unserer
+euer|your (all)|eure euren eurem eurer
+dieser|this|diese diesen diesem dieses
+welcher|which|welche welchen welchem welches
+jeder|every|jede jeden jedem jedes
+alle|all, everyone|allen aller
+alles|everything
+man|one, you (people in general)
+jemand|someone|jemanden jemandem
+etwas|something, a little
+nichts|nothing
+viel|much, a lot|viele vielen vieler vieles
+wenig|little, not much|wenige wenigen
+mehr|more
+weniger|less, fewer
+beide|both|beiden
+und|and
+oder|or
+aber|but
+denn|because
+sondern|but (instead)
+weil|because (verb at the end)
+wenn|if, when
+ob|whether, if
+als|than / as
+wie|how / like, as
+so|so, like this
+also|so, therefore
+deshalb|that is why
+dafür|for it
+dagegen|against it
+dabei|with it, there
+dran|on it / your turn
+in|in, into
+im|in the
+ins|into the
+an|at, on
+am|at the, on the
+ans|to the
+auf|on, onto
+aus|from, out of
+bei|at, with (a person's place)
+beim|at the
+mit|with, by
+nach|to / after
+von|from, of
+vom|from the
+zu|to / too
+zum|to the (der/das)
+zur|to the (die)
+für|for
+ohne|without
+um|at (a time) / around
+durch|through
+gegen|against
+seit|since, for (time)
+bis|until, to
+ab|from … on
+vor|in front of / before, ago
+hinter|behind
+neben|next to
+zwischen|between
+über|above, over / about
+unter|under
+außer|except, out of
+wer|who
+was|what
+wo|where
+wen|whom
+wem|(to) whom
+wohin|where to
+woher|where from
+wann|when
+warum|why
+wofür|what for
+worum|what about
+wie viel|how much
+wie viele|how many
+ja|yes
+nein|no
+doch|yes! (after “not”) / do …
+nicht|not
+nie|never
+immer|always
+oft|often
+manchmal|sometimes
+meistens|mostly, usually
+auch|also, too
+nur|only
+schon|already
+noch|still / another
+noch einmal|once more
+sehr|very
+zu Hause|at home
+nach Hause|(going) home
+ganz|whole, completely|a
+gerade|just now, right now
+gleich|soon, in a moment / same
+bald|soon
+sofort|at once
+jetzt|now
+dann|then
+da|there, here
+dort|there
+hier|here
+hin|there (away)
+her|here (towards me)
+herein|in(side)
+raus|out
+drüben|over there
+draußen|outside
+zurück|back
+weg|gone, away
+los|off, away / wrong (Was ist los?)
+rechts|right
+links|left
+direkt|directly
+zuerst|first
+endlich|finally
+einmal|once
+dreimal|three times
+wieder|again
+vielleicht|maybe
+wirklich|really
+bestimmt|surely, definitely
+unbedingt|definitely
+natürlich|of course
+eigentlich|actually
+ziemlich|quite
+fast|almost
+sonst|otherwise
+leider|unfortunately
+leid|sorry (es tut mir leid = I'm sorry)
+gern|gladly (= like doing it)|gerne
+lieber|rather, prefer
+liebsten|most of all (am liebsten)
+am besten|best
+meisten|most (am meisten)
+ein bisschen|a little
+bisschen|a little
+zusammen|together
+allein|alone
+einfach|simply, easy|a
+genauso|just as
+bitte|please
+danke|thank you
+der Dank|thanks
+hallo|hello
+hey|hey
+tschüss|bye
+super|super, great
+okay|OK
+spazieren|to go for a walk
+pro|per
+recht|right (du hast recht = you are right)
+Ski|ski
+getrennt|separate(ly)
+Guten Morgen|good morning
+Guten Tag|hello, good day
+Guten Abend|good evening
+Gute Nacht|good night
+Vielen Dank|thank you very much
+zu Fuß|on foot
+nach rechts|to the right
+nach links|to the left
+spazieren gehen|to go for a walk
+Wiedersehen|see you again
+Auf Wiedersehen|goodbye
+Achtung|watch out!
+inkl|including
+plural|more than one
+formal|formal, polite
+# --- time ---
+heute|today
+morgen|tomorrow
+gestern|yesterday
+früh|early|a früher
+früher|earlier / in the past
+spät|late|a später
+abends|in the evenings
+morgens|in the mornings
+nachts|at night
+mittags|at midday
+nachmittags|in the afternoons
+freitags|on Fridays
+sonntags|on Sundays
+der Tag|day|Tage Tagen
+der Arbeitstag|working day
+der Schultag|school day
+der Feiertag|public holiday
+der Morgen|morning
+der Vormittag|morning (before noon)
+der Mittag|midday
+der Nachmittag|afternoon|nachmittag
+der Abend|evening|Abende
+der Freitagabend|Friday evening
+der Sonntagmorgen|Sunday morning
+die Nacht|night|Nächte
+die Mitternacht|midnight
+das Wochenende|weekend
+die Woche|week|Wochen
+der Monat|month|Monate Monaten
+das Jahr|year|Jahre Jahren
+die Stunde|hour|Stunden
+die Minute|minute|Minuten
+der Moment|moment
+die Uhr|clock, watch / o'clock|Uhren
+das Viertel|quarter
+halb|half|a
+die Zeit|time|Zeiten
+der Januar|January
+der Februar|February
+der März|March
+der April|April
+der Mai|May
+der Juni|June
+der Juli|July
+der August|August
+der September|September
+der Oktober|October
+der November|November
+der Dezember|December
+Montag|Monday
+Dienstag|Tuesday
+Mittwoch|Wednesday
+Donnerstag|Thursday
+Freitag|Friday
+Samstag|Saturday
+Sonntag|Sunday
+der erste|the first|ersten erster erstes
+erst|only, not until
+zweite|second|zweiten
+dritte|third|dritten
+siebte|seventh|siebten
+zehnte|tenth|zehnten
+zwölfte|twelfth|zwölften
+elf|eleven
+dreißig|thirty
+vierzig|forty
+fünfzig|fifty
+sechzig|sixty
+eins|one
+zwei|two
+drei|three
+vier|four
+fünf|five
+sechs|six
+sieben|seven
+acht|eight
+neun|nine
+zehn|ten
+zwölf|twelve
+zwanzig|twenty
+hundert|hundred
+tausend|thousand
+einunddreißig|thirty-one
+letzte|last|letzten letzter letztes
+nächste|next|nächsten nächster nächstes
+minus|minus
+# --- sein, haben, modal ---
+sein|to be|bin bist ist sind seid war warst waren wart gewesen sei seien
+haben|to have|~ hast hat hatte hattest hatten hattet gehabt
+werden|to become, will|~ wird wirst wurde würde würden würdest geworden
+können|can, to be able to|kann kannst könnt konnte könnte
+müssen|must, to have to|muss musst müsst
+dürfen|to be allowed to, may|darf darfst dürft
+wollen|to want to|will willst wollt wollte
+sollen|should, to be supposed to|soll sollst sollt sollte
+mögen|to like|mag magst mögt
+möchten|would like (to)|möchte möchtest möchtet
+wissen|to know (a fact)|weiß weißt wisst gewusst
+# --- verbs ---
+antworten|to answer|~
+arbeiten|to work|~
+backen|to bake|~ bäckst bäckt gebacken
+baden|to have a bath, to bathe|~
+bedeuten|to mean|~
+beeilen|to hurry (sich beeilen)|~ beeil
+beginnen|to begin|~ begonnen
+bekommen|to get, to receive|~
+benutzen|to use|~
+bereiten|to prepare|~
+besichtigen|to view, to visit|~
+bestellen|to order|~
+besuchen|to visit|~
+bewegen|to move (sich bewegen)|~
+bezahlen|to pay|~
+biegen|to turn|~ gebogen
+bleiben|to stay|~ geblieben
+blühen|to bloom, to flower|~
+brauchen|to need|~
+bringen|to bring|~ gebracht
+buchen|to book|~
+buchstabieren|to spell|~
+bügeln|to iron|~ bügle
+danken|to thank|~
+dauern|to last, to take (time)|~ dauer
+decken|to cover, to lay (the table)|~
+denken|to think|~ gedacht
+drucken|to print|~
+duschen|to have a shower|~
+empfehlen|to recommend|~ empfiehlst empfiehlt empfohlen
+enden|to end|~
+entschuldigen|to excuse, to apologise|~
+erklären|to explain|~
+erreichen|to reach, to catch|~
+erzählen|to tell|~
+essen|to eat|~ isst iss gegessen esst
+fahren|to go (by vehicle), to drive|~ fährst fährt gefahren
+fangen|to catch|~ fängst fängt gefangen
+fehlen|to be missing|~
+feiern|to celebrate|~ feiere feierst feiert
+finden|to find / to think (good, bad)|~ gefunden
+fliegen|to fly|~ geflogen
+fotografieren|to take photos|~
+fragen|to ask|~
+fressen|to eat (animals)|~ frisst
+freuen|to be happy (sich freuen)|~
+sich freuen auf|to look forward to
+sich freuen über|to be happy about
+frühstücken|to have breakfast|~
+fühlen|to feel (sich fühlen)|~
+füllen|to fill|~
+funktionieren|to work (a machine)|~
+geben|to give|~ gibst gibt gib gegeben
+es gibt|there is, there are
+gibt es|is there, are there
+gefallen|to please (Es gefällt mir = I like it)|~ gefällst gefällt
+gehen|to go (on foot)|~ gegangen
+gehören|to belong to|~
+gelten|to be valid|gilt
+gewinnen|to win|~ gewonnen
+glauben|to believe, to think|~
+gratulieren|to congratulate|~
+grillen|to grill, to barbecue|~
+gründen|to found, to start|~
+grüßen|to greet|~
+hängen|to hang|~ gehangen
+halten|to hold, to stop|~ hältst hält gehalten
+heiraten|to marry|~
+heißen|to be called|~ heißt geheißen
+helfen|to help|~ hilfst hilft hilf geholfen
+holen|to fetch, to get|~
+hören|to hear, to listen|~
+interessieren|to interest|~
+sich interessieren für|to be interested in
+joggen|to jog|~
+kaufen|to buy|~
+kennen|to know (a person, a place)|~ gekannt
+klettern|to climb|~ klettere klettert geklettert
+klingen|to sound|~ geklungen
+kochen|to cook|~
+kommen|to come|~ gekommen
+kosten|to cost|~
+lachen|to laugh|~
+landen|to land|~
+lassen|to let, to leave|~ lässt lass gelassen
+laufen|to run, to walk|~ läufst läuft gelaufen
+leben|to live|~
+legen|to lay, to put (flat)|~
+lernen|to learn, to study|~
+lesen|to read|~ liest lies gelesen
+lieben|to love|~
+liegen|to lie, to be (flat)|~ gelegen
+machen|to do, to make|~
+malen|to paint|~
+nähen|to sew|~
+nehmen|to take|~ nimmst nimmt nimm genommen
+nerven|to annoy|~
+öffnen|to open|~
+packen|to pack|~
+parken|to park|~
+passen|to fit, to suit|~
+probieren|to try, to taste|~ probier
+putzen|to clean|~
+rauchen|to smoke|~
+räumen|to clear, to tidy|~
+reden|to talk|~
+regnen|to rain|~
+reisen|to travel|~
+rennen|to run (fast)|~ gerannt
+reparieren|to repair|~
+reservieren|to reserve|~
+rufen|to call, to shout|~ gerufen
+ruhen|to rest|~
+sagen|to say, to tell|~
+sammeln|to collect|~ sammle sammelst sammelt gesammelt
+schaffen|to manage, to do it|~
+schauen|to look|~
+scheinen|to shine|~ geschienen
+schenken|to give (a present)|~
+schicken|to send|~
+schlafen|to sleep|~ schläfst schläft geschlafen
+schließen|to close|~ geschlossen
+schmecken|to taste (good)|~
+schneiden|to cut|~ geschnitten
+schneien|to snow|~
+schreiben|to write|~ geschrieben
+schwimmen|to swim|~ geschwommen
+sehen|to see, to watch|~ siehst sieht gesehen
+setzen|to sit (down), to put|~
+singen|to sing|~ gesungen
+sitzen|to sit|~ gesessen
+sparen|to save|~
+spielen|to play|~
+sprechen|to speak|~ sprichst spricht sprich gesprochen
+springen|to jump|~ gesprungen
+staubsaugen|to vacuum|~
+stehen|to stand, to be (upright)|~ gestanden
+steigen|to climb, to get on|~ gestiegen
+stellen|to put (upright)|~
+stören|to disturb|~
+studieren|to study (at university)|~
+suchen|to look for|~
+tanzen|to dance|~
+tauschen|to swap|~
+telefonieren|to talk on the phone|~
+tragen|to wear, to carry|~ trägst trägt getragen
+trainieren|to train|~
+treffen|to meet (sich treffen)|~ triffst trifft getroffen
+trennen|to separate|~
+trinken|to drink|~ getrunken
+tun|to do|~ tue tust tut getan
+überweisen|to transfer (money)|~ überwiesen
+unterschreiben|to sign|~ unterschrieben
+verbinden|to connect|~ verbunden
+verdienen|to earn|~
+vereinbaren|to arrange|~
+vergessen|to forget|~ vergisst vergiss
+verkaufen|to sell|~
+verschieben|to postpone|~ verschoben
+verstehen|to understand|~ verstanden
+versuchen|to try|~
+wachsen|to grow|~ wächst gewachsen
+wandern|to hike|~ wandere wanderst wandert gewandert
+warten|to wait|~
+warten auf|to wait for
+waschen|to wash|~ wäschst wäscht gewaschen
+wehtun|to hurt|weh
+weinen|to cry|~
+wiederholen|to repeat|~
+wohnen|to live (in a place)|~
+zahlen|to pay|~
+zeigen|to show|~
+ziehen|to pull, to move|~ gezogen
+raten|to guess|~ rätst rät
+werfen|to throw|~ wirfst wirft geworfen
+wechseln|to change|~ wechsle wechselst wechselt
+küssen|to kiss|~
+# --- separable verbs ---
+ab+biegen|to turn off
+ab+fahren|to depart
+ab+holen|to pick up
+ab+sagen|to cancel
+ab+waschen|to wash up
+an+fangen|to start, to begin
+an+halten|to stop
+an+kommen|to arrive
+an+machen|to switch on
+an+melden|to register
+an+probieren|to try on
+an+rufen|to call (phone)
+an+stoßen|to clink glasses
+an+ziehen|to put on, to get dressed
+auf+hören|to stop
+auf+machen|to open
+auf+passen|to watch out, to look after
+auf+räumen|to tidy up
+auf+stehen|to get up
+aus+füllen|to fill in
+aus+machen|to switch off
+aus+ruhen|to rest
+aus+sehen|to look (like)
+aus+steigen|to get off
+aus+geben|to spend (money)
+ein+geben|to type in
+ein+kaufen|to go shopping
+ein+laden|to invite
+ein+schlafen|to fall asleep
+ein+steigen|to get on
+ein+werfen|to post (a letter)
+ein+ziehen|to move in
+fern+sehen|to watch TV
+kennen+lernen|to get to know, to meet
+los+fahren|to set off
+mit+bringen|to bring along
+mit+kommen|to come along
+mit+nehmen|to take along
+statt+finden|to take place
+um+steigen|to change (trains)
+um+tauschen|to exchange
+um+ziehen|to move house
+vor+bereiten|to prepare
+vor+stellen|to introduce
+weg+werfen|to throw away
+zu+hören|to listen
+zu+machen|to close
+zurück+rufen|to call back
+melden|to report|~
+stoßen|to push|~ stößt gestoßen
+laden|to load|~ lädst lädt geladen
+# --- adjectives ---
+alt|old|a älter ältere älteren ältesten älteste
+anstrengend|tiring, hard|a
+arbeitslos|unemployed|a
+berühmt|famous|a
+bequem|comfortable|a
+besser|better|bessere
+besten|best|beste bester bestes
+besetzt|busy, engaged
+billig|cheap|a billigsten
+blau|blue|a
+blond|blonde|a
+böse|angry, evil|a
+braun|brown|a
+breit|wide|a
+bunt|colourful|a
+dick|thick, fat|a
+doof|stupid, silly|a
+dunkel|dark|dunkle dunklen dunkler dunkles
+dunkelblau|dark blue|a
+dunkelbraun|dark brown|a
+egal|doesn't matter
+eigen|own|a
+elegant|elegant|a
+eng|tight, narrow|a
+erkältet|(to have) a cold
+erlaubt|allowed
+ernst|serious|a
+falsch|wrong|a
+faul|lazy|a
+fertig|ready, finished|a
+fit|fit
+fleißig|hard-working|a fleißigste
+frei|free|a
+freundlich|friendly|a
+frisch|fresh|a
+froh|glad|a
+furchtbar|terrible|a
+geduldig|patient|a
+geehrte|dear (formal letter)|geehrter geehrten
+gefährlich|dangerous|a
+gelb|yellow|a
+gemütlich|cosy|a
+geöffnet|open
+geschlossen|closed
+gesund|healthy|a gesünder
+glücklich|happy|a
+golden|golden|goldene goldenen
+grau|grey|a
+groß|big, tall|a größer größten größte
+grün|green|a
+günstig|cheap, good value|a
+gut|good, well|a
+hässlich|ugly|a
+heiß|hot|a
+hell|bright, light|helle hellen heller helles
+hellgrün|light green|a
+herzlich|warm, sincere|a
+hoch|high|hohe hohen hoher hohes höher höchsten höchste
+hübsch|pretty|a
+hungrig|hungry|a
+ideal|ideal|a
+intelligent|intelligent|a
+interessant|interesting|a
+italienisch|Italian|a
+jung|young|a jünger jüngsten jüngste
+kalt|cold|a kälter
+kaputt|broken|a
+klein|small|a kleinsten kleinste
+kostenlos|free of charge|a
+krank|ill|a
+kreativ|creative|a
+kühl|cool|a
+kurz|short|a kürzer
+lang|long|a länger
+lange|(for) a long time
+langsam|slow|a
+langweilig|boring|a
+laut|loud|a
+lecker|delicious|a
+ledig|single, unmarried
+leer|empty|a
+leicht|easy, light|a
+leise|quiet|a leiser
+lieb|dear, kind|liebe lieben lieber liebes
+lockig|curly|a
+lustig|funny|a lustigsten
+modern|modern|a
+möbliert|furnished|a
+müde|tired|a
+nass|wet|a
+nervös|nervous|a
+nett|nice, kind|a
+neu|new|a
+neugierig|curious|a
+offen|open|a
+ordentlich|tidy|a
+pünktlich|on time|a
+richtig|right, correct|a
+rot|red|a
+ruhig|quiet, calm|a
+rund|round|a
+satt|full (not hungry)
+sauber|clean|a
+sauer|annoyed, sour
+scharf|sharp, spicy|a
+schlank|slim|a
+schlecht|bad|a
+schmutzig|dirty|a
+schnell|fast, quick|a schnellsten schnellste
+schön|beautiful, nice|a schönsten
+schrecklich|terrible|a
+schüchtern|shy|a
+schwarz|black|a
+schwer|heavy, difficult|a
+sicher|safe, sure|a sicheren
+sonnig|sunny|a
+spannend|exciting|a
+sportlich|sporty|a
+unsportlich|not sporty|a
+stark|strong|a
+streng|strict|a
+süß|sweet, cute|a süßesten
+sympathisch|likeable, nice|a
+teuer|expensive|teure teuren teurer teures teuersten
+toll|great|a
+traurig|sad|a
+üblich|usual|a
+unfreundlich|unfriendly|a
+verboten|forbidden
+verheiratet|married
+voll|full|a
+warm|warm|a wärmer wärmsten
+weiß|white|weiße weißen weißer weißes
+weit|far, wide|a
+wichtig|important|a
+windig|windy|a
+witzig|funny|a
+wütend|furious|a
+zentral|central|a
+# --- people ---
+der Herr|Mr, gentleman|Herrn Herren
+die Dame|lady|Damen
+der Mann|man, husband|Männer Männern
+die Frau|woman, wife, Mrs|Frauen
+das Kind|child|Kinder Kindern
+der Junge|boy|Jungen Jungs
+das Mädchen|girl
+die Leute|people|Leuten
+die Person|person|Personen
+die Familie|family|Familien
+der Vater|father|Väter
+die Mutter|mother|Mütter
+der Bruder|brother|Brüder Brüdern
+die Schwester|sister|Schwestern
+der Sohn|son|Söhne
+die Tochter|daughter|Töchter
+die Tante|aunt
+der Onkel|uncle
+der Opa|grandpa
+die Oma|grandma
+die Großeltern|grandparents
+die Zwillinge|twins
+das Baby|baby|Babys
+die Mama|mum
+der Papa|dad
+der Freund|(boy)friend|Freunde Freunden
+die Freundin|(girl)friend|Freundinnen
+der Kollege|colleague (man)|Kollegen
+die Kollegin|colleague (woman)|Kolleginnen
+der Nachbar|neighbour (man)|Nachbarn
+die Nachbarin|neighbour (woman)
+der Chef|boss (man)
+die Chefin|boss (woman)
+der Gast|guest|Gäste Gästen
+die Gastgeberin|host (woman)
+der Kunde|customer (man)|Kunden
+die Kundin|customer (woman)
+der Tourist|tourist|Touristen
+der Patient|patient|Patienten
+der Anfänger|beginner
+der Nachmieter|next tenant
+der Schüler|pupil (boy)|Schülern
+die Schülerin|pupil (girl)|Schülerinnen
+der Student|student (man)|Studenten
+die Studentin|student (woman)|Studentinnen
+der Lehrer|teacher (man)|Lehrern
+die Lehrerin|teacher (woman)|Lehrerinnen
+die Ärztin|doctor (woman)
+der Arzt|doctor (man)|Ärzte
+der Zahnarzt|dentist
+der Bäcker|baker
+der Koch|cook (man)|Köche
+der Friseur|hairdresser (man)
+der Ingenieur|engineer|Ingenieurin
+die Schauspielerin|actress
+die Elektrikerin|electrician (woman)
+der Kellner|waiter
+der Vegetarier|vegetarian (man)
+die Vegetarierin|vegetarian (woman)
+das Team|team
+# --- places ---
+Deutschland|Germany
+Berlin|Berlin
+München|Munich
+Köln|Cologne
+Wien|Vienna
+Bayern|Bavaria
+Rom|Rome
+Italien|Italy
+Spanien|Spain
+Indien|India
+England|England
+Amerika|America
+Russland|Russia
+Japan|Japan
+Europa|Europe
+Mallorca|Majorca (island)
+die Zugspitze|Germany's highest mountain
+der Mount Everest|highest mountain in the world
+Deutsch|German
+Englisch|English
+Französisch|French
+Italienisch|Italian
+Hindi|Hindi
+die Muttersprache|mother tongue
+die Sprache|language|Sprachen
+die Stadt|city, town|Städte
+das Dorf|village
+das Zentrum|centre
+der Ort|place|Orte
+der Lieblingsort|favourite place
+die Straße|street, road|Straßen
+die Hauptstraße|main street
+die Ecke|corner
+die Nähe|nearby area (in der Nähe = nearby)
+der Platz|square, place, seat|Plätze
+der Parkplatz|car park, parking space
+der Marktplatz|market square
+der Spielplatz|playground|Spielplätze
+der Park|park|Parks
+der See|lake
+der Zoo|zoo
+die Kirche|church|Kirchen
+das Museum|museum|Museen
+das Restaurant|restaurant
+das Café|café
+das Hotel|hotel|Hotels
+das Hotelzimmer|hotel room
+der Supermarkt|supermarket
+der Laden|shop
+das Geschäft|shop|Geschäfte
+das Möbelhaus|furniture shop
+der Bahnhof|station
+die Bushaltestelle|bus stop
+der Bahnsteig|platform|Bahnsteige
+das Gleis|platform, track
+die Linie|line (bus, tram)
+die S-Bahn|city train
+das Taxi|taxi
+das Motorrad|motorbike
+das Rad|bike, wheel
+das Damenrad|women's bike
+das Fahrrad|bicycle|Fahrräder
+das Auto|car|Autos
+der Bus|bus
+die Garage|garage
+das Schiff|ship|Schiffe
+die Rakete|rocket|Raketen
+der Flug|flight
+das Schwimmbad|swimming pool
+der Pool|pool
+das Fitnessstudio|gym
+das Studio|studio
+das Konzerthaus|concert hall
+die Schule|school|Schulen
+die Grundschule|primary school
+die Volkshochschule|adult education centre
+die Universität|university
+die Uni|uni, university
+die Klasse|class
+die Kantine|canteen
+das Büro|office
+die Sparkasse|savings bank
+das Zimmer|room|Zimmern
+das Haus|house|Häuser Hause
+die Wohnung|flat, apartment|Wohnungen
+die WG|shared flat
+der Keller|cellar
+der Stock|floor, storey
+der Boden|floor, ground
+die Wand|wall|Wände
+die Seite|page, side
+der Mond|moon
+der Berg|mountain|Berge Bergen
+die Brücke|bridge|Brücken
+der Turm|tower|Türme
+die Sehenswürdigkeit|sight, attraction|Sehenswürdigkeiten
+das Meer|sea
+das Land|country, countryside|Länder
+die Heimat|home, homeland
+# --- things ---
+der Tisch|table|Tische
+der Stuhl|chair|Stühle Stühlen
+das Bett|bed|Betten
+die Tür|door|Türen
+Dr|doctor (title)
+das Start-up|start-up
+die Lampe|lamp|Lampen
+das Kissen|cushion, pillow
+die Möbel|furniture
+das Holz|wood
+die Wolle|wool
+das Bild|picture|Bilder Bildern
+das Foto|photo|Fotos
+die Karte|card, map, ticket|Karten
+die Fahrkarte|ticket (for transport)|Fahrkarten
+die Konzertkarte|concert ticket|Konzertkarten
+das Ticket|ticket
+die Kiste|box|Kisten
+der Korb|basket
+die Tasche|bag|Taschen
+der Rucksack|backpack
+der Koffer|suitcase|Koffern
+das Zelt|tent|Zelte
+der Schirm|umbrella
+der Pass|passport
+der Schlüssel|key
+das Handy|mobile phone|Handys
+der Laptop|laptop
+der Computer|computer
+der Drucker|printer|Druckern
+die Computerfirma|computer company
+die App|app
+das WLAN|Wi-Fi
+die E-Mail|email|Mail E-Mails
+die Nachricht|message, news|Nachrichten
+der Brief|letter|Briefe
+der Blog|blog
+der Text|text
+das Wort|word|Wörter
+der Satz|sentence
+die Seite|page, side
+das Heft|exercise book
+der Stift|pen, pencil|Stifte Stiften
+das Buch|book|Bücher Büchern
+die Zeitung|newspaper|Zeitungen
+die Nummer|number|Nummern
+Tel|phone (short)
+der Name|name|Namen
+die Meinung|opinion
+die Idee|idea
+das Problem|problem|Probleme
+das Thema|topic
+die Information|information|Informationen
+die Lust|desire (Lust haben = to feel like it)
+der Spaß|fun
+die Angst|fear
+der Hunger|hunger
+der Durst|thirst
+der Appetit|appetite
+die Hilfe|help
+die Kraft|strength
+der Wunsch|wish
+der Glückwunsch|congratulations
+der Gruß|greeting, regards|Grüße Grüßen
+das Gespräch|conversation
+das Gegenteil|opposite
+das Beispiel|example
+der Besuch|visit, visitors
+der Ausflug|trip, outing
+die Weltreise|trip round the world
+der Spaziergang|walk
+die Arbeit|work
+der Job|job
+der Kurier|courier
+der Kurs|course|Kurse
+der Deutschkurs|German course
+der Tanzkurs|dance course
+der Gitarrenunterricht|guitar lessons
+die Aufgabe|task, exercise|Aufgaben
+die Hausaufgabe|homework|Hausaufgaben
+die Übung|exercise|Übungen
+die Grammatik|grammar
+die Geschichte|history, story
+der Test|test
+die Mathe|maths
+die Informatik|computer science
+die Medizin|medicine
+die Kunst|art
+die Musik|music
+der Jazz|jazz
+der Chor|choir
+das Lied|song|Lieder
+die Gitarre|guitar
+das Klavier|piano
+der Film|film|Filme
+das Spiel|game|Spiele
+der Ball|ball
+der Fußball|football
+der Basketball|basketball
+das Tennis|tennis
+die Spielsachen|toys
+das Spielzeug|toy(s)
+der Teddy|teddy bear
+die Party|party
+das Fest|party, festival
+das Stadtfest|town festival
+das Geschenk|present|Geschenke
+der Euro|euro
+das Geld|money
+die Nebenkosten|extra costs (heating, water)
+NK|extra costs (short)
+der Quadratmeter|square metres|Quadratmetern
+der Eintritt|admission, entry
+der Zutritt|access, entry
+der Betrieb|operation, business
+außer Betrieb|out of order
+der Termin|appointment|Termine
+die Sprechstunde|surgery hours
+der Strom|electricity
+der Schuh|shoe|Schuhe Schuhen
+der Turnschuh|trainer, sneaker|Turnschuhe
+die Sportschuhe|trainers
+die Jacke|jacket|Jacken
+der Mantel|coat|Mäntel
+das Hemd|shirt|Hemden
+das Kleid|dress / (pl.) clothes|Kleider Kleidern
+der Hut|hat|Hüte
+das T-Shirt|T-shirt|T-Shirts
+die Hose|trousers|Hosen
+die Socke|sock|Socken
+der Handschuh|glove|Handschuhe
+die Blume|flower|Blumen
+die Rose|rose
+der Baum|tree|Bäume Bäumen
+das Blatt|leaf, sheet|Blätter
+das Gras|grass
+die Wolke|cloud|Wolken
+die Sonne|sun
+die Kugel|ball, scoop
+das Tier|animal|Tiere Tieren
+der Hund|dog|Hunde Hunden
+die Katze|cat|Katzen
+das Kätzchen|kitten
+der Vogel|bird|Vögel
+das Pferd|horse|Pferde
+die Maus|mouse|Mäuse
+der Hamster|hamster
+der Elefant|elephant|Elefanten
+der Gepard|cheetah
+die Schildkröte|tortoise, turtle
+der Blauwal|blue whale
+# --- food ---
+das Obst|fruit
+das Gemüse|vegetables
+der Apfel|apple|Äpfel Äpfeln
+die Banane|banana|Bananen
+die Birne|pear|Birnen
+die Erdbeere|strawberry|Erdbeeren
+die Mango|mango
+die Tomate|tomato|Tomaten
+die Kartoffel|potato|Kartoffeln
+die Zwiebel|onion|Zwiebeln
+der Pilz|mushroom|Pilze Pilzen
+das Ei|egg|Eier Eiern
+das Brot|bread, loaf|Brote
+das Brötchen|bread roll
+die Suppe|soup
+die Tomatensoße|tomato sauce
+die Pizza|pizza
+die Pasta|pasta
+die Nudeln|pasta, noodles
+die Spaghetti|spaghetti
+der Burger|burger
+die Chips|crisps
+das Eis|ice cream, ice
+die Torte|cake, gateau
+der Käsekuchen|cheesecake
+die Süßigkeiten|sweets
+der Zucker|sugar
+der Saft|juice
+die Cola|cola
+das Bier|beer
+der Wein|wine
+der Alkohol|alcohol
+das Trinken|drinking
+das Lieblingsessen|favourite food
+die Flasche|bottle|Flaschen
+das Glas|glass|Gläser Gläsern
+die Kanne|pot, jug
+der Topf|pot, saucepan
+das Stück|piece
+das Essen|food, meal
+# --- body, health ---
+der Kopf|head
+die Brust|chest
+der Bauch|stomach, belly|Bäuche
+das Auge|eye|Augen
+das Ohr|ear|Ohren
+das Haar|hair|Haare Haaren
+der Zahn|tooth|Zähne Zähnen
+die Hand|hand|Hände Händen
+der Fuß|foot|Füße Füßen
+der Finger|finger
+die Schmerzen|pain
+die Kopfschmerzen|headache|Kopfschmerz
+die Bauchschmerzen|stomach ache
+die Halsschmerzen|sore throat
+die Ohrenschmerzen|earache
+die Zahnschmerzen|toothache
+die Tablette|tablet|Tabletten
+die Erkältung|cold (illness)
+die Besserung|recovery (Gute Besserung! = Get well soon!)
+Gute Besserung|get well soon
+die Entschuldigung|excuse me, sorry
+die Meinung|opinion

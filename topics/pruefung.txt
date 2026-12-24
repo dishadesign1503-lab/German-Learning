@@ -1,0 +1,154 @@
+// Practice for the exam Start Deutsch 1. Texts and ads are invented for this site.
+
+@topic p-01
+grp: exam
+lv: A1
+n: 1
+t: Hören & Lesen
+de: Schilder, Anzeigen, E-Mails
+en: Signs, adverts and short messages: right or wrong?
+ic: 🔎
+rule: Read the question first. Then look only for that information: a time, a price, a day. Watch out for small words like nicht, kein, nur, erst and ab, because they change everything.
+row: ab Montag | from Monday on
+row: erst um 10 Uhr | not until 10 o'clock
+row: nur samstags | only on Saturdays
+row: täglich außer montags | every day except Monday
+row: geöffnet / geschlossen | open / closed
+marg: time neg
+@words Schilder
+🚪=der Eingang=entrance;🏃=der Notausgang=emergency exit;🕘=die Öffnungszeiten=opening hours;🔒=geschlossen=closed;🔓=geöffnet=open;🚧=außer Betrieb=out of order;🎟️=der Eintritt=admission, entry;🏷️=das Sonderangebot=special offer;➗=die Hälfte=half;📅=täglich=daily
+@words Durchsagen
+🛤️=das Gleis=platform, track;🎒=das Gepäck=luggage;✈️=der Flughafen=airport;🚏=die Haltestelle=bus or tram stop;🧒=der Erwachsene=adult;📢=die Durchsage=announcement;↔️=hin und zurück=there and back;📝=anmelden=to register;❌=absagen=to cancel;👨‍👩‍👧=die Kunden=customers
+@set Schilder: Richtig oder falsch?
+L|🥖|Bäckerei Sonnenkorn;Mo–Fr 6–18 Uhr;Sa 6–13 Uhr;So geschlossen|Man kann hier am Sonntag Brot kaufen.|Falsch|Richtig|-|You can buy bread here on Sunday. → Wrong|So geschlossen = closed on Sunday.
+L|🏊|Schwimmbad Westpark;Heute geöffnet ab 14 Uhr;Kinder unter 6: Eintritt frei|Ein Kind (4 Jahre) muss nichts bezahlen.|Richtig|Falsch|-|A four-year-old doesn't have to pay anything. → Right|unter 6 = younger than six; Eintritt frei = free.
+L|🛗|Der Aufzug ist außer Betrieb.;Bitte nehmen Sie die Treppe.|Der Aufzug funktioniert heute nicht.|Richtig|Falsch|-|The lift isn't working today. → Right|außer Betrieb = out of order.
+L|🚋|Achtung!;Die Linie 4 fährt heute nur bis zum Rathaus.|Die Linie 4 fährt heute bis zum Bahnhof.|Falsch|Richtig|-|Line 4 goes to the station today. → Wrong|nur bis zum Rathaus = only as far as the town hall.
+L|👕|Alles muss raus!;Ab Montag: 50 % auf Hosen und Hemden|Ab Montag kosten Hosen nur die Hälfte.|Richtig|Falsch|-|From Monday, trousers cost only half. → Right|50 % = die Hälfte.
+L|🩺|Praxis Dr. Seidel;Mi nachmittag keine Sprechstunde|Die Praxis ist am Mittwoch um 16 Uhr offen.|Falsch|Richtig|-|The practice is open on Wednesday at 4 pm. → Wrong|keine Sprechstunde = no surgery hours. 16 Uhr is in the afternoon.
+G|🕙|Das Café öffnet _ um 10 Uhr. Um 9 Uhr ist es noch zu.|erst|schon|nie|The café doesn't open until 10. At 9 it is still closed.|erst = later than you think; schon = earlier than you think.
+G|🎟️|Der Eintritt ist _ . Sie müssen nichts bezahlen.|frei|teuer|voll|Entry is free. You don't have to pay anything.|Eintritt frei = no money needed.
+@set Anzeigen und E-Mails
+L|🚲|Verkaufe Damenrad, rot,;2 Jahre alt, sehr gut!;80 €, Tel. 0151 555 01|Was kann man hier kaufen?|ein Fahrrad|ein Kleid|ein Auto|What can you buy here? → a bicycle|das Rad is short for das Fahrrad.
+L|🏠|Nachmieter gesucht!;2 Zimmer, Küche, Bad, 52 m²;550 € warm, ab 1. März|Wann ist die Wohnung frei?|ab März|heute|ab Mai|When is the flat free? → from March|ab 1. März = from the first of March on.
+L|✉️|Hallo Eva,;am Freitag geht es leider nicht.;Kannst du am Samstag um 15 Uhr?;Liebe Grüße, Tarek|Tarek möchte Eva am Samstag treffen.|Richtig|Falsch|-|Tarek wants to meet Eva on Saturday. → Right|Friday is not possible, so he suggests Saturday.
+L|✉️|Liebe Frau Otto,;ich bin krank und kann morgen;nicht zum Kurs kommen.;Viele Grüße, Li Wen|Warum schreibt Li Wen?|Sie kommt morgen nicht.|Sie sucht einen Kurs.|Sie hat Geburtstag.|Why is Li Wen writing? → She isn't coming tomorrow.|Find the sentence with nicht: that is the message.
+L|🍳|Restaurant sucht Koch;nur am Wochenende;12 € pro Stunde|Für wen ist die Anzeige?|für jemanden mit Zeit am Samstag|für Gäste mit Hunger|für Kinder|Who is the advert for? → for someone with time on Saturday|am Wochenende = Saturday and Sunday.
+L|🎸|Gitarrenunterricht für Anfänger;Dienstag und Donnerstag, 18 Uhr;Erste Stunde kostenlos!|Die erste Stunde kostet nichts.|Richtig|Falsch|-|The first lesson costs nothing. → Right|kostenlos = it costs nothing.
+G|🚉|Der Zug nach Köln fährt heute von _ 7.|Gleis|Platz|Zimmer|The train to Cologne leaves from platform 7 today.|das Gleis = track, platform.
+T|🚏|Der Bus hält an der _ .|Haltestelle|The bus stops at the bus stop.|halten + die Stelle = die Haltestelle.
+
+@topic p-02
+grp: exam
+lv: A1
+n: 2
+t: Schreiben
+de: Formular und kurze Mitteilung
+en: Filling in forms and writing a short message
+ic: ✍️
+rule: In part 2 you write about 30 words on three points. Always use a greeting, one or two sentences for each point, and a closing. Sie, Ihnen and Ihr are always capital.
+row: Sehr geehrte Damen und Herren, | Dear Sir or Madam,
+row: Liebe Anna, / Lieber Tom, | Dear Anna, / Dear Tom,
+row: Mit freundlichen Grüßen | Yours sincerely
+row: Viele Grüße / Liebe Grüße | Best wishes
+row: Ich möchte gern … | I would like to …
+row: Können Sie mir bitte … schicken? | Could you please send me …?
+marg: verbpos pron
+@words Formular
+👤=der Vorname=first name;👪=der Nachname=surname;🛂=die Staatsangehörigkeit=nationality;💍=der Familienstand=marital status;🖊️=die Unterschrift=signature;🎂=geboren=born;♀️=weiblich=female;♂️=männlich=male;✏️=ausfüllen=to fill in;✍️=unterschreiben=to sign;💳=die Zahlungsweise=method of payment
+@words Mitteilung
+🙋=die Anrede=greeting (in a letter);👋=der Gruß=greeting, regards;ℹ️=die Information=information;🏨=das Hotel=hotel;🛏️=das Doppelzimmer=double room;🛌=das Einzelzimmer=single room;📅=reservieren=to reserve;🙏=die Bitte=request;🤒=krank=ill;🔜=bald=soon
+@set Formular ausfüllen
+L|📝|Juan Pérez, geboren am 12.10.1998;in Madrid, wohnt in Jena,;Taxifahrer von Beruf|Was schreibt Juan bei „Geburtsort“?|Madrid|Jena|12.10.1998|What does Juan write under place of birth? → Madrid|Geburtsort = the place where you were born.
+L|📝|Amira Said, 25 Jahre,;Bergstraße 14, 07743 Jena,;Studentin|Was ist die Postleitzahl?|07743|14|25|What is the postcode? → 07743|The postcode has five numbers and stands before the city.
+L|💳|Tom Reed möchte den Kurs;am Abend besuchen und bar bezahlen.|Was schreibt Tom bei „Zahlungsweise“?|bar|abends|Kurs|What does Tom write under method of payment? → cash|Zahlungsweise = how you pay.
+L|💍|Lea Vogt ist nicht verheiratet;und hat keine Kinder.|Was ist Leas Familienstand?|ledig|weiblich|Vogt|What is Lea's marital status? → single|Familienstand: ledig, verheiratet, geschieden.
+G|🖊️|Bitte _ Sie das Formular aus.|füllen|schreiben|machen|Please fill in the form.|ausfüllen: Füllen Sie … aus.
+G|🎂|Ich bin am 3. Mai 1999 in Pune _ .|geboren|gekommen|gelebt|I was born on 3 May 1999 in Pune.|Ich bin geboren = I was born.
+T|🖊️|Bitte unterschreiben Sie hier. Wir brauchen Ihre _ .|Unterschrift|Please sign here. We need your signature.|unterschreiben → die Unterschrift.
+S|Formular: Person|Formular: Adresse|Vorname/0;Straße/1;Geburtsdatum/0;Wohnort/1;Beruf/0;Hausnummer/1|These words are on almost every German form.
+@set Eine Mitteilung schreiben
+G|✉️|Sehr _ Damen und Herren,|geehrte|geehrter|liebe|Dear Sir or Madam,|Several people: geehrte. Only one man gets geehrter Herr.
+G|✉️|Sehr _ Herr Schmidt,|geehrter|geehrte|lieber|Dear Mr Schmidt,|Herr is masculine: geehrter.
+G|👋|Mit freundlichen _|Grüßen|Grüße|Gruß|Yours sincerely|mit + Dativ plural: Grüßen with -n.
+G|🏨|Können Sie _ bitte Informationen über Hotels schicken?|mir|mich|ich|Could you please send me information about hotels?|schicken + Dativ person: mir.
+B|🏖️|I would like to come to Munich in August.|Ich möchte im August nach München kommen. // Im August möchte ich nach München kommen.|am komme|im + month, nach + city, infinitive at the end.
+B|🤒|Unfortunately I can't come tomorrow.|Ich kann morgen leider nicht kommen. // Ich kann leider morgen nicht kommen. // Leider kann ich morgen nicht kommen. // Morgen kann ich leider nicht kommen.|komme kein|The modal verb is second, the infinitive is last.
+B|🚴|Shall we meet at ten at the station?|Treffen wir uns um zehn am Bahnhof? // Treffen wir uns am Bahnhof um zehn?|sich im|wir → uns with sich treffen.
+B|✉️|Put the message in order.|Lieber Tom,~am Sonntag mache ich ein Picknick.~Hast du Zeit?~Liebe Grüße, Nora|Sehr geehrter Herr Tom,|Greeting, message, question, closing: always this order.
+
+@topic p-03
+grp: exam
+lv: A1
+n: 3
+t: Sprechen
+de: Sich vorstellen, fragen, bitten
+en: Introducing yourself, asking questions, making requests
+ic: 🎤
+rule: Part 1: introduce yourself with short sentences. Part 2: ask a question with the word on the card. Part 3: make a polite request and answer it.
+row: Ich bin 24 Jahre alt. | I am 24 years old.
+row: Von Beruf bin ich … | I am a … by profession.
+row: Können Sie mir bitte helfen? | Can you help me, please?
+row: Kann ich bitte … haben? | Can I have …, please?
+row: Ja, natürlich. / Ja, hier bitte. | Yes, of course. / Yes, here you are.
+row: Tut mir leid, das geht nicht. | Sorry, that isn't possible.
+marg: wq modal
+@words Bitten und Dinge
+🖊️=der Kugelschreiber=ballpoint pen;✏️=der Bleistift=pencil;🧾=das Papier=paper;🥛=das Glas=glass;🔥=das Feuerzeug=lighter;☂️=der Regenschirm=umbrella;🧻=das Taschentuch=tissue;🪟=zumachen=to close;🔁=wiederholen=to repeat;🤲=geben=to give
+@words Themen für Fragen
+🛒=das Einkaufen=shopping;🎡=die Freizeit=free time;🌴=die Ferien=school holidays;🏅=der Sport=sport;🐾=das Haustier=pet;🍽️=das Essen=food, meal;🚘=der Verkehr=traffic;🧑‍🤝‍🧑=die Freunde=friends;🛌=das Wochenende=weekend;🌤️=das Wetter=weather
+@set Sich vorstellen
+R|🧑‍🏫|Wie alt sind Sie?|Ich bin 27 Jahre alt.|Ich habe 27 Jahre.|Ich wohne seit 27 Jahren.|How old are you? → I am 27 years old.|German uses sein for age, never haben.
+R|🧑‍🏫|Woher kommen Sie?|Aus Indien, aus Pune.|Nach Indien.|In Deutschland.|Where do you come from? → From India, from Pune.|Woher? is answered with aus.
+R|🧑‍🏫|Was sind Sie von Beruf?|Ich bin Studentin.|Ich bin eine Beruf.|Ich studiere gern Kaffee.|What is your profession? → I am a student.|No article before a job.
+R|🧑‍🏫|Welche Sprachen sprechen Sie?|Englisch, Hindi und ein bisschen Deutsch.|Ich spreche laut.|Aus England.|Which languages do you speak? → English, Hindi and a little German.|Languages have no article here.
+R|🧑‍🏫|Was machen Sie gern in Ihrer Freizeit?|Ich lese gern und fahre Rad.|Ich bin gern 20.|Um acht Uhr.|What do you like doing in your free time? → I like reading and cycling.|Verb + gern = like doing.
+G|🔡|Können Sie Ihren Namen _ ?|buchstabieren|vorstellen|sprechen|Can you spell your name?|In the exam you always have to spell something.
+B|🏠|I have lived in Weimar for one year.|Ich wohne seit einem Jahr in Weimar.|ein habe|seit + Dativ, and the verb stays in the present.
+T|📍|Ich _ in Weimar, in der Bergstraße.|wohne|I live in Weimar, in Bergstraße.|ich wohne: ending -e.
+@set Fragen und Bitten
+R|🛒|Thema Einkaufen, Karte: „Obst“|Wo kaufen Sie Obst?|Essen Sie das Buch?|Obst ist gut.|Topic shopping, card: fruit → Where do you buy fruit?|Your question must fit the word AND the topic.
+R|🎡|Thema Freizeit, Karte: „Wochenende“|Was machen Sie am Wochenende?|Wo wohnt das Wochenende?|Wie heißt das Wochenende?|Topic free time, card: weekend → What do you do at the weekend?|am Wochenende = at the weekend.
+R|🥛|Karte: ein Glas Wasser. Was sagen Sie?|Kann ich bitte ein Glas Wasser haben?|Ich bin ein Glas Wasser.|Wo wohnt das Wasser?|Card: a glass of water. What do you say? → Can I have a glass of water, please?|Kann ich bitte … haben? works for every thing.
+R|🖊️|Können Sie mir bitte einen Kugelschreiber geben?|Ja, natürlich. Hier, bitte.|Ja, ich heiße Kugel.|Nein, ich bin kein Kugelschreiber.|Can you give me a pen, please? → Yes, of course. Here you are.|Say yes and hand it over: Hier, bitte.
+R|🪟|Mir ist kalt. Können Sie bitte das Fenster zumachen?|Ja, gern, das mache ich.|Ja, es ist ein Fenster.|Guten Appetit!|I'm cold. Could you close the window, please? → Yes, gladly, I'll do it.|zumachen = to close.
+G|☂️|Kannst du _ bitte deinen Regenschirm geben?|mir|mich|mein|Can you give me your umbrella, please?|geben + Dativ: mir.
+B|🔁|Can you repeat that, please?|Können Sie das bitte wiederholen? // Können Sie bitte das wiederholen?|wiederholt mir|This sentence is allowed in the exam!
+B|✏️|I need a pencil.|Ich brauche einen Bleistift.|ein brauchst|der Bleistift → einen Bleistift.
+
+@topic p-04
+grp: exam
+lv: A1
+n: 4
+t: Akkusativ oder Dativ?
+de: Testblatt: Wen? Was? Wem?
+en: Test paper: who or what, and to whom
+ic: ⚖️
+rule: Ask Wen? or Was? for the Akkusativ and Wem? for the Dativ. With geben, schenken, bringen, zeigen and erklären the person is Dativ and the thing is Akkusativ. helfen and danken always take the Dativ.
+row: Ich sehe den Mann. | Wen? → Akkusativ
+row: Ich helfe dem Mann. | Wem? → Dativ
+row: Ich gebe dem Kind einen Ball. | dem Kind = Dativ, einen Ball = Akkusativ
+row: danken, helfen, gehören + Dativ | to thank, help, belong to
+marg: cases akkverbs datverbs gender
+@set Akkusativ oder Dativ?
+G|👀|Ich besuche _ Onkel.|den|der|dem|I am visiting the uncle.|besuchen + Akkusativ: der → den.
+G|🤝|Wir helfen _ Lehrerin.|der|die|den|We are helping the teacher.|helfen + Dativ: die → der.
+G|🙏|Er dankt _ Verkäufer.|dem|den|der|He thanks the shop assistant.|danken + Dativ: der → dem.
+G|🧸|Ich gebe _ Mädchen einen Teddy.|dem|das|den|I give the girl a teddy.|Wem? The girl receives it: das → dem.
+G|💐|Tim schenkt seiner Mutter _ Rose.|eine|einer|einen|Tim gives his mother a rose.|Was? The rose is the thing: Akkusativ.
+G|🔑|Suchst du _ Schlüssel?|den|dem|der|Are you looking for the key?|suchen + Akkusativ.
+G|👴|Das Auto gehört _ Opa.|dem|den|der|The car belongs to grandpa.|gehören + Dativ.
+T|📚|Der Lehrer erklärt _ Schüler (Singular) die Regel.|dem|The teacher explains the rule to the pupil.|Wem? → dem Schüler. Was? → die Regel.
+B|🎁|We are giving the child a ball.|Wir schenken dem Kind einen Ball.|das ein|Person in the Dativ first, then the thing in the Akkusativ.
+S|+ Akkusativ|+ Dativ|sehen/0;helfen/1;kaufen/0;danken/1;besuchen/0;gehören/1|Learn the short Dativ list. Almost everything else takes the Akkusativ.
+@set Fehler finden und Sätze bauen
+G|🐶|Ich sehe _ Hund im Garten.|den|der|dem|I see the dog in the garden.|Wen? → den Hund.
+G|👩|Er hilft _ Nachbarin beim Umzug.|der|die|den|He helps the neighbour with the move.|helfen + Dativ, feminine: der.
+G|⚽|Sie gibt dem Jungen _ Ball.|einen|ein|einem|She gives the boy a ball.|Was? → einen Ball.
+G|👨‍🏫|Wir besuchen _ Lehrer im Krankenhaus.|den|der|dem|We are visiting the teacher in hospital.|besuchen + Akkusativ.
+C|💐|Ich schenke der Oma Blumen.|Tippe: Wem?|Tap: to whom?|der Oma|Ich|Blumen|I give grandma flowers.|Wem? → der Oma is Dativ, although die Oma is feminine.
+C|📧|Du schreibst dem Chef eine E-Mail.|Tippe: Was?|Tap: what?|eine E-Mail|Du|dem Chef|You write the boss an email.|Was? → eine E-Mail is the Akkusativ object.
+B|🍎|I am buying an apple.|Ich kaufe einen Apfel.|ein einem|der Apfel → einen Apfel.
+B|📖|She gives the pupil the book.|Sie gibt dem Schüler das Buch.|den der|geben: person = Dativ, thing = Akkusativ.
+B|☕|I bring my mother a coffee.|Ich bringe meiner Mutter einen Kaffee.|meine ein|meine Mutter → meiner Mutter in the Dativ.
+R|🤔|Wem gehört die Tasche?|Sie gehört der Frau dort.|Sie gehört die Frau dort.|Sie gehört den Frau dort.|Whose bag is it? → It belongs to the woman there.|gehören + Dativ: die Frau → der Frau.

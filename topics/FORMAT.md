@@ -56,3 +56,15 @@ M|🔥=heiß;🧊=kalt;🐢=langsam;🚀=schnell;🐘=groß|Opposites are easies
 - Sets go from easy (set 1) to harder (set 5). Give each set a short German title (2–4 words).
 - No duplicate questions inside a topic.
 - Color-coded nouns are handled by the app; just write normal German.
+
+
+## Added: book units, new-word sets and the dictionary
+
+- `buch_netzwerk.txt`, `buch_momente.txt`, `pruefung.txt`: units with `grp: netz | momente | exam` and an optional `marg:` line (keys of the left Merkzettel). They may have any number of blocks.
+- `@words Title` starts a word list: `emoji=German=English;emoji=German=English;...` (8 words or more, no emoji twice).
+- `neu_a11.txt`, `neu_a12.txt`: `@add a1-01` + one `@set` with 10 items = the extra "Neue Woerter" lesson of a grammar topic.
+- `L|emoji|line 1;line 2|question|answer|wrong|wrong or -|English|why` = read a card and answer.
+- In `B` items, `sentence one // sentence two` gives another correct word order; `~` separates whole lines.
+- `woerter.dict` holds the English meanings for the right margin (`lemma|English|forms`; the rules are at the top of the file). Words from `@words` lists are added automatically. `alt_woerter.lst` lists the words the site had before the books; every other word is marked NEU.
+
+Build: `python build_topics.py`, then `python merge.py`.

@@ -1,0 +1,196 @@
+// Extra set for every A1.1 grammar topic: same grammar, new words from the course books.
+
+@add a1-01
+@set Neue Wörter
+G|🧳|Der Koffer ist schwer. _ ist voll.|Er|Sie|Es|The suitcase is heavy. It is full.|der Koffer → er.
+G|🎻|Die Geige ist alt. _ klingt schön.|Sie|Er|Es|The violin is old. It sounds beautiful.|die Geige → sie.
+G|📦|Das Paket ist da. _ ist für Oma.|Es|Er|Sie|The parcel is here. It is for grandma.|das Paket → es.
+G|👫|Meine Geschwister heißen Ida und Jan. _ sind Zwillinge.|Sie|Wir|Ihr|My brother and sister are called Ida and Jan. They are twins.|Several other people = sie (they).
+G|🧑‍💼|Frau Kraft, haben _ heute einen Termin?|Sie|du|ihr|Ms Kraft, do you have an appointment today?|Frau + surname means polite Sie.
+T|🖨️|Der Drucker ist neu, aber _ ist kaputt.|er|The printer is new, but it is broken.|der Drucker → er.
+T|🪴|Die Pflanze ist grün. _ braucht Wasser.|Sie|The plant is green. It needs water.|die Pflanze → sie.
+B|🧗|My colleagues are nice. They like climbing.|Meine Kollegen sind nett. Sie klettern gern.|Er klettert|Several people = sie, verb with -en.
+R|🔋|Ist der Akku leer?|Ja, er ist leer.|Ja, sie ist leer.|Ja, es ist leer.|Is the battery empty? → Yes, it is empty.|der Akku → er.
+S|er|sie|der Turm/0;die Brücke/1;der Hafen/0;die Kirche/1;der Brief/0;die Postkarte/1|der-words → er, die-words → sie.
+
+@add a1-02
+@set Neue Wörter
+G|🎨|Mein Onkel _ gern Bilder.|malt|male|malen|My uncle likes painting pictures.|er/sie/es takes -t.
+G|🥾|Wir _ im Sommer in den Bergen.|wandern|wandert|wandere|We hike in the mountains in summer.|wir takes the basic form.
+G|🚬|Du _ zu viel!|rauchst|raucht|rauche|You smoke too much!|du takes -st.
+G|👕|Lena _ heute einen roten Schal.|trägt|tragt|trage|Lena is wearing a red scarf today.|tragen: a → ä with du and er/sie.
+G|🤝|Der Nachbar _ uns beim Umzug.|hilft|helft|helfe|The neighbour is helping us with the move.|helfen: e → i with du and er/sie.
+T|🧠|Er _ immer seinen Schlüssel. (vergessen)|vergisst|He always forgets his key.|vergessen: e → i, er vergisst.
+T|💶|Ich _ das Geld heute. (überweisen)|überweise|I am transferring the money today.|ich takes -e.
+B|🎄|The market opens at ten.|Der Markt öffnet um zehn.|öffnen öffnest|Stems in -n like öffn- need an extra e.
+B|🥕|Dad cuts the vegetables.|Papa schneidet das Gemüse.|schneidt schneiden|Stems in -d or -t need an extra e: schneidet.
+S|regelmäßig|Vokalwechsel|malen/0;tragen/1;bestellen/0;empfehlen/1;klettern/0;vergessen/1|er trägt, er empfiehlt, er vergisst: the vowel changes.
+
+@add a1-03
+@set Neue Wörter
+G|🤧|Ich _ Schnupfen.|habe|bin|hat|I have a cold.|Illnesses go with haben.
+G|🐌|Der Bus _ zehn Minuten Verspätung.|hat|ist|haben|The bus is ten minutes late.|Verspätung haben: German uses haben.
+G|😋|Danke, wir _ satt.|sind|haben|seid|Thank you, we are full.|satt is an adjective, so use sein.
+G|⏰|Du _ immer pünktlich!|bist|hast|ist|You are always on time!|pünktlich is an adjective, so use sein.
+G|💡|_ ihr eine Idee?|Habt|Seid|Haben|Do you (all) have an idea?|eine Idee haben. ihr habt.
+T|💍|Meine Schwester _ verheiratet.|ist|My sister is married.|verheiratet sein, not haben.
+T|😨|Wir _ Angst vor der Prüfung.|haben|We are afraid of the exam.|Angst haben = to be afraid.
+B|🌍|I am on holiday this week.|Ich habe diese Woche Urlaub. // Diese Woche habe ich Urlaub.|bin hat|Urlaub haben = to be on holiday.
+B|🐝|You (all) are very hard-working.|Ihr seid sehr fleißig.|habt sind|ihr seid + adjective.
+S|sein|haben|müde/0;Fieber/1;krank/0;Zeit/1;ledig/0;Durst/1|sein + adjective, haben + noun.
+
+@add a1-04
+@set Neue Wörter
+G|💶|_ kostet die Fahrkarte? – 3 Euro 20.|Was|Wer|Wo|What does the ticket cost? – 3 euros 20.|Was kostet …? asks for the price.
+G|🏧|_ ist hier die Sparkasse? – Neben der Post.|Wo|Wer|Wann|Where is the bank here? – Next to the post office.|A place in the answer → Wo?
+G|⏳|_ dauert der Kurs? – Zwei Stunden.|Wie lange|Wie viel|Wann|How long does the course take? – Two hours.|A length of time → Wie lange?
+G|🎁|_ ist das Geschenk? – Für meine Tante.|Für wen|Wer|Wohin|Who is the present for? – For my aunt.|für + person → Für wen?
+G|📏|_ Größe haben Sie? – Größe 40.|Welche|Wie|Wer|Which size do you take? – Size 40.|die Größe → Welche Größe?
+T|🚄|_ fährt der Zug ab? – Um 9 Uhr 12.|Wann|When does the train leave? – At 9:12.|A clock time in the answer → Wann?
+T|😢|_ weint das Baby? – Es hat Hunger.|Warum|Why is the baby crying? – It is hungry.|A reason in the answer → Warum?
+B|👥|How many siblings do you have?|Wie viele Geschwister hast du?|viel haben|Plural things you can count: wie viele.
+R|🧑‍🔧|Wer repariert die Heizung?|Der Hausmeister.|Am Montag.|Im Keller.|Who repairs the heating? → The caretaker.|Wer? asks for a person.
+S|Wann?|Wo?|am Dienstag/0;im Büro/1;um halb vier/0;auf dem Markt/1;im Herbst/0;zu Hause/1|Time answers Wann?, place answers Wo?
+
+@add a1-05
+@set Neue Wörter
+G|💳|_ Sie mit Karte?|Zahlen|Zahlt|Zahle|Are you paying by card?|Sie takes the basic form, and the verb comes first.
+G|🎂|_ du heute Geburtstag?|Hast|Bist|Hat|Is it your birthday today?|Geburtstag haben: du hast.
+G|🚪|_ das Geschäft noch offen?|Ist|Hat|Bist|Is the shop still open?|offen sein: das Geschäft ist offen.
+G|🥾|_ ihr am Wochenende?|Wandert|Wandern|Wanderst|Are you (all) hiking at the weekend?|ihr takes -t.
+G|🍷|Trinkst du keinen Wein? – _ , aber nur wenig.|Doch|Ja|Nein|Don't you drink wine? – Yes, I do, but only a little.|Yes to a negative question = doch.
+T|🏠|_ die Wohnung einen Balkon? – Ja, einen großen.|Hat|Does the flat have a balcony? – Yes, a big one.|die Wohnung = sie → hat.
+B|🚚|Do you need help with the move?|Brauchst du Hilfe beim Umzug?|braucht Sie|du brauchst, and the verb comes first.
+B|📶|Is there Wi-Fi in the hotel?|Gibt es im Hotel WLAN? // Gibt es WLAN im Hotel?|Geben ist|es gibt becomes Gibt es …? in a question.
+R|🎫|Haben Sie noch Karten für das Konzert?|Nein, leider nicht mehr.|Um acht Uhr.|Im Konzerthaus.|Do you still have tickets for the concert? → No, unfortunately not any more.|A yes/no question needs ja, nein or doch.
+S|Ja/Nein-Frage|W-Frage|Kommst du mit?/0;Wo ist die Kasse?/1;Ist der Platz frei?/0;Wer ist dran?/1;Haben Sie Zeit?/0;Wann ist Pause?/1|If the verb is first, you can answer yes or no.
+
+@add a1-06
+@set Neue Wörter
+G|🗞️|Mein Vater _ jeden Morgen die Zeitung.|liest|lesen|er liest|My father reads the newspaper every morning.|Subject, then the verb in position 2.
+G|🏋️|Am Abend _ wir im Fitnessstudio.|trainieren|wir trainieren|trainiert|In the evening we train at the gym.|Am Abend is position 1, so the verb comes next.
+B|🧹|The caretaker cleans the stairs.|Der Hausmeister putzt die Treppe.|putzen den|Subject + verb + object.
+B|🖼️|Today we are visiting an exhibition.|Heute besuchen wir eine Ausstellung.|besucht ein|Heute first, then the verb, then wir.
+B|🥖|In the morning I buy rolls.|Am Morgen kaufe ich Brötchen. // Ich kaufe am Morgen Brötchen.|kauft im|The verb is always in position 2.
+B|🎺|My son plays the trumpet.|Mein Sohn spielt Trompete.|Meine spielen|Instruments need no article after spielen.
+T|📮|Der Kurier _ heute ein Paket. (bringen)|bringt|The courier is bringing a parcel today.|Der Kurier = er → bringt.
+C|🌧️|Im Norden regnet es oft.|Tippe das Verb|Tap the verb|regnet|Im Norden|oft|In the north it often rains.|The verb stands in position 2, even when a place comes first.
+C|👩‍⚕️|Die Krankenpflegerin arbeitet nachts.|Tippe das Subjekt|Tap the subject|Die Krankenpflegerin|arbeitet|nachts|The nurse works at night.|Who works? The subject.
+R|❓|Welcher Satz ist richtig?|Morgen habe ich Urlaub.|Morgen ich habe Urlaub.|Morgen ich Urlaub habe.|Which sentence is correct? → Tomorrow I am on holiday.|Only one element may stand before the verb.
+
+@add a1-07
+@set Neue Wörter
+G|🖥️|_ Schreibtisch steht am Fenster.|Der|Die|Das|The desk is by the window.|Schreibtisch ends with der Tisch, so it is der.
+G|🧾|_ Rechnung ist falsch.|Die|Der|Das|The bill is wrong.|Words in -ung are always die.
+G|🏥|_ Krankenhaus ist sehr groß.|Das|Der|Die|The hospital is very big.|das Haus → das Krankenhaus.
+G|👧|_ Mädchen singt im Chor.|Das|Die|Der|The girl sings in the choir.|Words in -chen are always das, even for a girl.
+G|🎁|Das ist _ Geschenk für dich.|ein|eine|einen|That is a present for you.|das Geschenk → ein.
+T|🗓️|_ Montag ist ein Feiertag.|Der|Monday is a public holiday.|All days are der-words.
+T|🎻|Das ist _ Geige.|eine|That is a violin.|die Geige → eine.
+B|🛗|The lift is broken.|Der Aufzug ist kaputt.|Die hat|der Aufzug, der Zug: both der.
+M|👢=der Stiefel;🧢=die Mütze;👗=das Kleid;🧣=der Schal;👖=die Hose|Learn clothes together with their article.
+S|der 🔵|das 🟢|Frühling/0;Fieber/1;Husten/0;Rezept/1;Rücken/0;Knie/1|der Frühling, der Husten, der Rücken; das Fieber, das Rezept, das Knie.
+
+@add a1-08
+@set Neue Wörter
+G|🎟️|Wir haben _ Konzertkarten mehr.|keine|nicht|kein|We have no concert tickets left.|Plural noun without an article → keine.
+G|🧂|In der Suppe ist _ Salz.|kein|keine|nicht|There is no salt in the soup.|das Salz → kein.
+G|⏱️|Der Zug ist _ pünktlich.|nicht|kein|keine|The train is not on time.|pünktlich is an adjective → nicht.
+G|🪪|Er hat _ Führerschein.|keinen|kein|nicht|He has no driving licence.|der Führerschein, Akkusativ → keinen.
+G|🚿|Die Dusche funktioniert _ .|nicht|keine|kein|The shower doesn't work.|A verb is negated with nicht.
+T|😰|Heute habe ich _ Stress.|keinen|Today I have no stress.|der Stress → keinen in the Akkusativ.
+B|📶|Unfortunately I have no signal here.|Leider habe ich hier kein Netz. // Ich habe hier leider kein Netz.|nicht keine|das Netz → kein.
+B|🏢|The flat is not expensive.|Die Wohnung ist nicht teuer.|kein keine|nicht stands before the adjective.
+R|🍷|Möchten Sie ein Glas Wein?|Nein, danke, ich trinke keinen Alkohol.|Nein, ich trinke nicht Alkohol.|Nein, ich trinke kein Alkohol.|Would you like a glass of wine? → No, thank you, I don't drink alcohol.|der Alkohol → keinen Alkohol.
+S|nicht|kein(e/en)|müde/0;Geld/1;gern/0;Hunger/1;hier/0;Kinder/1|kein goes with nouns, nicht with everything else.
+
+@add a1-09
+@set Neue Wörter
+G|🎫|Ich brauche zwei _ nach Jena.|Fahrkarten|Fahrkarte|Fahrkartes|I need two tickets to Jena.|Nouns in -e add -n in the plural.
+G|🏔️|In Österreich gibt es viele hohe _ .|Berge|Berg|Berger|In Austria there are many high mountains.|der Berg → die Berge.
+G|👗|Im Schrank hängen fünf _ .|Kleider|Kleids|Kleiden|Five dresses are hanging in the wardrobe.|das Kleid → die Kleider.
+G|🧑‍🍳|Das Restaurant hat drei _ .|Köche|Koche|Kochs|The restaurant has three cooks.|der Koch → die Köche, with an umlaut.
+G|🖨️|Im Büro stehen zwei _ .|Drucker|Druckers|Druckern|There are two printers in the office.|Many -er nouns don't change in the plural.
+T|🦷|Ich putze mir die _ . (der Zahn)|Zähne|I brush my teeth.|der Zahn → die Zähne.
+T|📧|Ich habe zehn neue _ . (die Nachricht)|Nachrichten|I have ten new messages.|die Nachricht → die Nachrichten.
+B|🌉|Hamburg has many bridges.|Hamburg hat viele Brücken.|Brücke haben|die Brücke → die Brücken.
+R|🥔|Was brauchst du für die Suppe?|Fünf Kartoffeln und zwei Zwiebeln.|Fünf Kartoffel und zwei Zwiebel.|Fünf Kartoffels und zwei Zwiebels.|What do you need for the soup? → Five potatoes and two onions.|die Kartoffel, die Zwiebel: both add -n.
+S|Singular|Plural|der Turm/0;die Türme/1;das Hemd/0;die Hemden/1;der Hut/0;die Hüte/1|Every plural has the article die.
+
+@add a1-10
+@set Neue Wörter
+G|👴|Das ist Tom und das ist _ Großvater.|sein|seine|ihr|This is Tom and this is his grandfather.|Tom = he → sein. der Großvater needs no ending.
+G|🧥|Anna sucht _ Jacke.|ihre|seine|ihren|Anna is looking for her jacket.|Anna = she → ihr, plus -e for die Jacke.
+G|🧳|Ich packe _ Koffer.|meinen|mein|meine|I am packing my suitcase.|der Koffer, Akkusativ → meinen.
+G|🪪|Zeigen Sie mir bitte _ Ausweis!|Ihren|Ihr|deinen|Please show me your ID!|Polite Sie → Ihr, and der Ausweis → Ihren.
+G|👨‍👩‍👧|Wir besuchen _ Verwandten in Wien.|unsere|unser|unseren|We are visiting our relatives in Vienna.|wir → unser, plural + e.
+T|🔐|Hast du _ Passwort vergessen?|dein|Have you forgotten your password?|das Passwort → dein, no ending.
+B|🐹|Is that your (one friend) hamster?|Ist das dein Hamster?|deine sind|der Hamster → dein in the Nominativ.
+B|🎻|She is looking for her violin.|Sie sucht ihre Geige.|seine ihren|die Geige → ihre.
+R|🧑‍💼|Ist das Ihre Tasche, Herr Vogel?|Ja, das ist meine Tasche.|Ja, das ist mein Tasche.|Ja, das ist Ihre Tasche.|Is that your bag, Mr Vogel? → Yes, that is my bag.|Ihre in the question becomes meine in the answer.
+S|mein|meine|Konto/0;Adresse/1;Beruf/0;Eltern/1;Fahrrad/0;Kreditkarte/1|der and das → mein, die and plural → meine.
+
+@add a1-11
+@set Neue Wörter
+G|🛋️|Wir kaufen _ Sessel.|einen|ein|eine|We are buying an armchair.|der Sessel → einen Sessel.
+G|📚|Ich brauche _ Regal für meine Bücher.|ein|einen|eine|I need a shelf for my books.|das Regal stays ein.
+G|🗼|Siehst du _ Turm dort?|den|der|dem|Can you see the tower there?|der Turm → den Turm.
+G|🎭|Kennst du _ Schauspielerin?|die|den|der|Do you know the actress?|die never changes in the Akkusativ.
+G|🧾|Der Kellner bringt _ Rechnung.|die|der|den|The waiter brings the bill.|die Rechnung stays die.
+T|🎩|Er trägt _ Hut.|einen|He is wearing a hat.|der Hut → einen Hut.
+T|🌲|Hinter dem Haus gibt es _ Wald.|einen|There is a forest behind the house.|es gibt + Akkusativ: der Wald → einen Wald.
+B|📄|I am writing a job application.|Ich schreibe eine Bewerbung.|einen schreibt|die Bewerbung → eine.
+B|🔑|The landlord has the key.|Der Vermieter hat den Schlüssel.|der dem|Subject: der Vermieter. Object: den Schlüssel.
+S|ändert sich|bleibt gleich|der Schal/0;das Hemd/1;der Anzug/0;die Bluse/1;der Rock/0;das Kleid/1|Only der-words change: der → den.
+
+@add a1-12
+@set Neue Wörter
+G|💊|Sie _ die Tabletten nach dem Essen nehmen.|sollen|sollst|soll|You should take the tablets after the meal.|Sie with a modal verb: sollen.
+G|🎤|Lisa _ sehr gut singen.|kann|könnt|können|Lisa can sing very well.|er/sie kann: no -t at the end.
+G|📸|Im Museum _ man nicht fotografieren.|darf|dürfen|darfst|You are not allowed to take photos in the museum.|man takes the er-form: darf.
+G|🏝️|Wir _ im Sommer auf eine Insel fliegen.|wollen|will|wollt|We want to fly to an island in summer.|wir wollen + infinitive at the end.
+G|📤|Ich _ heute die Miete überweisen.|muss|müsst|müssen|I have to transfer the rent today.|ich muss: no ending.
+T|🎺|_ du Trompete spielen?|Kannst|Can you play the trumpet?|du kannst. The verb comes first in the question.
+B|🧺|You have to tidy up your room.|Du musst dein Zimmer aufräumen.|räumst muss|With a modal verb, aufräumen stays together at the end.
+B|🪟|May I open the window?|Darf ich das Fenster öffnen?|öffne dürfen|ich darf, infinitive at the end.
+R|🚭|Kann ich hier rauchen?|Nein, Sie dürfen hier nicht rauchen.|Nein, Sie dürfen hier nicht raucht.|Nein, Sie nicht rauchen dürfen.|Can I smoke here? → No, you may not smoke here.|Modal verb second, infinitive last.
+S|ohne Endung (ich)|mit Endung (wir)|kann/0;können/1;darf/0;dürfen/1;will/0;wollen/1|ich and er have no ending with modal verbs.
+
+@add a1-13
+@set Neue Wörter
+G|💊|_ Sie die Tabletten mit Wasser!|Nehmen|Nimm|Nehmt|Take the tablets with water!|Sie form = infinitive + Sie.
+G|🏃|Anton, _ dich! Der Bus kommt.|beeil|beeilst|beeilt|Anton, hurry up! The bus is coming.|One friend: no -st.
+G|🎧|_ die Musik leiser, Jungs!|Macht|Mach|Machst|Turn the music down, boys!|Several friends: ihr form without ihr.
+G|🩺|_ Sie bitte den Mund auf!|Machen|Mach|Macht|Open your mouth, please!|aufmachen splits: Machen Sie … auf!
+G|🥗|_ mehr Gemüse, Leo!|Iss|Isst|Esst|Eat more vegetables, Leo!|essen: e → i stays, Iss!
+T|⏳|Kinder, _ bitte einen Moment! (warten)|wartet|Children, please wait a moment!|ihr form: wartet, with an extra e.
+B|✍️|Please sign here!|Unterschreiben Sie bitte hier!|Unterschreib ihr|Sie form: verb first, then Sie.
+B|🧥|Put on your jacket!|Zieh deine Jacke an!|Ziehst anziehen|anziehen splits: Zieh … an!
+R|🤒|Ich habe Fieber.|Geh doch zum Arzt!|Gehst zum Arzt!|Gehen zum Arzt!|I have a fever. → Go to the doctor!|du form: Geh! doch makes it friendly.
+S|du|Sie|Hilf mir!/0;Helfen Sie mir!/1;Fahr langsam!/0;Fahren Sie langsam!/1;Sei ruhig!/0;Seien Sie ruhig!/1|The Sie form always has the word Sie.
+
+@add a1-14
+@set Neue Wörter
+G|🔁|Wir steigen in Fulda _ .|um|ab|vor|We change trains in Fulda.|umsteigen = to change trains.
+G|🎒|Bring bitte deinen Badeanzug _ !|mit|ein|auf|Please bring your swimsuit!|mitbringen = to bring along.
+G|🧥|Es ist kalt. Ich ziehe eine Jacke _ .|an|auf|um|It's cold. I am putting on a jacket.|anziehen = to put on clothes.
+G|📺|Am Abend sehen wir oft _ .|fern|an|zu|In the evening we often watch TV.|fernsehen = to watch TV.
+G|🏁|Der Unterricht _ um neun an.|fängt|fangt|anfängt|The lesson starts at nine.|anfangen: a → ä with er/sie/es.
+T|⏹️|Mach bitte das Licht _ !|aus|Please turn off the light!|ausmachen = to switch off.
+T|💌|Tina _ alle Freunde zur Party ein. (einladen)|lädt|Tina is inviting all her friends to the party.|einladen: a → ä, sie lädt … ein.
+B|🚗|My father picks me up at the station.|Mein Vater holt mich am Bahnhof ab.|abholt mir|abholen splits, and ab goes to the end.
+B|🚚|We are moving in May.|Wir ziehen im Mai um. // Im Mai ziehen wir um.|umziehen am|umziehen = to move house.
+S|trennbar|nicht trennbar|umtauschen/0;bekommen/1;mitkommen/0;verkaufen/1;aufhören/0;empfehlen/1|be-, ver- and emp- never split.
+
+@add a1-15
+@set Neue Wörter
+G|🚢|Wir fahren _ dem Schiff zur Insel.|mit|bei|aus|We go to the island by ship.|Transport: mit + Dativ.
+G|🩹|Ich bin gerade _ Arzt.|beim|zum|vom|I am at the doctor's right now.|being at a person's place = bei: bei + dem = beim.
+G|🏦|Er muss heute noch _ Bank gehen.|zur|zum|nach|He still has to go to the bank today.|die Bank → zu + der = zur.
+G|🇦🇹|Im Winter fahren wir _ Österreich.|nach|zu|in|In winter we go to Austria.|Countries without an article: nach.
+G|🇨🇭|Meine Kollegin kommt aus _ Schweiz.|der|die|dem|My colleague comes from Switzerland.|aus + Dativ: die Schweiz → der Schweiz.
+T|🏠|Um sechs Uhr gehe ich _ Hause.|nach|At six o'clock I go home.|nach Hause = going home. zu Hause = being at home.
+T|🧑‍💼|Lara arbeitet _ einer Computerfirma.|bei|Lara works for a computer company.|Company you work for: bei.
+B|🎁|The present is from my colleagues.|Das Geschenk ist von meinen Kollegen.|aus meine|Given by a person = von.
+R|🧭|Woher kommst du gerade?|Vom Zahnarzt.|Zum Zahnarzt.|Beim Zahnarzt.|Where are you coming from just now? → From the dentist.|Woher + person → von + dem = vom.
+S|Wohin?|Woher?|zum Markt/0;vom Markt/1;nach Polen/0;aus Polen/1;zur Uni/0;von der Uni/1|zu and nach = to. aus and von = from.

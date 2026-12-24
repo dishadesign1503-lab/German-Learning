@@ -1,0 +1,235 @@
+// Extra set for every A1.2 grammar topic: same grammar, new words from the course books.
+
+@add a2-01
+@set Neue Wörter
+G|👗|Das Kleid gefällt _ Kundin.|der|die|den|The customer likes the dress.|gefallen + Dativ: die → der.
+G|🩹|Die Ärztin gibt _ Patienten ein Pflaster. (Singular)|dem|der|das|The doctor gives the patient a plaster.|Wem? der Patient → dem Patienten.
+G|🎩|Der Hut steht _ Mann gut.|dem|den|der|The hat suits the man.|stehen (to suit) + Dativ.
+G|🔑|Der Vermieter zeigt _ Frau die Wohnung.|einer|eine|einem|The landlord is showing a woman the flat.|Wem? eine Frau → einer Frau.
+G|🍗|Das Hähnchen schmeckt _ Gästen.|den|die|dem|The guests like the chicken.|Dativ plural: den + -n.
+T|📦|Ich schicke _ Bruder ein Paket. (mein)|meinem|I am sending my brother a parcel.|Wem? mein Bruder → meinem Bruder.
+B|🚲|The bicycle belongs to the neighbour (woman).|Das Fahrrad gehört der Nachbarin.|die gehören|gehören + Dativ.
+B|🙏|We thank the team.|Wir danken dem Team.|das den|danken + Dativ: das Team → dem Team.
+R|👖|Passt dir die Hose?|Nein, sie ist mir zu eng.|Nein, sie ist mich zu eng.|Nein, ich passe die Hose.|Do the trousers fit you? → No, they are too tight for me.|passen + Dativ: mir.
+S|Nominativ|Dativ|der Kunde/0;dem Kunden/1;die Kinder/0;den Kindern/1;das Baby/0;dem Baby/1|Dativ signals: dem, der, den + -n.
+
+@add a2-02
+@set Neue Wörter
+G|🎓|Nach _ Studium will ich im Ausland arbeiten.|dem|das|den|After my studies I want to work abroad.|nach + Dativ: das → dem.
+G|🏗️|Er arbeitet seit _ Jahr auf der Baustelle.|einem|ein|einen|He has been working on the building site for a year.|seit + Dativ: ein Jahr → einem Jahr.
+G|👥|Ich habe eine Besprechung mit _ Chefin.|der|die|den|I have a meeting with the boss.|mit + Dativ: die → der.
+G|🧶|Der Pullover ist _ Wolle.|aus|von|bei|The jumper is made of wool.|Material: aus Wolle, aus Holz.
+G|🎄|Wir gehen heute Abend _ Weihnachtsmarkt.|zum|zur|nach|We are going to the Christmas market tonight.|der Markt → zu + dem = zum.
+T|🤒|Seit _ Tagen habe ich Husten. (3)|drei|I have had a cough for three days.|seit + a length of time.
+B|👴|My daughter lives with her grandparents.|Meine Tochter wohnt bei ihren Großeltern.|ihre mit|bei + Dativ plural: ihren Großeltern.
+B|💊|After the meal I take a tablet.|Nach dem Essen nehme ich eine Tablette. // Ich nehme nach dem Essen eine Tablette.|das einen|nach + Dativ: nach dem Essen.
+R|🚉|Wie komme ich zum Flughafen?|Am besten mit der S-Bahn.|Am besten mit die S-Bahn.|Am besten bei der S-Bahn.|How do I get to the airport? → Best by S-Bahn.|mit + Dativ: die S-Bahn → der S-Bahn.
+S|zum|zur|Friseur/0;Apotheke/1;Supermarkt/0;Haltestelle/1;Stadion/0;Bäckerei/1|der and das → zum, die → zur.
+
+@add a2-03
+@set Neue Wörter
+G|🎁|Die Blumen sind für _ Gastgeberin.|die|der|den|The flowers are for the hostess.|für + Akkusativ: die stays die.
+G|🌲|Wir wandern durch _ Wald.|den|dem|der|We hike through the forest.|durch + Akkusativ: der → den.
+G|🧂|Ich esse die Suppe _ Salz.|ohne|gegen|um|I eat the soup without salt.|ohne = without. It often stands without an article.
+G|🗼|Die Touristen gehen um _ Turm.|den|dem|der|The tourists walk around the tower.|um + Akkusativ: der → den.
+G|🤧|Haben Sie etwas _ Husten?|gegen|für|ohne|Do you have something for a cough?|Medicine works gegen (against) an illness.
+T|☂️|Es regnet und ich bin ohne _ Schirm da. (mein)|meinen|It is raining and I am here without my umbrella.|ohne + Akkusativ: der Schirm → meinen.
+B|🏃|We are running through the park.|Wir laufen durch den Park.|dem läuft|durch + Akkusativ: der Park → den Park.
+B|🎂|I am buying a present for my uncle.|Ich kaufe ein Geschenk für meinen Onkel. // Ich kaufe für meinen Onkel ein Geschenk.|meinem einen|für + Akkusativ: meinen Onkel.
+R|☕|Trinkst du Kaffee mit Milch?|Nein, ohne Milch, bitte.|Nein, gegen Milch, bitte.|Nein, um Milch, bitte.|Do you drink coffee with milk? → No, without milk, please.|ohne is the opposite of mit.
+S|+ Akkusativ|+ Dativ|durch/0;mit/1;gegen/0;bei/1;ohne/0;seit/1|durch, für, gegen, ohne, um = Akkusativ.
+
+@add a2-04
+@set Neue Wörter
+G|🧥|Der Mantel hängt _ Flur.|im|ins|in den|The coat is hanging in the hallway.|Wo? → Dativ: in + dem = im.
+G|🧦|Ich lege die Socken in _ Schrank.|den|dem|der|I am putting the socks in the wardrobe.|Wohin? → Akkusativ: der → den.
+G|🪴|Die Pflanze steht auf _ Regal.|dem|das|den|The plant is on the shelf.|Wo? → Dativ: das → dem.
+G|⛱️|Wir liegen _ Strand.|am|an den|ans|We are lying on the beach.|Wo? → an + dem = am.
+G|🖼️|Der Künstler hängt das Bild an _ Wand.|die|der|den|The artist is hanging the picture on the wall.|Wohin? → Akkusativ: die stays die.
+T|🅿️|Das Auto steht vor _ Garage.|der|The car is in front of the garage.|Wo? → Dativ: die Garage → der Garage.
+B|🐈|The cat is sleeping under the armchair.|Die Katze schläft unter dem Sessel.|den schlafen|Wo? → Dativ: unter dem Sessel.
+B|🏬|We are going to the department store.|Wir gehen ins Kaufhaus.|im dem|Wohin? → in + das = ins.
+R|📱|Wo ist mein Handy?|Zwischen den Kissen.|Zwischen die Kissen.|In die Tasche.|Where is my phone? → Between the cushions.|Wo? → Dativ plural: den Kissen.
+S|Wo? (Dativ)|Wohin? (Akkusativ)|im Flur/0;in den Flur/1;auf der Terrasse/0;auf die Terrasse/1;am Fluss/0;an den Fluss/1|dem, der, im, am = being there. den, die, ins, ans = going there.
+
+@add a2-05
+@set Neue Wörter
+G|🍽️|_ steht die Spülmaschine? – In der Küche.|Wo|Wohin|Woher|Where is the dishwasher? – In the kitchen.|stehen = position → Wo?
+G|🧳|_ stellst du den Koffer? – Neben das Bett.|Wohin|Wo|Wer|Where are you putting the suitcase? – Next to the bed.|stellen = movement → Wohin?
+G|🧣|Der Schal _ auf dem Stuhl.|liegt|legt|stellt|The scarf is lying on the chair.|Position, no movement → liegen.
+G|📄|Sie _ den Vertrag auf den Tisch.|legt|liegt|steht|She puts the contract on the table.|She does something with it → legen.
+G|🚲|Ich _ mein Fahrrad in den Keller.|stelle|stehe|liege|I put my bike in the cellar.|Upright movement → stellen + Akkusativ.
+T|🎩|Der Hut _ an der Tür.|hängt|The hat is hanging on the door.|hängen is used for both position and movement.
+B|🧸|The toys are lying under the bed.|Die Spielsachen liegen unter dem Bett.|legen das|Position → liegen + Dativ.
+B|🌼|I am putting the flowers on the table.|Ich stelle die Blumen auf den Tisch.|stehe dem|Movement → stellen + Akkusativ.
+R|📬|Wohin soll ich den Brief legen?|Auf den Schreibtisch, bitte.|Auf dem Schreibtisch, bitte.|Neben dem Drucker.|Where should I put the letter? → On the desk, please.|Wohin? → Akkusativ: auf den Schreibtisch.
+S|Position 📍|Bewegung ➡️|liegen/0;legen/1;stehen/0;stellen/1;sitzen/0;sich setzen/1|The e/i verbs (liegen, sitzen, stehen) describe position.
+
+@add a2-06
+@set Neue Wörter
+G|👖|Die Hose ist zu _ . Ich brauche Größe 42.|eng|weit|leer|The trousers are too tight. I need size 42.|eng ↔ weit.
+G|🧽|Die Teller sind _ . Wir müssen abwaschen.|schmutzig|sauber|satt|The plates are dirty. We have to wash up.|schmutzig ↔ sauber.
+G|🔋|Der Akku ist _ . Das Handy geht aus.|leer|voll|hell|The battery is empty. The phone is switching off.|leer ↔ voll.
+G|🤫|In der Bibliothek muss man _ sein.|leise|laut|schwer|You have to be quiet in the library.|leise ↔ laut.
+G|🚧|Diese Straße ist _ . Fahr langsam!|gefährlich|berühmt|lecker|This road is dangerous. Drive slowly!|gefährlich = dangerous.
+T|💡|Das Zimmer ist nicht dunkel. Es ist _ .|hell|The room is not dark. It is bright.|hell ↔ dunkel.
+B|🏋️|The training was very tiring.|Das Training war sehr anstrengend.|anstrengende ist|After sein the adjective has no ending.
+B|🧑‍⚕️|The nurse (woman) is friendly and patient.|Die Krankenpflegerin ist freundlich und geduldig.|freundliche sind|No ending after sein, also with two adjectives.
+R|📺|Wie findest du die Serie?|Ziemlich langweilig.|Ziemlich langweilige.|Im Fernsehen.|What do you think of the series? → Quite boring.|Adjectives without a noun have no ending.
+S|positiv 😊|negativ 😞|gemütlich/0;schrecklich/1;ideal/0;kaputt/1;sympathisch/0;gefährlich/1|Learn new adjectives together with a feeling.
+
+@add a2-07
+@set Neue Wörter
+G|🧥|Ich suche einen _ Mantel.|warmen|warmer|warme|I am looking for a warm coat.|der Mantel, Akkusativ: einen warmen.
+G|📺|Das ist eine _ Serie.|spannende|spannender|spannendes|That is an exciting series.|die Serie → eine spannende.
+G|🏨|Wir haben ein _ Hotel gefunden.|günstiges|günstige|günstigen|We have found a good-value hotel.|das Hotel → ein günstiges.
+G|👢|Die _ Stiefel gefallen mir.|braunen|braune|brauner|I like the brown boots.|die + plural → -en.
+G|🗼|Der _ Turm steht am Hafen.|alte|alter|alten|The old tower stands at the harbour.|der + adjective → -e.
+T|🐶|Sie hat einen _ Hund. (klein)|kleinen|She has a small dog.|Masculine Akkusativ: always -en.
+B|💼|He has an interesting job.|Er hat einen interessanten Beruf.|ein interessanter|der Beruf → einen interessanten Beruf.
+B|🏢|That is a modern office.|Das ist ein modernes Büro.|moderner eine|das Büro → ein modernes Büro.
+R|👗|Welches Kleid nimmst du?|Das rote Kleid.|Das rotes Kleid.|Das roten Kleid.|Which dress are you taking? → The red dress.|After das the ending is only -e.
+S|-er|-es|ein groß… Garten/0;ein klein… Bad/1;ein alt… Schrank/0;ein neu… Regal/1;ein dick… Pullover/0;ein weiß… Hemd/1|After ein the adjective shows the gender: der → -er, das → -es.
+
+@add a2-08
+@set Neue Wörter
+G|🗻|Der Turm ist _ als das Rathaus.|höher|hoch|hocher|The tower is higher than the town hall.|hoch → höher: the c disappears.
+G|🧳|Mein Koffer ist genauso schwer _ deiner.|wie|als|denn|My suitcase is just as heavy as yours.|genauso … wie.
+G|🐝|Sie ist die _ Studentin im Kurs.|fleißigste|fleißiger|fleißig|She is the most hard-working student in the course.|die + -ste before a noun.
+G|🏙️|Wohnungen in München sind _ als in Leipzig.|teurer|teuer|am teuersten|Flats in Munich are more expensive than in Leipzig.|teuer → teurer.
+G|🍰|Mir schmeckt der Käsekuchen am _ .|besten|gut|besser|I like the cheesecake best.|gut, besser, am besten.
+T|🧥|Heute ist es _ als gestern. (kalt)|kälter|Today it is colder than yesterday.|kalt → kälter with an umlaut.
+T|☕|Ich trinke _ Tee als Kaffee. (gern)|lieber|I prefer tea to coffee.|gern → lieber.
+B|🚄|The train is faster than the bus.|Der Zug ist schneller als der Bus.|wie schnell|-er + als.
+R|🏖️|Was machst du am liebsten?|Am liebsten bin ich am Meer.|Lieber als das Meer.|Ich bin gern wie das Meer.|What do you like doing best? → I like being at the seaside best.|am liebsten = most of all.
+S|als|wie|größer …/0;so groß …/1;besser …/0;genauso gut …/1;mehr …/0;nicht so viel …/1|-er form + als, so/genauso + wie.
+
+@add a2-09
+@set Neue Wörter
+G|💒|Letztes Jahr _ sie geheiratet.|haben|sind|seid|They got married last year.|heiraten: no movement → haben.
+G|🧗|Wir _ auf den Berg geklettert.|sind|haben|hat|We climbed up the mountain.|Movement to a place → sein.
+G|🚚|Mein Kollege _ nach Köln umgezogen.|ist|hat|sind|My colleague has moved to Cologne.|umziehen = change of place → sein.
+G|🎓|Er _ in Jena studiert.|hat|ist|bin|He studied in Jena.|studieren → haben, no ge-.
+G|🛌|Am Sonntag _ ich lange geblieben, die Party war toll.|bin|habe|ist|I stayed a long time on Sunday, the party was great.|bleiben is an exception: sein.
+T|🧳|Ich habe schon meinen Koffer _ . (packen)|gepackt|I have already packed my suitcase.|packen → gepackt.
+B|🎤|They sang for an hour.|Sie haben eine Stunde gesungen.|sind singen|singen → gesungen, with haben.
+B|🛬|The plane landed on time.|Das Flugzeug ist pünktlich gelandet.|hat landet|landen = movement → sein.
+R|📞|Warum hast du nicht angerufen?|Mein Akku war leer.|Ich bin angerufen.|Ich rufe Anna.|Why didn't you call? → My battery was empty.|Warum asks for a reason.
+S|haben|sein|bezahlen/0;wandern/1;kochen/0;ankommen/1;malen/0;fliegen/1|From A to B → sein.
+
+@add a2-10
+@set Neue Wörter
+G|💶|Ich habe die Miete schon _ .|überwiesen|geüberwiesen|überweist|I have already transferred the rent.|über- does not split here, so no ge-.
+G|🔄|Hast du die Hose _ ?|umgetauscht|geumtauscht|umtauscht|Did you exchange the trousers?|umtauschen: ge goes in the middle.
+G|🖨️|Sie hat den Bericht _ .|gedruckt|drucken|gedrucken|She has printed the report.|Regular: ge + druck + t.
+G|🥂|Wir haben viel Wein _ .|getrunken|getrinkt|getrinken|We drank a lot of wine.|trinken → getrunken.
+G|📷|Im Urlaub haben wir viel _ .|fotografiert|gefotografiert|fotografieren|We took a lot of photos on holiday.|-ieren verbs have no ge-.
+T|🎁|Oma hat mir einen Schal _ . (schenken)|geschenkt|Grandma gave me a scarf.|Regular: geschenkt.
+T|🍽️|Was habt ihr im Restaurant _ ? (bestellen)|bestellt|What did you order at the restaurant?|be- verbs have no ge-.
+B|✍️|We have signed the contract.|Wir haben den Vertrag unterschrieben.|geunterschrieben der|unter- does not split here: no ge-.
+B|⏰|Unfortunately I forgot the appointment.|Ich habe den Termin leider vergessen. // Leider habe ich den Termin vergessen.|gevergessen der|ver- verbs have no ge-.
+S|ge-…-t|ge-…-en|packen/0;schneiden/1;malen/0;schlafen/1;wohnen/0;helfen/1|gepackt, gemalt, gewohnt. geschnitten, geschlafen, geholfen.
+
+@add a2-11
+@set Neue Wörter
+G|🌧️|Im Urlaub _ das Wetter schlecht.|war|hatte|waren|The weather was bad on holiday.|schlecht is an adjective → war.
+G|🎸|Früher _ er lange Haare.|hatte|war|hatten|He used to have long hair.|lange Haare haben → hatte.
+G|🏖️|_ ihr schon am Strand?|Wart|Hattet|Warst|Have you (all) been to the beach yet?|ihr wart.
+G|😰|Vor der Prüfung _ ich viel Stress.|hatte|war|hattest|I had a lot of stress before the exam.|Stress haben → ich hatte.
+G|🏪|Gestern _ alle Geschäfte geschlossen.|waren|hatten|war|All the shops were closed yesterday.|Plural + adjective → waren.
+T|🤒|Letzte Woche _ Lina Fieber.|hatte|Lina had a fever last week.|Fieber haben → sie hatte.
+T|😴|Ihr _ gestern sehr müde.|wart|You (all) were very tired yesterday.|ihr wart + adjective.
+B|🚆|The train was late.|Der Zug hatte Verspätung.|war hat|Verspätung haben → hatte.
+R|🏔️|Wie war euer Ausflug?|Super, wir hatten viel Spaß!|Super, wir waren viel Spaß!|Super, wir haben morgen Spaß!|How was your trip? → Great, we had a lot of fun!|Spaß haben → wir hatten Spaß.
+S|war|hatte|krank/0;Hunger/1;im Büro/0;keine Zeit/1;ledig/0;eine Idee/1|sein: adjective or place. haben: noun.
+
+@add a2-12
+@set Neue Wörter
+G|🏕️|Möchtest du im Zelt schlafen _ im Hotel?|oder|und|denn|Would you like to sleep in a tent or in a hotel?|A choice → oder.
+G|💪|Der Job ist anstrengend, _ ich verdiene gut.|aber|oder|denn|The job is tiring, but I earn well.|A contrast → aber.
+G|🤧|Ich bleibe im Bett, _ ich bin erkältet.|denn|aber|oder|I am staying in bed because I have a cold.|A reason → denn, verb in position 2.
+G|☔|Es regnet nicht, _ es schneit.|sondern|aber|denn|It isn't raining, it's snowing instead.|nicht … sondern = not … but instead.
+G|🧺|Wir kaufen Brot _ Käse für das Picknick.|und|aber|denn|We buy bread and cheese for the picnic.|Adding things → und.
+T|🎻|Er spielt nicht Geige, _ Klavier.|sondern|He doesn't play the violin, he plays the piano.|After a nicht that gets corrected: sondern.
+B|🏠|The flat is small but cosy.|Die Wohnung ist klein, aber gemütlich.|denn sind|aber shows a contrast.
+B|📚|I am studying a lot because I have an exam.|Ich lerne viel, denn ich habe eine Prüfung.|weil haben|denn keeps the normal word order.
+R|🍰|Möchtest du Kuchen oder Eis?|Eis, denn es ist so heiß.|Eis, sondern es ist heiß.|Ja, oder.|Would you like cake or ice cream? → Ice cream, because it is so hot.|denn gives the reason.
+C|🚗|Ich habe einen Führerschein, aber kein Auto.|Tippe den Konnektor|Tap the connecting word|aber|einen Führerschein|kein Auto|I have a driving licence but no car.|aber joins two opposite ideas.
+
+@add a2-13
+@set Neue Wörter
+G|🐌|Ich komme zu spät, weil der Bus Verspätung _ .|hat|ist|haben|I am late because the bus is delayed.|weil sends the verb to the end: hat.
+G|💊|Er geht zur Apotheke, weil er Tabletten _ .|braucht|brauchen|brauchst|He is going to the pharmacy because he needs tablets.|Verb at the end, er braucht.
+G|🎓|Sie lernt viel, _ sie die Prüfung schaffen will.|weil|denn|aber|She studies a lot because she wants to pass the exam.|The verb will is at the end → weil.
+G|🚚|Wir ziehen um, weil die Wohnung zu klein _ .|ist|sind|hat|We are moving because the flat is too small.|ist goes to the end after weil.
+G|🍗|Ich esse kein Hähnchen, weil ich Vegetarierin _ .|bin|ist|habe|I don't eat chicken because I am a vegetarian.|ich bin → … bin at the end.
+T|🏠|Tim bleibt zu Hause, weil er arbeiten _ . (müssen)|muss|Tim is staying at home because he has to work.|With two verbs the modal verb is last: arbeiten muss.
+B|🎉|I am happy because I am on holiday.|Ich bin glücklich, weil ich Urlaub habe.|ist denn|weil + … + verb at the end.
+B|🧥|She is putting on a coat because it is cold.|Sie zieht einen Mantel an, weil es kalt ist.|ein denn|weil … kalt ist: verb last.
+R|🏥|Warum warst du im Krankenhaus?|Weil ich einen Unfall hatte.|Weil ich hatte einen Unfall.|Weil einen Unfall ich hatte.|Why were you in hospital? → Because I had an accident.|The verb hatte must be last.
+S|weil …|denn …|ich müde bin/0;ich bin müde/1;es regnet heute/1;es heute regnet/0;er Zeit hat/0;er hat Zeit/1|weil: verb at the end. denn: verb second.
+
+@add a2-14
+@set Neue Wörter
+G|🚿|Nach dem Training dusche ich _ .|mich|mir|sich|After training I have a shower.|ich → mich.
+G|🧥|Die Kinder ziehen _ warm an.|sich|uns|sie|The children dress warmly.|sie (they) → sich.
+G|🎄|Wir freuen _ auf Weihnachten.|uns|sich|euch|We are looking forward to Christmas.|wir → uns. auf = something in the future.
+G|🎁|Danke! Ich freue mich _ das Geschenk.|über|auf|für|Thank you! I am happy about the present.|über = something you already have.
+G|🛋️|Setzen Sie _ bitte!|sich|Ihnen|euch|Please sit down!|Sie → sich.
+T|🎨|Interessierst du _ für Kunst?|dich|Are you interested in art?|du → dich.
+T|☕|Wo trefft ihr _ heute?|euch|Where are you (all) meeting today?|ihr → euch.
+B|🤧|My son feels ill.|Mein Sohn fühlt sich krank.|ihn fühlen|er → sich.
+R|⏰|Der Zug fährt in fünf Minuten!|Dann müssen wir uns beeilen!|Dann müssen wir sich beeilen!|Dann müssen wir beeilen!|The train leaves in five minutes! → Then we have to hurry!|sich beeilen: wir → uns.
+S|sich|mich/dich/uns/euch|er/0;ich/1;Sie/0;wir/1;sie/0;ihr/1|er, sie, es, Sie → sich. All others have their own form.
+
+@add a2-15
+@set Neue Wörter
+G|🎆|Silvester ist _ 31. Dezember.|am|im|um|New Year's Eve is on 31 December.|Dates → am.
+G|🍂|_ Oktober werden die Blätter bunt.|Im|Am|Um|In October the leaves turn colourful.|Months → im.
+G|🏪|Das Geschäft hat _ acht bis zwanzig Uhr offen.|von|ab|um|The shop is open from eight to eight.|von … bis = from … to.
+G|🩺|_ dem Termin muss ich ein Formular ausfüllen.|Vor|Um|Am|Before the appointment I have to fill in a form.|vor + Dativ = before.
+G|💼|_ nächster Woche arbeite ich im Kaufhaus.|Ab|Um|Bis|From next week on I will work in the department store.|ab = from then on.
+T|🚄|Die Abfahrt ist _ 14:07 Uhr.|um|Departure is at 14:07.|Clock time → um.
+B|🎭|The event starts on Friday at 7 pm.|Die Veranstaltung beginnt am Freitag um 19 Uhr.|im beginnen|am + day, um + time.
+B|🧹|After the party we clean up.|Nach der Party räumen wir auf. // Wir räumen nach der Party auf.|die aufräumen|nach + Dativ: nach der Party.
+R|🏖️|Wann hast du Urlaub?|Vom ersten bis zum zehnten Juli.|Um Juli.|Am Juli.|When do you have holiday? → From the first to the tenth of July.|vom … bis zum with dates.
+S|am|im|Feiertag/0;Frühling/1;Abend/0;August/1;Wochenende/0;Winter/1|Days and parts of the day: am. Months and seasons: im.
+
+@add a2-16
+@set Neue Wörter
+G|👗|Die Bluse steht _ sehr gut, Frau Adam!|Ihnen|Sie|Ihr|The blouse suits you very well, Ms Adam!|stehen + Dativ, polite: Ihnen.
+G|👨|Tom hat Geburtstag. Wir schenken _ einen Schal.|ihm|ihn|er|It's Tom's birthday. We are giving him a scarf.|Wem? → ihm.
+G|📦|Das Paket ist schwer. Kannst du _ tragen?|es|ihm|ihn|The parcel is heavy. Can you carry it?|das Paket, Akkusativ → es.
+G|🚗|Wartet! Ich hole _ mit dem Auto ab.|euch|ihr|euer|Wait! I'll pick you up by car.|abholen + Akkusativ: ihr → euch.
+G|👵|Oma ist krank. Ich rufe _ an.|sie|ihr|ihnen|Grandma is ill. I am calling her.|anrufen + Akkusativ: sie.
+T|🩳|Der Rock ist schön, aber er passt _ nicht. (ich)|mir|The skirt is nice, but it doesn't fit me.|passen + Dativ: mir.
+B|🤝|Can I help you? (one friend)|Kann ich dir helfen?|dich hilfst|helfen + Dativ: dir.
+B|🎉|She is inviting us.|Sie lädt uns ein.|wir einladen|einladen + Akkusativ: wir → uns.
+R|🍲|Schmeckt euch die Suppe?|Ja, sie schmeckt uns sehr gut.|Ja, wir schmecken sehr gut.|Ja, sie schmeckt wir sehr gut.|Do you like the soup? → Yes, we like it very much.|euch in the question → uns in the answer.
+S|Akkusativ|Dativ|mich/0;mir/1;ihn/0;ihm/1;dich/0;dir/1|-ch and -n: Akkusativ. -r and -m: Dativ.
+
+@add a2-17
+@set Neue Wörter
+G|🚉|Können Sie mir sagen, _ der Zug abfährt?|wann|ob wann|was|Can you tell me when the train leaves?|The question word stays, the verb goes to the end.
+G|🍽️|Wissen Sie, _ das Restaurant heute geöffnet ist?|ob|was|wer|Do you know whether the restaurant is open today?|Yes/no question → ob.
+G|🏛️|Ich weiß nicht, wo das Rathaus _ .|ist|sind|liegen|I don't know where the town hall is.|Verb at the end: ist.
+G|💶|Können Sie mir sagen, was der Eintritt _ ?|kostet|kosten|kostest|Can you tell me what the entry costs?|der Eintritt = er → kostet, at the end.
+G|🧭|Weißt du, _ man zum Flughafen kommt?|wie|wer|ob wie|Do you know how to get to the airport?|Wie kommt man …? → wie man … kommt.
+T|📬|Ich weiß nicht, _ das Paket schon da ist.|ob|I don't know whether the parcel is here yet.|Yes/no question → ob.
+B|🔑|Do you know where my key is?|Weißt du, wo mein Schlüssel ist?|weiß ob|Verb ist at the very end.
+B|🛗|Can you tell me where the lift is?|Können Sie mir sagen, wo der Aufzug ist?|den wann|Polite question: verb at the end.
+R|🏪|Wann schließt das Geschäft?|Ich weiß leider nicht, wann es schließt.|Ich weiß nicht, wann schließt es.|Ich weiß nicht, ob wann es schließt.|When does the shop close? → Unfortunately I don't know when it closes.|In the indirect question the verb is last.
+S|ob|W-Wort|Ist er da?/0;Wo ist er?/1;Regnet es?/0;Wann regnet es?/1;Hat sie Zeit?/0;Wie heißt sie?/1|Yes/no questions → ob. W-questions keep their W-word.
+
+@add a2-18
+@set Neue Wörter
+G|🧗|Hast du Lust, mit mir _ ?|zu klettern|klettern|klettern zu|Do you feel like climbing with me?|Lust haben + zu + infinitive.
+G|📦|Vergiss nicht, das Paket _ !|abzuholen|zu abholen|abholen|Don't forget to pick up the parcel!|Separable: zu goes in the middle.
+G|🎤|Ich möchte heute _ .|singen|zu singen|gesungen|I would like to sing today.|Modal verbs never take zu.
+G|🏠|Es ist schwer, eine günstige Wohnung _ .|zu finden|finden|gefunden|It is hard to find a cheap flat.|Es ist schwer, … zu + infinitive.
+G|🚬|Mein Onkel versucht, nicht mehr _ .|zu rauchen|rauchen|raucht|My uncle is trying not to smoke any more.|versuchen + zu.
+T|📞|Ich habe vergessen, dich _ . (anrufen)|anzurufen|I forgot to call you.|an + zu + rufen = anzurufen.
+B|🎹|She is starting to learn the piano.|Sie fängt an, Klavier zu lernen.|lernt anfangen|anfangen + zu + infinitive.
+B|🌍|It is interesting to travel abroad.|Es ist interessant, ins Ausland zu reisen.|reist im|Es ist + adjective, … zu + infinitive.
+R|🎬|Hast du Zeit, heute ins Kino zu gehen?|Nein, ich habe vor, früh zu schlafen.|Nein, ich will früh zu schlafen.|Nein, ich muss zu schlafen.|Do you have time to go to the cinema today? → No, I plan to sleep early.|vorhaben + zu, but modal verbs without zu.
+S|mit zu|ohne zu|Ich habe Lust, …/0;Ich kann …/1;Es ist schön, …/0;Ich muss …/1;Ich versuche, …/0;Ich will …/1|Modal verbs (können, müssen, wollen …) never use zu.
